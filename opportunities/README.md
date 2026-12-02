@@ -32,3 +32,6 @@
 
 ## P06 文化关键词实测
 [区域搜索量筛选](P06-culture-keyword-screen.md) · [实际数据选录CSV](P06-culture-keyword-screen.csv)。
+
+## P07 菲律宾 Monthsary 深研
+[当地文化、搜索量、排名及竞品](P07-ph-monthsary.md)。
