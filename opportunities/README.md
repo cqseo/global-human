@@ -23,3 +23,6 @@
 
 ## P03 双轨新候选
 [9个流量工具及6个订阅工具](P03-dual-track-shortlist.md) · [CSV](P03-dual-track-candidates.csv)。
+
+## P04 地方文化优先
+[8条地方文化线索与具体工具](P04-culture-first.md)；[CSV](P04-culture-first-candidates.csv)。P03旧排名不再作为下一轮发现依据。

@@ -35,3 +35,6 @@
 
 ## P03 双轨实际候选
 [15项具体工具（9广告/6订阅）](opportunities/P03-dual-track-shortlist.md) · [结构化候选CSV](opportunities/P03-dual-track-candidates.csv)。本轮免费调查，6个优先验证，尚无商业立项。
+
+## 最新研究顺序：地方文化优先
+[P04 8条文化驱动工具线索](opportunities/P04-culture-first.md) · [强制研究顺序](methodology/culture-first-discovery.md)。P03作为商业参照，不再用头部流量或订阅榜单决定研究入口。
