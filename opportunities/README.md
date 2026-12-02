@@ -20,3 +20,6 @@
 
 ## 最新优先级修订
 [P02 21项双商业模型重审](P02-business-model-review.md)及[CSV](P02-business-model-review.csv)覆盖旧P02开发顺序；历史清单仅作候选来源。
+
+## P03 双轨新候选
+[9个流量工具及6个订阅工具](P03-dual-track-shortlist.md) · [CSV](P03-dual-track-candidates.csv)。

@@ -32,3 +32,6 @@
 
 ## 商业目标修订：广告型与订阅型双轨
 [双轨筛选标准](methodology/monetization-tracks.md) · [P02全部21项商业模型重审](opportunities/P02-business-model-review.md)。此前原型优先级已降级，尚无正式商业立项。
+
+## P03 双轨实际候选
+[15项具体工具（9广告/6订阅）](opportunities/P03-dual-track-shortlist.md) · [结构化候选CSV](opportunities/P03-dual-track-candidates.csv)。本轮免费调查，6个优先验证，尚无商业立项。
