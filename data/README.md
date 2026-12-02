@@ -1,2 +1,2 @@
-# 结构化数据
-behaviors.csv 是当前14条行为档案的机器可读索引；sources.csv 为27条来源登记。两表通过 source_id 关联；逗号分隔的多来源字段应按逗号拆分。市场数据、搜索量、真实使用、转化与API费用未采集，不能将缺失视作0。
+# 结构化研究数据
+behaviors.csv：26条档案；sources.csv：54条来源；global-calendar/events.csv：年度事件及周期线索；global-calendar/days-2027.csv：365日日期索引。空值代表未采集，不代表零。行为事实E1；市场需求E0。CSV字段含逗号时按标准CSV解析。

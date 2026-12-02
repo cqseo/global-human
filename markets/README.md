@@ -9,17 +9,20 @@
 |[韩国 KR](KR/README.md)|A|ko-KR|初步桌面研究|2|
 |[台湾 TW](TW/README.md)|A|zh-Hant-TW；台语等按语境|初步桌面研究|2|
 |[香港 HK](HK/README.md)|A|zh-Hant-HK；粤语；en-HK|初步桌面研究|1|
-|[加拿大 CA](CA/README.md)|B|en-CA/fr-CA|待核实E0|0|
-|[澳大利亚 AU](AU/README.md)|B|en-AU|待核实E0|0|
-|[西班牙 ES](ES/README.md)|B|es-ES|待核实E0|0|
-|[意大利 IT](IT/README.md)|B|it-IT|待核实E0|0|
-|[荷兰 NL](NL/README.md)|B|nl-NL|待核实E0|0|
-|[印度 IN](IN/README.md)|B|hi-IN/en-IN及地方语言|待核实E0|0|
-|[泰国 TH](TH/README.md)|B|th-TH|待核实E0|0|
-|[印度尼西亚 ID](ID/README.md)|B|id-ID|待核实E0|0|
-|[巴西 BR](BR/README.md)|C|pt-BR|待核实E0|0|
-|[墨西哥 MX](MX/README.md)|C|es-MX|待核实E0|0|
-|[菲律宾 PH](PH/README.md)|C|fil/en-PH|待核实E0|0|
-|[沙特阿拉伯 SA](SA/README.md)|C|ar-SA|待核实E0|0|
+|[加拿大 CA](CA/README.md)|B|en-CA/fr-CA|初步桌面研究|1|
+|[澳大利亚 AU](AU/README.md)|B|en-AU|初步桌面研究|1|
+|[西班牙 ES](ES/README.md)|B|es-ES|初步桌面研究|1|
+|[意大利 IT](IT/README.md)|B|it-IT|初步桌面研究|1|
+|[荷兰 NL](NL/README.md)|B|nl-NL|初步桌面研究|1|
+|[印度 IN](IN/README.md)|B|hi-IN/en-IN及地方语言|初步桌面研究|1|
+|[泰国 TH](TH/README.md)|B|th-TH|初步桌面研究|1|
+|[印度尼西亚 ID](ID/README.md)|B|id-ID|初步桌面研究|1|
+|[巴西 BR](BR/README.md)|C|pt-BR|初步桌面研究|1|
+|[墨西哥 MX](MX/README.md)|C|es-MX|初步桌面研究|1|
+|[菲律宾 PH](PH/README.md)|C|fil/en-PH|初步桌面研究|1|
+|[沙特阿拉伯 SA](SA/README.md)|C|ar-SA|初步桌面研究|1|
 
 初步桌面研究≠完整市场画像。每市场目标约200条行为是长期质量目标，非配额；具体时间、人口、设备、消费、信任与平台数据逐步补全。
+
+
+第二批已覆盖全部20个市场的初步事实资料，仍不等于完整画像。
