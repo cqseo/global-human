@@ -26,3 +26,6 @@
 
 ## P01 实战成果
 [40条候选、12份研究档案和3项优先补证](execution/P01-results/README.md)；[研究复盘](research-reports/2026-12-02-P01-demand-discovery.md)。0个已验证商业机会，尚未完成全部实证。
+
+## P02 工具型需求扩展
+[21个工具候选清单](opportunities/P02-tool-candidates.csv) · [3个优先原型、3观察、15暂缓](opportunities/P02-tool-shortlist.md)。未新增收费，尚未市场立项。

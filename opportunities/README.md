@@ -14,3 +14,6 @@
 
 ## P01 实战后
 [优先补证清单（3项研究、2项季节观察）](P01-priority-research.md)。当前0项通过产品立项门槛；7项已有强供给暂缓，28项仅初筛。
+
+## P02 可开发工具
+[工具型候选及最小功能](P02-tool-shortlist.md) · [CSV明细](P02-tool-candidates.csv)。
