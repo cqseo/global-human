@@ -66,3 +66,7 @@
 |S052|GLOBAL|[Michie et al. — Behaviour change wheel](https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/)|2011|COM-B能力、机会、动机与行为；研究框架并非预测个体|
 |S053|IN|[MoSPI — Time Use Survey 2024 press release](https://www.mospi.gov.in/sites/default/files/press_release/Press_Note_28.03.2025-1.pdf)|2024调查|时间使用调查存在；本轮仅索引，未解析PDF统计表|
 |S054|ID|[Kemenhub — Survey Angkutan Lebaran 2026](https://hubnet.kemenhub.go.id/dataset/content/dataset/1131)|2026|事前出行计划估计1.4392亿；不可与实际测量混用|
+
+
+## 第三批新增研究入口
+[26个跨市场与本地统计资料来源](cross-market-datasets.md)。须核市场覆盖、调查年份、分母和统计定义，不自动外推到本地行为。

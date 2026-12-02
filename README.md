@@ -1,11 +1,15 @@
 # Global Human | 全球人性、文化行为与互联网需求研究
 先研究人，再研究行为；先理解需求，再验证市场；最后才决定产品、流量渠道与商业模式。不限节日、SEO、工具站。
-## 当前进度（2026-12-02 第二批）
-20/20市场已初步研究，26条行为档案，54条来源，15个事件规则，2027年365日索引。完整全球研究、实际痛点和市场验证尚未完成。
+## 当前进度（2026-12-02 第三批：颗粒度）
+20/20市场、320份独立16维专题、160个二级定义、3200个待研究单元、1279条本地候选种子、26条既有初步行为事实、54条原有来源+26条新研究入口、15个事件规则、2027年365日索引。68个专题有本地事实/统计入口，252个尚无本地直接事实；专题实证验收0/320。
 ## 总纲
 - [原始方案全文与文档](docs/README.md)
 - [方法论与执行标准](methodology/README.md)
 - [人性动机分类](taxonomy/README.md) / [人性研究](human-nature/README.md)
+## 颗粒度与证据覆盖
+- [20×16市场专题矩阵](markets/coverage.md)
+- [16个一级及160个二级定义](dimensions/README.md)
+- [第三批颗粒度审计](research-reports/2026-12-02-granularity.md)
 ## 研究模块
 - [20市场](markets/README.md) / [文化](cultures/README.md) / [人群](demographics/README.md)
 - [生活方式](lifestyles/README.md) / [数字行为](digital-behaviors/README.md)
