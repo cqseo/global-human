@@ -38,3 +38,6 @@
 
 ## 最新研究顺序：地方文化优先
 [P04 8条文化驱动工具线索](opportunities/P04-culture-first.md) · [强制研究顺序](methodology/culture-first-discovery.md)。P03作为商业参照，不再用头部流量或订阅榜单决定研究入口。
+
+## P05 地方文化数字化候选
+[17项具体数字化候选](opportunities/P05-digitalization.md) · [CSV](opportunities/P05-digitalization-candidates.csv)。从已有文化线索抽样，尚未逐一筛查全部1279条。

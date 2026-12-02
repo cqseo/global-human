@@ -26,3 +26,6 @@
 
 ## P04 地方文化优先
 [8条地方文化线索与具体工具](P04-culture-first.md)；[CSV](P04-culture-first-candidates.csv)。P03旧排名不再作为下一轮发现依据。
+
+## P05 地方文化数字化
+[17条具体数字化产品候选](P05-digitalization.md) · [CSV](P05-digitalization-candidates.csv)。
