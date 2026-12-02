@@ -17,6 +17,7 @@
 - [独立行为档案](behaviors/README.md) / [全年日历](global-calendar/README.md)
 - [证据库](sources/README.md) / [结构化数据](data/README.md)
 ## 验证与执行
+- [第一轮全球需求发现实验执行中心](execution/README.md)：40个分层候选、接口/成本预算及验收；PLANNED，尚未收费运行。
 - [Glasser数据验证](validation/glasser.md) / [行为模板](templates/behavior.md) / [机会模板](templates/opportunity.md)
 - [起量案例](case-studies/README.md) / [待验证机会](opportunities/README.md) / [报告](research-reports/README.md)
 - [实际进度与未完成](STATUS.md)
