@@ -12,7 +12,7 @@
 |[P01-05](P01-05.md)|德国 Schultüte 首次入学礼物筒|WATCH_SEASONAL|
 |[P01-18](P01-18.md)|荷兰 Sinterklaas surprise 手工礼物与诗歌|WATCH_SEASONAL|
 |[P01-19](P01-19.md)|日本御朱印巡り|HOLD_SUPPLY|
-|[P01-21](P01-21.md)|韩国 K-pop 生일카페（生日咖啡馆）主办者及跨语言筹办|RESEARCH_PRIORITY|
+|[P01-21](P01-21.md)|韩国 K-pop 생일카페（生日咖啡馆）主办者及跨语言筹办|RESEARCH_PRIORITY|
 |[P01-23](P01-23.md)|台湾白沙屯進香：新手按参与方式准备行李与同行协调|RESEARCH_PRIORITY|
 |[P01-27](P01-27.md)|印度 rangoli 图案设计|HOLD_SUPPLY|
 |[P01-30](P01-30.md)|泰国朋友餐费分摊|HOLD_SUPPLY|
