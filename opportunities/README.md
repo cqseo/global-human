@@ -29,3 +29,6 @@
 
 ## P05 地方文化数字化
 [17条具体数字化产品候选](P05-digitalization.md) · [CSV](P05-digitalization-candidates.csv)。
+
+## P06 文化关键词实测
+[区域搜索量筛选](P06-culture-keyword-screen.md) · [实际数据选录CSV](P06-culture-keyword-screen.csv)。
