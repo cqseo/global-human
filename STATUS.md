@@ -31,3 +31,6 @@
 
 ## P02 工具型需求扩展
 21个具体候选/变体、3优先原型验证、3观察、15暂缓。公开搜索，无新增收费；需求缺口、流量和付费未验证。见[工具清单](opportunities/P02-tool-shortlist.md)。
+
+## 双商业模型重审
+按用户最新目标A流量广告/B付费订阅独立评分。P02全部21项重审，原3项优先MVP不再直接开发；本轮免费核对，未新增Glasser费用。见[重审](opportunities/P02-business-model-review.md)。

@@ -29,3 +29,6 @@
 
 ## P02 工具型需求扩展
 [21个工具候选清单](opportunities/P02-tool-candidates.csv) · [3个优先原型、3观察、15暂缓](opportunities/P02-tool-shortlist.md)。未新增收费，尚未市场立项。
+
+## 商业目标修订：广告型与订阅型双轨
+[双轨筛选标准](methodology/monetization-tracks.md) · [P02全部21项商业模型重审](opportunities/P02-business-model-review.md)。此前原型优先级已降级，尚无正式商业立项。

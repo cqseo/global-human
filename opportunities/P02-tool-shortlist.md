@@ -85,3 +85,6 @@ T001：5种真实纸板基础结构，输出实寸裁剪、拼页及材料清单
 - T020 EN 种子交换匹配：已有双人匹配及平台，跨境种子规则风险（https://www.toolsforgardeners.com/tools/seed-swap-matcher | https://www.seedshareapp.com/）
 - T021 EN 卡套后盒内尺寸计算：有专门计算器和参数化3D内衬；非空白（https://boardfitatlas.com/tools/sleeve-storage-volume-calculator/ | https://cardfitlab.com/）
 完整机器可读清单：[CSV](P02-tool-candidates.csv)。不因竞争出现就证明没有需求；但在缺乏可测试差异时不值得复制。
+
+## 后续修订
+原MVP_TEST为功能层验证候选，已由[双商业模型重审](P02-business-model-review.md)替代商业优先级；不可据旧清单直接立项。

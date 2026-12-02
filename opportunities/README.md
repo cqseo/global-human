@@ -17,3 +17,6 @@
 
 ## P02 可开发工具
 [工具型候选及最小功能](P02-tool-shortlist.md) · [CSV明细](P02-tool-candidates.csv)。
+
+## 最新优先级修订
+[P02 21项双商业模型重审](P02-business-model-review.md)及[CSV](P02-business-model-review.csv)覆盖旧P02开发顺序；历史清单仅作候选来源。
