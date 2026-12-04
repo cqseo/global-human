@@ -45,3 +45,6 @@
 ## 出海增长 Skill（Overseas Growth OS v2.0）
 [核心 SKILL.md](skills/overseas-seo-growth/SKILL.md) · [使用说明](skills/overseas-seo-growth/README.md) · [参考手册](skills/overseas-seo-growth/references/) · [原文核对](skills/overseas-seo-growth/references/source-verification.md) · [研究数据库模板](skills/overseas-seo-growth/templates/README.md)。
 作为本仓库文化优先研究的补充执行方法：先研究人群与生活场景，再验证需求、关键词和商业价值，按阶段执行 SEO/GEO、产品与转化实验。沿用既有广告型/订阅型双轨及证据分级；不改变既有候选的验收状态。Skill 内 CSV 是空模板；未采集新增数据，也未安装到 Agent。公开仓库仅提交整理后的 Skill，不附原始 PDF/PPT/HTML。版本包说明中的“未写入 GitHub”指打包时的状态。
+
+## 第四批 P08（2026-12-04）
+新增8条初步E1行为档案（26→34），26条来源登记（54→80，原26个额外研究入口另计）；5广告/3订阅假设，2优先补证、1观察、5暂缓。全部需求E0，验收0/320，无新付费API。8个专题关联中7个此前缺证据，专题矩阵及索引待同步；当前不提前改写68/320基线。详见[研究报告](research-reports/2026-12-04-P08-local-behaviors.md) · [候选](opportunities/P08-local-behaviors.md)。
