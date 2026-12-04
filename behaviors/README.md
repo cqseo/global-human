@@ -1,5 +1,5 @@
 # 行为研究索引
-共34条初步桌面研究档案；均有来源，均未完成市场需求验证。
+共42条初步桌面研究档案；均有来源，均未完成市场需求验证。
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
 |[US-001](US/US-001.md)|tax filing|工作与收入／财务|E1|E0|
@@ -47,3 +47,15 @@
 |[AU-002](AU/AU-002.md)|community sausage sizzle|地方习俗|E1|E0|
 |[GB-003](GB/GB-003.md)|allotment gardening|日常生活|E1|E0|
 |[ES-002](ES/ES-002.md)|calçotada|饮食文化|E1|E0|
+
+## 第五批 P09
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[US-003](US/US-003.md)|Homecoming mums|校园文化|E1|E0|
+|[KR-004](KR/KR-004.md)|과잠|校园文化|E1|E0|
+|[DE-004](DE/DE-004.md)|Abizeitung|校园文化|E1|E0|
+|[NL-003](NL/NL-003.md)|Hospiteren|校园文化|E1|E0|
+|[GB-004](GB/GB-004.md)|Pub quiz|朋友社交|E1|E0|
+|[JP-004](JP/JP-004.md)|忘年会・幹事|职场文化|E1|E0|
+|[FR-003](FR/FR-003.md)|vide-dressing|消费习惯|E1|E0|
+|[AU-003](AU/AU-003.md)|RDO|职场文化|E1|E0|

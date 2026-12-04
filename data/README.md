@@ -9,3 +9,6 @@ behaviors.csv：26条档案；sources.csv：54条来源；global-calendar/events
 
 ## P08（2026-12-04）
 behaviors.csv现34条，sources.csv现80条；dimension-coverage.csv现75/320有初步本地证据入口，245待补。新增8条候选见../opportunities/P08-local-behaviors.csv；原1279种子不变。
+
+## P09（2026-12-04）
+behaviors.csv现42条，sources.csv现110条；dimension-coverage.csv现82/320有初步本地证据入口，238待补。新增候选见../opportunities/P09-local-behaviors.csv；原1279种子不变。
