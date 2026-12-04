@@ -1,5 +1,5 @@
 # 行为研究索引
-共66条初步桌面研究档案；均有来源，均未完成市场需求验证。
+共74条初步桌面研究档案；均有来源，均未完成市场需求验证。
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
 |[US-001](US/US-001.md)|tax filing|工作与收入／财务|E1|E0|
@@ -95,3 +95,15 @@
 |[BR-002](BR/BR-002.md)|skins / cofre Free Fire|消费习惯|E1|E0|
 |[GB-007](GB/GB-007.md)|fursuit commission|消费习惯|E1|E0|
 |[DE-007](DE/DE-007.md)|Sammelkarten Sammlung / Konvolut|消费习惯|E1|E0|
+
+## 第九批 P13
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[NL-004](NL/NL-004.md)|Abraham zien / Sara zien|地方习俗|E1|E0|
+|[IT-003](IT/IT-003.md)|papiro di laurea|校园文化|E1|E0|
+|[PH-003](PH/PH-003.md)|Filipino debut|地方习俗|E1|E0|
+|[BR-003](BR/BR-003.md)|bodas de casamento|恋爱婚姻|E1|E0|
+|[DE-008](DE/DE-008.md)|Richtfest / Richtspruch|家庭生活|E1|E0|
+|[GB-008](GB/GB-008.md)|Royal anniversary messages|恋爱婚姻|E1|E0|
+|[KR-008](KR/KR-008.md)|돌잔치 / 돌잡이|地方习俗|E1|E0|
+|[TW-006](TW/TW-006.md)|抓周 / 度晬 / 試周|家庭生活|E1|E0|

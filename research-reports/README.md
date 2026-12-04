@@ -19,3 +19,5 @@
 - [2026-12-04 P11 第七批情绪与人际关系研究](2026-12-04-P11-emotions-relationships.md)
 
 - [2026-12-04 P12 第八批虚拟消费与个性装扮](2026-12-04-P12-virtual-consumption.md)
+
+- [2026-12-04 P13 第九批人生阶段与仪式感](2026-12-04-P13-life-milestones.md)

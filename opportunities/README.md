@@ -50,3 +50,6 @@
 
 ## P12 第八批
 [8条新行为及候选](P12-local-behaviors.md) · [CSV](P12-local-behaviors.csv)，1优先补证、2观察、5暂缓，非立项。
+
+## P13 第九批
+[8条新行为及候选](P13-local-behaviors.md) · [CSV](P13-local-behaviors.csv)，1优先补证、3观察、3暂缓、1仅文化研究，非立项。
