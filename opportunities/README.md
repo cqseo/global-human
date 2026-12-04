@@ -41,3 +41,6 @@
 
 ## P09 第五批
 [8条新行为候选](P09-local-behaviors.md) · [CSV](P09-local-behaviors.csv)，3优先补证、1观察、4暂缓，非立项。
+
+## P10 第六批
+[8条新行为候选](P10-local-behaviors.md) · [CSV](P10-local-behaviors.csv)，2优先补证、2观察、4暂缓，非立项。
