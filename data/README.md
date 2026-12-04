@@ -6,3 +6,6 @@ behaviors.csv：26条档案；sources.csv：54条来源；global-calendar/events
 - dimension-coverage.csv：320行市场-维度覆盖及事实状态。
 - local-research-seeds.csv：1279条本地候选行为/检索种子，全部E0，不是实测搜索词。
 - 二级分类定义见../dimensions/README.md；每个市场-二级单元均待证据填充。
+
+## P08（2026-12-04）
+behaviors.csv现34条，sources.csv现80条；dimension-coverage.csv现75/320有初步本地证据入口，245待补。新增8条候选见../opportunities/P08-local-behaviors.csv；原1279种子不变。

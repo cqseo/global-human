@@ -35,3 +35,6 @@
 
 ## P07 菲律宾 Monthsary 深研
 [当地文化、搜索量、排名及竞品](P07-ph-monthsary.md)。
+
+## P08 第四批
+[8条新行为候选](P08-local-behaviors.md) · [CSV](P08-local-behaviors.csv)，2优先补证，1观察，5暂缓，非立项。
