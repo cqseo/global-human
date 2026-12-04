@@ -41,3 +41,7 @@
 
 ## P05 地方文化数字化候选
 [17项具体数字化候选](opportunities/P05-digitalization.md) · [CSV](opportunities/P05-digitalization-candidates.csv)。从已有文化线索抽样，尚未逐一筛查全部1279条。
+
+## 出海增长 Skill（Overseas Growth OS v2.0）
+[核心 SKILL.md](skills/overseas-seo-growth/SKILL.md) · [使用说明](skills/overseas-seo-growth/README.md) · [参考手册](skills/overseas-seo-growth/references/) · [原文核对](skills/overseas-seo-growth/references/source-verification.md) · [研究数据库模板](skills/overseas-seo-growth/templates/README.md)。
+作为本仓库文化优先研究的补充执行方法：先研究人群与生活场景，再验证需求、关键词和商业价值，按阶段执行 SEO/GEO、产品与转化实验。沿用既有广告型/订阅型双轨及证据分级；不改变既有候选的验收状态。Skill 内 CSV 是空模板；未采集新增数据，也未安装到 Agent。公开仓库仅提交整理后的 Skill，不附原始 PDF/PPT/HTML。版本包说明中的“未写入 GitHub”指打包时的状态。

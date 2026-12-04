@@ -1,0 +1,1 @@
+experiment_id,demand_id,keyword_id,site,stage,hypothesis,control,variant,segment,primary_metric,guardrails,baseline,minimum_effect,sample_target,budget_currency,budget_cap,start_date,end_date,actual_sample,actual_cost,result,uncertainty,counterevidence,decision,next_step,rollback,evidence_url,updated_at

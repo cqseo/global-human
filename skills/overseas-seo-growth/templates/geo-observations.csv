@@ -1,0 +1,1 @@
+observation_id,demand_id,site,platform,mode,country,language,prompt,prompt_origin,observed_at,retrieval_observed,recommended_entities,citation_url,brand_mentioned,site_cited,source_evidence,repeat_group,next_check,notes
