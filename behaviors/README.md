@@ -1,5 +1,5 @@
 # 行为研究索引
-共58条初步桌面研究档案；均有来源，均未完成市场需求验证。
+共66条初步桌面研究档案；均有来源，均未完成市场需求验证。
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
 |[US-001](US/US-001.md)|tax filing|工作与收入／财务|E1|E0|
@@ -83,3 +83,15 @@
 |[GB-006](GB/GB-006.md)|Chatter & Natter|心理与情绪|E1|E0|
 |[AU-004](AU/AU-004.md)|R U OK?|心理与情绪|E1|E0|
 |[ES-003](ES/ES-003.md)|sobremesa|朋友社交|E1|E0|
+
+## 第八批 P12
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[JP-007](JP/JP-007.md)|LINE 着せかえ|消费习惯|E1|E0|
+|[KR-007](KR/KR-007.md)|카카오 이모티콘|消费习惯|E1|E0|
+|[TW-005](TW/TW-005.md)|噗浪河道佈景|网络文化|E1|E0|
+|[HK-003](HK/HK-003.md)|港式 WhatsApp 貼圖|消费习惯|E1|E0|
+|[ID-002](ID/ID-002.md)|koleksi skin Mobile Legends|消费习惯|E1|E0|
+|[BR-002](BR/BR-002.md)|skins / cofre Free Fire|消费习惯|E1|E0|
+|[GB-007](GB/GB-007.md)|fursuit commission|消费习惯|E1|E0|
+|[DE-007](DE/DE-007.md)|Sammelkarten Sammlung / Konvolut|消费习惯|E1|E0|

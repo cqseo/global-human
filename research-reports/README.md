@@ -17,3 +17,5 @@
 - [2026-12-04 P10 第六批数字亚文化与兴趣社群研究](2026-12-04-P10-digital-subcultures.md)
 
 - [2026-12-04 P11 第七批情绪与人际关系研究](2026-12-04-P11-emotions-relationships.md)
+
+- [2026-12-04 P12 第八批虚拟消费与个性装扮](2026-12-04-P12-virtual-consumption.md)
