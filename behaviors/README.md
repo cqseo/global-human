@@ -1,5 +1,5 @@
 # 行为研究索引
-共26条初步桌面研究档案；均有来源，均未完成市场需求验证。
+共34条初步桌面研究档案；均有来源，均未完成市场需求验证。
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
 |[US-001](US/US-001.md)|tax filing|工作与收入／财务|E1|E0|
@@ -35,3 +35,15 @@
 |[MX-001](MX/MX-001.md)|Día de Muertos|文化与家庭|E1|E0|
 |[PH-001](PH/PH-001.md)|online safety / ICT device use|网络与安全|E1|E0|
 |[SA-001](SA/SA-001.md)|إفطار / iftar in Ramadan|文化与家庭|E1|E0|
+
+## 第四批 P08
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[DE-003](DE/DE-003.md)|Kehrwoche|日常生活|E1|E0|
+|[NL-002](NL/NL-002.md)|kraamvisite|家庭生活|E1|E0|
+|[JP-003](JP/JP-003.md)|出産内祝い|家庭生活|E1|E0|
+|[KR-003](KR/KR-003.md)|축의금|恋爱婚姻|E1|E0|
+|[FR-002](FR/FR-002.md)|fête des conscrits|地方习俗|E1|E0|
+|[AU-002](AU/AU-002.md)|community sausage sizzle|地方习俗|E1|E0|
+|[GB-003](GB/GB-003.md)|allotment gardening|日常生活|E1|E0|
+|[ES-002](ES/ES-002.md)|calçotada|饮食文化|E1|E0|
