@@ -214,3 +214,21 @@
 |[PH-009](PH/PH-009.md)|arnis / Palarong Pambansa|体育文化|E1|E0（未研究）|
 |[SA-005](SA/SA-005.md)|سباقات الهجن / مهرجان ولي العهد للهجن|体育文化|E1|E0（未研究）|
 |[TW-009](TW/TW-009.md)|頭城搶孤|传统节日|E1|E0（未研究）|
+
+## P14-K 地方纪念日、祈愿与节庆活动采集
+
+|ID|当地名称|领域|事实等级|市场需求|
+|---|---|---|---|---|
+|[US-005](US/US-005.md)|Juneteenth / Juneteenth Freedom Day|传统节日|E1|E0（未研究）|
+|[GB-011](GB/GB-011.md)|Orchard wassailing|宗教文化|E1|E0（未研究）|
+|[DE-011](DE/DE-011.md)|Martinstradition im Rheinland|传统节日|E1|E0（未研究）|
+|[FR-008](FR/FR-008.md)|Pelote basque|体育文化|E1|E0（未研究）|
+|[CA-008](CA/CA-008.md)|Winterlude / Bal de Neige|传统节日|E1|E0（未研究）|
+|[AU-007](AU/AU-007.md)|NAIDOC Week|传统节日|E1|E0（未研究）|
+|[IT-007](IT/IT-007.md)|Tradizionale Infiorata di Genzano di Roma|地方习俗|E1|E0（未研究）|
+|[NL-008](NL/NL-008.md)|Koningsdag / vrijmarkt|传统节日|E1|E0（未研究）|
+|[HK-007](HK/HK-007.md)|長洲太平清醮 / 搶包山|传统节日|E1|E0（未研究）|
+|[ID-006](ID/ID-006.md)|Nyepi / Hari Raya Nyepi|宗教文化|E1|E0（未研究）|
+|[BR-008](BR/BR-008.md)|Círio de Nazaré / Belém|传统节日|E1|E0（未研究）|
+|[PH-010](PH/PH-010.md)|Ligligan Parul / Giant Lantern Festival|传统节日|E1|E0（未研究）|
+|[SA-006](SA/SA-006.md)|القط العسيري / Al-Qatt Al-Asiri|地方习俗|E1|E0（未研究）|
