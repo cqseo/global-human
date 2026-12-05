@@ -24,3 +24,7 @@
 |合计|320|1279|320|
 
 **结构覆盖与实证覆盖分开。** 320份专题均包含本地候选及10个细分项，320个已有相关本地事实或调查入口，0个缺少本地直接事实。专题验收0/320。完整矩阵见[data/dimension-coverage.csv](../data/dimension-coverage.csv)。
+
+## 发达经济体扩围资料
+
+原矩阵外的 30 个发达经济体已逐一登记首条地方文化资料，见[扩围资料表](../research-reports/2026-12-05-P15-C-advanced-economies-cultural-intake.md)。新增市场的 16 维还在采集。

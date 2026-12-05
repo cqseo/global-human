@@ -163,3 +163,7 @@
 ## P15-B（2026-12-05）
 
 新增 S692 香港电台现场报道。非遗清单车公诞条目沿用 S513，具体页码见[地方资料](../research-reports/2026-12-05-P15-B-temple-rituals-taiwan-hong-kong.md)。
+
+## P15-C（2026-12-05）
+
+新增 S693–S722 共 30 条地方文化来源。原始出处和正文状态见[扩围文化资料](../research-reports/2026-12-05-P15-C-advanced-economies-cultural-intake.md)。

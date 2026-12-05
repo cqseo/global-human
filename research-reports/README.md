@@ -63,3 +63,5 @@
 - [2026-12-05 P15-A 姓名与生日象征原文复核](2026-12-05-P15-A-name-birthday-symbols.md)
 
 - [2026-12-05 P15-B 台湾月老与香港求签资料](2026-12-05-P15-B-temple-rituals-taiwan-hong-kong.md)
+
+- [2026-12-05 P15-C 发达经济体文化资料扩围](2026-12-05-P15-C-advanced-economies-cultural-intake.md)
