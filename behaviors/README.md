@@ -123,3 +123,15 @@
 |[ID-003](ID/ID-003.md)|weton / pasaran|地方习俗|E1|E0|
 |[GB-009](GB/GB-009.md)|birthstones|消费习惯|E1|E0|
 |[KR-010](KR/KR-010.md)|MBTI / 성격 유형 공유|心理与情绪|E1|E0|
+
+## P14-C
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[KR-011](KR/KR-011.md)|태몽 / 태몽화|家庭生活|E1|E0|
+|[TW-007](TW/TW-007.md)|月老 / 紅線|恋爱婚姻|E1|E0|
+|[IT-004](IT/IT-004.md)|Smorfia napoletana|心理与情绪|E1|E0|
+|[BR-004](BR/BR-004.md)|fitinha do Senhor do Bonfim|宗教文化|E1|E0|
+|[US-004](US/US-004.md)|birthday moon phase|心理与情绪|E1|E0|
+|[HK-005](HK/HK-005.md)|吉祥車牌|地方习俗|E1|E0|
+|[JP-009](JP/JP-009.md)|誕生色|心理与情绪|E1|E0|
+|[FR-005](FR/FR-005.md)|popularité du prénom|心理与情绪|E1|E0|
