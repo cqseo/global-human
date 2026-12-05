@@ -11,16 +11,16 @@
 |[意大利](IT/coverage.md)|16|64|16|
 |[荷兰](NL/coverage.md)|16|64|16|
 |[日本](JP/coverage.md)|16|64|16|
-|[韩国](KR/coverage.md)|16|64|15|
+|[韩国](KR/coverage.md)|16|64|16|
 |[台湾](TW/coverage.md)|16|64|16|
 |[香港](HK/coverage.md)|16|64|16|
 |[印度](IN/coverage.md)|16|64|16|
-|[泰国](TH/coverage.md)|16|64|12|
-|[印度尼西亚](ID/coverage.md)|16|64|12|
-|[巴西](BR/coverage.md)|16|64|12|
-|[墨西哥](MX/coverage.md)|16|64|10|
-|[菲律宾](PH/coverage.md)|16|64|13|
-|[沙特阿拉伯](SA/coverage.md)|16|64|13|
-|合计|320|1279|295|
+|[泰国](TH/coverage.md)|16|64|16|
+|[印度尼西亚](ID/coverage.md)|16|64|16|
+|[巴西](BR/coverage.md)|16|64|16|
+|[墨西哥](MX/coverage.md)|16|64|16|
+|[菲律宾](PH/coverage.md)|16|64|16|
+|[沙特阿拉伯](SA/coverage.md)|16|64|16|
+|合计|320|1279|320|
 
-**结构覆盖与实证覆盖分开。** 320份专题均包含本地候选及10个细分项，295个已有相关本地事实或调查入口，25个缺少本地直接事实。专题验收0/320。完整矩阵见[data/dimension-coverage.csv](../data/dimension-coverage.csv)。
+**结构覆盖与实证覆盖分开。** 320份专题均包含本地候选及10个细分项，320个已有相关本地事实或调查入口，0个缺少本地直接事实。专题验收0/320。完整矩阵见[data/dimension-coverage.csv](../data/dimension-coverage.csv)。
