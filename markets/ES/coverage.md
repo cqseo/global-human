@@ -9,14 +9,14 @@
 |05|[恋爱婚姻](05-dating-marriage.md)|4|1|E1-local|
 |06|[朋友社交](06-friendship-social.md)|4|1|E1-local|
 |07|[校园文化](07-campus-culture.md)|4|1|E1-local|
-|08|[职场文化](08-workplace-culture.md)|4|0|E0-seed|
+|08|[职场文化](08-workplace-culture.md)|4|0|E1-local|
 |09|[消费习惯](09-consumer-habits.md)|4|0|E1-local|
-|10|[财务习惯](10-financial-habits.md)|4|0|E0-seed|
+|10|[财务习惯](10-financial-habits.md)|4|0|E1-local|
 |11|[娱乐文化](11-entertainment.md)|4|1|E1-local|
 |12|[体育文化](12-sports-culture.md)|4|1|E1-local|
 |13|[饮食文化](13-food-culture.md)|4|1|E1-local|
-|14|[心理与情绪](14-psychology-emotions.md)|4|0|E0-seed|
+|14|[心理与情绪](14-psychology-emotions.md)|4|0|E1-local|
 |15|[网络文化](15-internet-culture.md)|4|0|E1-local|
-|16|[日常生活](16-daily-life.md)|4|0|E0-seed|
+|16|[日常生活](16-daily-life.md)|4|0|E1-local|
 
 E1-local仅表示有相关事实、统计摘录或本地调查入口，不等于专题已验收；E0-seed表示候选尚未核实。所有市场需求E0。

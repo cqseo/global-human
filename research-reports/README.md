@@ -55,3 +55,5 @@
 - [2026-12-05 P14-P 节庆表演、职业传承与地方生活采集](2026-12-05-P14-P-performances-and-community.md)
 
 - [2026-12-05 P14-Q 家庭、邻里、职场与地方节庆资料](2026-12-05-P14-Q-family-neighbors-and-work.md)
+
+- [2026-12-05 P14-R 工作、家庭与日常行为的本地调查](2026-12-05-P14-R-daily-life-and-survey-evidence.md)

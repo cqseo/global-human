@@ -1,12 +1,12 @@
 # 意大利 · 10 财务习惯
 档案ID：IT-10；市场：IT；研究语言：it-IT；版本：2026-12-02。
-状态：研究种子已整理，本维度本地事实与参与率待核。市场需求 E0。
+状态：已有本地证据或调查入口 E1。需求 E0，专题未验收。
 
 ## 1. 本地人群和情境
 市场切片：北中南、地方传统、家庭、通勤、游客与居民。目标角色：成年收入者、家庭管理者、自雇者、退休者。按实际参与度、年龄、地区、语言、设备分层，保留不参与者；不以国籍预测个人性格。
 ## 2. 已有证据与事实
 - 暂无独立行为事实档案直接覆盖本专题。
-- 尚未提取本专题当地统计量；未知不等于0。
+- 意大利央行发布 2022 家庭收支调查结果，提供家庭财务行为的调查入口。 依调查年份及家庭抽样口径；本条未提取结果表。 S647 [Banca d'Italia - Indagine sui bilanci delle famiglie italiane nell'anno 2022](https://www.bancaditalia.it/media/notizia/indagine-sui-bilanci-delle-famiglie-italiane-nell-anno-2022/?com.dotmarketing.htmlpage.language=102&dotcache=refresh)（索引摘录）
 ## 3. 当地具体研究种子
 以下是研究者提出的本地词汇/行为切入点，未经本地使用频率、搜索量或真实痛点验证。并非当地居民普遍参与的断言。
 |候选ID|当地词/行为|下一步|等级|

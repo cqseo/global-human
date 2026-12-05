@@ -1,12 +1,12 @@
 # 西班牙 · 16 日常生活
 档案ID：ES-16；市场：ES；研究语言：es-ES；自治区语言；版本：2026-12-02。
-状态：研究种子已整理，本维度本地事实与参与率待核。市场需求 E0。
+状态：已有本地证据或调查入口 E1。需求 E0，专题未验收。
 
 ## 1. 本地人群和情境
 市场切片：自治区、城市/乡村、当地语与卡斯蒂利亚语。目标角色：独居者、家庭、通勤者、租客、老年人、新居民。按实际参与度、年龄、地区、语言、设备分层，保留不参与者；不以国籍预测个人性格。
 ## 2. 已有证据与事实
 - 暂无独立行为事实档案直接覆盖本专题。
-- 尚未提取本专题当地统计量；未知不等于0。
+- 西班牙 INE 的时间使用专题资料以 2009–2010 调查为历史入口，按日常活动划分时间。 历史调查不能当作现今生活习惯的比例。 S642 [Empleo del tiempo, conciliación trabajo y familia (actualizado 23 mayo 2014)](https://www.ine.es/ss/Satellite?blobcol=urldata&blobheader=application%2Fpdf&blobheadername1=Content-Disposition&blobheadervalue1=attachment%3B+filename%3DMujeres_y_hombres_2014.pdf&blobkey=urldata&blobtable=MungoBlobs&blobwhere=459%2F130%2FMujeres+y+hombres+2014%2C0.pdf&ssbinary=true#page=373)（索引摘录）
 ## 3. 当地具体研究种子
 以下是研究者提出的本地词汇/行为切入点，未经本地使用频率、搜索量或真实痛点验证。并非当地居民普遍参与的断言。
 |候选ID|当地词/行为|下一步|等级|

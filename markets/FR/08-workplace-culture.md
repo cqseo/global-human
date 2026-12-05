@@ -1,12 +1,12 @@
 # 法国 · 08 职场文化
 档案ID：FR-08；市场：FR；研究语言：fr-FR；海外地区分开；版本：2026-12-02。
-状态：研究种子已整理，本维度本地事实与参与率待核。市场需求 E0。
+状态：已有本地证据或调查入口 E1。需求 E0，专题未验收。
 
 ## 1. 本地人群和情境
 市场切片：学区、本土/海外、年龄、家庭、职业。目标角色：求职者、受雇者、轮班工人、小雇主、自由职业者。按实际参与度、年龄、地区、语言、设备分层，保留不参与者；不以国籍预测个人性格。
 ## 2. 已有证据与事实
 - 暂无独立行为事实档案直接覆盖本专题。
-- 尚未提取本专题当地统计量；未知不等于0。
+- 法国 Dares 发布研究，比较疫情以来雇员远程办公的实践变化。 法国雇员调查入口，尚未逐表提取分组数值。 S630 [Comment évolue la pratique du télétravail depuis la crise sanitaire ?](https://dares.travail-emploi.gouv.fr/sites/default/files/f95255940883215ce680c6bde03f144f/Dares_Analyses_Comment_%C3%A9volue_la_pratique_du_t%C3%A9l%C3%A9travail_depuis_la_crise_sanitaire.pdf#page=1)（索引摘录）
 ## 3. 当地具体研究种子
 以下是研究者提出的本地词汇/行为切入点，未经本地使用频率、搜索量或真实痛点验证。并非当地居民普遍参与的断言。
 |候选ID|当地词/行为|下一步|等级|
