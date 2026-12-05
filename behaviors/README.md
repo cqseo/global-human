@@ -146,3 +146,12 @@
 |[IN-002](IN/IN-002.md)|नामकरण / नक्षत्र|宗教文化|E1|E0|
 |[PH-004](PH/PH-004.md)|sukob / pamahiin|恋爱婚姻|E1|E0|
 |[CA-002](CA/CA-002.md)|danse de l’aîné célibataire|恋爱婚姻|E1|E0|
+
+## P14-E
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[KR-012](KR/KR-012.md)|퍼스널컬러|消费习惯|E1|E0|
+|[SA-002](SA/SA-002.md)|اسمك بالخط العربي|消费习惯|E1|E0|
+|[NL-005](NL/NL-005.md)|vernoeming / Nederlandse voornamenbank|心理与情绪|E1|E0|
+|[CA-003](CA/CA-003.md)|Maple Leaf Tartan / provincial tartan|地方习俗|E1|E0|
+|[TH-003](TH/TH-003.md)|พระเครื่อง / บันทึกพระเครื่อง|宗教文化|E1|E0|

@@ -29,3 +29,5 @@
 - [2026-12-05 P14-C 梦境、象征物、民间祈愿及身份纪念](2026-12-05-P14-C-dreams-symbols.md)
 
 - [2026-12-05 P14-D 民间禁忌、象征物及文化消费](2026-12-05-P14-D-folklore-symbolic-consumption.md)
+
+- [2026-12-05 P14-E 审美认同、姓名历史与象征性消费](2026-12-05-P14-E-identity-aesthetics.md)
