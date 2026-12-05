@@ -178,3 +178,15 @@
 |[IN-003](IN/IN-003.md)|பல்லாங்குழி / Pallanguzhi|娱乐文化|E1|E0（未研究）|
 |[SA-004](SA/SA-004.md)|الكيرم / Carrom|娱乐文化|E1|E0（未研究）|
 |[PH-007](PH/PH-007.md)|pagmamano / mano po|日常生活|E1|E0（未研究）|
+
+## P14-I 文化采集
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[FR-006](FR/FR-006.md)|repas gastronomique des Français|饮食文化|E1|E0（未研究）|
+|[CA-006](CA/CA-006.md)|temps des sucres / cabane à sucre|饮食文化|E1|E0（未研究）|
+|[IN-004](IN/IN-004.md)|langar / seva|朋友社交|E1|E0（未研究）|
+|[PH-008](PH/PH-008.md)|Brigada Eskwela / Bayanihan sa Paaralan|校园文化|E1|E0（未研究）|
+|[MX-004](MX/MX-004.md)|cocina tradicional mexicana / cocineras tradicionales de Michoacán|饮食文化|E1|E0（未研究）|
+|[BR-006](BR/BR-006.md)|modos de fazer o Queijo Minas Artesanal|饮食文化|E1|E0（未研究）|
+|[TH-005](TH/TH-005.md)|ต้มยำกุ้ง / Tomyum Kung|饮食文化|E1|E0（未研究）|
+|[IT-006](IT/IT-006.md)|cerca e cavatura del tartufo / tartufai|饮食文化|E1|E0（未研究）|
