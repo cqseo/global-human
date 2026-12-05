@@ -8,7 +8,7 @@
 |04|[家庭生活](04-family-life.md)|4|1|E1-local|
 |05|[恋爱婚姻](05-dating-marriage.md)|4|1|E1-local|
 |06|[朋友社交](06-friendship-social.md)|4|1|E1-local|
-|07|[校园文化](07-campus-culture.md)|4|0|E0-seed|
+|07|[校园文化](07-campus-culture.md)|4|1|E1-local|
 |08|[职场文化](08-workplace-culture.md)|4|0|E0-seed|
 |09|[消费习惯](09-consumer-habits.md)|4|0|E0-seed|
 |10|[财务习惯](10-financial-habits.md)|4|1|E1-local|

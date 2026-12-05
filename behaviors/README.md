@@ -254,3 +254,18 @@
 |[MX-006](MX/MX-006.md)|Susto / espanto|心理与情绪|E1|E0（未研究）|
 |[PH-011](PH/PH-011.md)|Bibingka / puto bumbong|饮食文化|E1|E0（未研究）|
 |[SA-007](SA/SA-007.md)|القهوة السعودية / إكرام الضيف|日常生活|E1|E0（未研究）|
+
+## P14-M 邻里协作、校园与地方民俗采集
+
+|ID|当地名称|领域|事实等级|市场需求|
+|---|---|---|---|---|
+|[US-007](US/US-007.md)|Groundhog Day / Punxsutawney Phil|地方习俗|E1|E0（未研究）|
+|[DE-012](DE/DE-012.md)|Deutsche Brotkultur|饮食文化|E1|E0（未研究）|
+|[FR-009](FR/FR-009.md)|Fête des Voisins|朋友社交|E1|E0（未研究）|
+|[CA-010](CA/CA-010.md)|Terry Fox School Run|校园文化|E1|E0（未研究）|
+|[AU-009](AU/AU-009.md)|Children’s Book Week / book parade|校园文化|E1|E0（未研究）|
+|[NL-010](NL/NL-010.md)|Buurtmoestuin / buurttuin|日常生活|E1|E0（未研究）|
+|[JP-013](JP/JP-013.md)|カラオケボックス|娱乐文化|E1|E0（未研究）|
+|[TH-008](TH/TH-008.md)|ลงแขกเกี่ยวข้าว|朋友社交|E1|E0（未研究）|
+|[BR-010](BR/BR-010.md)|Mutirão de limpeza|朋友社交|E1|E0（未研究）|
+|[SA-008](SA/SA-008.md)|فعاليات اليوم الوطني السعودي في المدارس|校园文化|E1|E0（未研究）|

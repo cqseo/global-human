@@ -45,3 +45,5 @@
 - [2026-12-05 P14-K 地方纪念日、祈愿与节庆活动采集](2026-12-05-P14-K-rituals-and-local-celebrations.md)
 
 - [2026-12-05 P14-L 家庭饮食、民间表达与社区活动采集](2026-12-05-P14-L-households-and-community-practices.md)
+
+- [2026-12-05 P14-M 邻里协作、校园与地方民俗采集](2026-12-05-P14-M-neighborhood-and-school-life.md)

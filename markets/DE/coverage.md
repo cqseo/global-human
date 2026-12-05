@@ -14,7 +14,7 @@
 |10|[财务习惯](10-financial-habits.md)|4|0|E0-seed|
 |11|[娱乐文化](11-entertainment.md)|4|1|E1-local|
 |12|[体育文化](12-sports-culture.md)|4|1|E1-local|
-|13|[饮食文化](13-food-culture.md)|4|0|E0-seed|
+|13|[饮食文化](13-food-culture.md)|4|1|E1-local|
 |14|[心理与情绪](14-psychology-emotions.md)|4|1|E1-local|
 |15|[网络文化](15-internet-culture.md)|4|0|E0-seed|
 |16|[日常生活](16-daily-life.md)|4|2|E1-local|
