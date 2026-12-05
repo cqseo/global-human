@@ -155,3 +155,14 @@
 |[NL-005](NL/NL-005.md)|vernoeming / Nederlandse voornamenbank|心理与情绪|E1|E0|
 |[CA-003](CA/CA-003.md)|Maple Leaf Tartan / provincial tartan|地方习俗|E1|E0|
 |[TH-003](TH/TH-003.md)|พระเครื่อง / บันทึกพระเครื่อง|宗教文化|E1|E0|
+
+## P14-G 文化事实采集
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[CA-004](CA/CA-004.md)|Mummering / janneying|娱乐文化|E1|E0（暂不研究）|
+|[SA-003](SA/SA-003.md)|المجلس / Majlis|朋友社交|E1|E0（暂不研究）|
+|[NL-006](NL/NL-006.md)|Sint Maarten / lampionnen|宗教文化|E1|E0（暂不研究）|
+|[ES-005](ES/ES-005.md)|Romería del Rocío|宗教文化|E1|E0（暂不研究）|
+|[IT-005](IT/IT-005.md)|presepe napoletano|宗教文化|E1|E0（暂不研究）|
+|[PH-005](PH/PH-005.md)|Pabasa ng Pasyon|宗教文化|E1|E0（暂不研究）|
+|[PH-006](PH/PH-006.md)|Visita Iglesia|宗教文化|E1|E0（暂不研究）|

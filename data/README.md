@@ -42,3 +42,6 @@ behaviors.csv现102条，sources.csv现383条；dimension-coverage.csv现134/320
 
 ## P14-F（2026-12-05）
 102行为不变；400来源；134/320专题证据入口不变；4个原行为补充事实和竞争。需求仍E0。
+
+## P14-G（2026-12-05）
+behaviors.csv现109条，sources.csv现417条；dimension-coverage.csv现140/320有初步本地证据入口，180待补。原1279种子保留，需求字段暂不研究，不新增机会清单。
