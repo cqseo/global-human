@@ -5,7 +5,7 @@
 |[英国](GB/coverage.md)|16|64|10|
 |[德国](DE/coverage.md)|16|64|8|
 |[法国](FR/coverage.md)|16|64|6|
-|[加拿大](CA/coverage.md)|16|64|5|
+|[加拿大](CA/coverage.md)|16|64|6|
 |[澳大利亚](AU/coverage.md)|16|64|6|
 |[西班牙](ES/coverage.md)|16|64|8|
 |[意大利](IT/coverage.md)|16|64|7|
@@ -14,13 +14,13 @@
 |[韩国](KR/coverage.md)|16|64|10|
 |[台湾](TW/coverage.md)|16|64|10|
 |[香港](HK/coverage.md)|16|64|6|
-|[印度](IN/coverage.md)|16|64|3|
-|[泰国](TH/coverage.md)|16|64|5|
-|[印度尼西亚](ID/coverage.md)|16|64|6|
-|[巴西](BR/coverage.md)|16|64|5|
-|[墨西哥](MX/coverage.md)|16|64|4|
-|[菲律宾](PH/coverage.md)|16|64|5|
-|[沙特阿拉伯](SA/coverage.md)|16|64|7|
-|合计|320|1279|140|
+|[印度](IN/coverage.md)|16|64|4|
+|[泰国](TH/coverage.md)|16|64|6|
+|[印度尼西亚](ID/coverage.md)|16|64|7|
+|[巴西](BR/coverage.md)|16|64|6|
+|[墨西哥](MX/coverage.md)|16|64|5|
+|[菲律宾](PH/coverage.md)|16|64|6|
+|[沙特阿拉伯](SA/coverage.md)|16|64|8|
+|合计|320|1279|148|
 
-**结构覆盖与实证覆盖分开。** 320份专题均包含本地候选及10个细分项，140个已有相关本地事实或调查入口，180个缺少本地直接事实。专题验收0/320。完整矩阵见[data/dimension-coverage.csv](../data/dimension-coverage.csv)。
+**结构覆盖与实证覆盖分开。** 320份专题均包含本地候选及10个细分项，148个已有相关本地事实或调查入口，172个缺少本地直接事实。专题验收0/320。完整矩阵见[data/dimension-coverage.csv](../data/dimension-coverage.csv)。
