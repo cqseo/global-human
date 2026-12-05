@@ -56,3 +56,6 @@
 
 ## P14-A
 [日本诞生花观察](P14-A-local-behaviors.md) · [CSV](P14-A-local-behaviors.csv)；0立项。
+
+## P14-B
+[7条新行为及候选](P14-B-local-behaviors.md) · [CSV](P14-B-local-behaviors.csv)，1优先补证、3观察、2暂缓、1仅文化研究。
