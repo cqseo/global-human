@@ -11,7 +11,7 @@
 |07|[校园文化](07-campus-culture.md)|4|1|E1-local|
 |08|[职场文化](08-workplace-culture.md)|4|1|E1-local|
 |09|[消费习惯](09-consumer-habits.md)|4|1|E1-local|
-|10|[财务习惯](10-financial-habits.md)|4|0|E0-seed|
+|10|[财务习惯](10-financial-habits.md)|4|1|E1-local|
 |11|[娱乐文化](11-entertainment.md)|4|1|E1-local|
 |12|[体育文化](12-sports-culture.md)|4|1|E1-local|
 |13|[饮食文化](13-food-culture.md)|4|1|E1-local|

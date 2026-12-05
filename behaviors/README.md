@@ -284,3 +284,17 @@
 |[ID-008](ID/ID-008.md)|Siraman / Dhaup Ageng|恋爱婚姻|E1|E0（未研究）|
 |[MX-007](MX/MX-007.md)|Bodas colectivas / matrimonios colectivos|恋爱婚姻|E1|E0（未研究）|
 |[PH-012](PH/PH-012.md)|Maginhawa Community Pantry / bayanihan|朋友社交|E1|E0（未研究）|
+
+## P14-O 朝圣、邻里活动与家庭传统采集
+
+|ID|当地名称|领域|事实等级|市场需求|
+|---|---|---|---|---|
+|[GB-012](GB/GB-012.md)|Afternoon tea|饮食文化|E1|E0（未研究）|
+|[DE-014](DE/DE-014.md)|Sternsingen|宗教文化|E1|E0（未研究）|
+|[CA-011](CA/CA-011.md)|Lac Ste Anne Pilgrimage / Wakamne|宗教文化|E1|E0（未研究）|
+|[AU-011](AU/AU-011.md)|Victorian Festival of Diwali|宗教文化|E1|E0（未研究）|
+|[NL-011](NL/NL-011.md)|Burendag|朋友社交|E1|E0（未研究）|
+|[JP-015](JP/JP-015.md)|お年玉 / おこづかい|财务习惯|E1|E0（未研究）|
+|[IN-008](IN/IN-008.md)|Bal Sansad|校园文化|E1|E0（未研究）|
+|[TH-009](TH/TH-009.md)|พิธีไหว้ครู|校园文化|E1|E0（未研究）|
+|[SA-009](SA/SA-009.md)|ليلة الحناء / الغُمرة|恋爱婚姻|E1|E0（未研究）|

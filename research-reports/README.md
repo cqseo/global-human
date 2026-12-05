@@ -49,3 +49,5 @@
 - [2026-12-05 P14-M 邻里协作、校园与地方民俗采集](2026-12-05-P14-M-neighborhood-and-school-life.md)
 
 - [2026-12-05 P14-N 婚嫁、入学与家庭社区仪式采集](2026-12-05-P14-N-weddings-and-school-rituals.md)
+
+- [2026-12-05 P14-O 朝圣、邻里活动与家庭传统采集](2026-12-05-P14-O-pilgrimage-neighborhood-family.md)
