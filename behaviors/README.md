@@ -166,3 +166,15 @@
 |[IT-005](IT/IT-005.md)|presepe napoletano|宗教文化|E1|E0（暂不研究）|
 |[PH-005](PH/PH-005.md)|Pabasa ng Pasyon|宗教文化|E1|E0（暂不研究）|
 |[PH-006](PH/PH-006.md)|Visita Iglesia|宗教文化|E1|E0（暂不研究）|
+
+## P14-H 文化采集
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[CA-005](CA/CA-005.md)|Kitchen party|朋友社交|E1|E0（未研究）|
+|[BR-005](BR/BR-005.md)|roda de choro|娱乐文化|E1|E0（未研究）|
+|[TH-004](TH/TH-004.md)|ไหว้ / wai|日常生活|E1|E0（未研究）|
+|[ID-004](ID/ID-004.md)|arisan / silaturahmi|朋友社交|E1|E0（未研究）|
+|[MX-003](MX/MX-003.md)|lotería mexicana|娱乐文化|E1|E0（未研究）|
+|[IN-003](IN/IN-003.md)|பல்லாங்குழி / Pallanguzhi|娱乐文化|E1|E0（未研究）|
+|[SA-004](SA/SA-004.md)|الكيرم / Carrom|娱乐文化|E1|E0（未研究）|
+|[PH-007](PH/PH-007.md)|pagmamano / mano po|日常生活|E1|E0（未研究）|
