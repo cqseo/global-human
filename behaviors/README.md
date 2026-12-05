@@ -269,3 +269,18 @@
 |[TH-008](TH/TH-008.md)|ลงแขกเกี่ยวข้าว|朋友社交|E1|E0（未研究）|
 |[BR-010](BR/BR-010.md)|Mutirão de limpeza|朋友社交|E1|E0（未研究）|
 |[SA-008](SA/SA-008.md)|فعاليات اليوم الوطني السعودي في المدارس|校园文化|E1|E0（未研究）|
+
+## P14-N 婚嫁、入学与家庭社区仪式采集
+
+|ID|当地名称|领域|事实等级|市场需求|
+|---|---|---|---|---|
+|[DE-013](DE/DE-013.md)|Polterabend|恋爱婚姻|E1|E0（未研究）|
+|[FR-010](FR/FR-010.md)|Mariage civil à la mairie|恋爱婚姻|E1|E0（未研究）|
+|[AU-010](AU/AU-010.md)|Christmas Day at the beach|家庭生活|E1|E0（未研究）|
+|[HK-009](HK/HK-009.md)|過大禮 / 香港華人婚嫁禮儀|恋爱婚姻|E1|E0（未研究）|
+|[JP-014](JP/JP-014.md)|入学式 / ランドセル|校园文化|E1|E0（未研究）|
+|[TW-011](TW/TW-011.md)|畢業典禮 / 撥穗典禮|校园文化|E1|E0（未研究）|
+|[IN-007](IN/IN-007.md)|Mappila wedding / Puyyapla|恋爱婚姻|E1|E0（未研究）|
+|[ID-008](ID/ID-008.md)|Siraman / Dhaup Ageng|恋爱婚姻|E1|E0（未研究）|
+|[MX-007](MX/MX-007.md)|Bodas colectivas / matrimonios colectivos|恋爱婚姻|E1|E0（未研究）|
+|[PH-012](PH/PH-012.md)|Maginhawa Community Pantry / bayanihan|朋友社交|E1|E0（未研究）|

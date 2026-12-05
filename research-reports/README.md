@@ -47,3 +47,5 @@
 - [2026-12-05 P14-L 家庭饮食、民间表达与社区活动采集](2026-12-05-P14-L-households-and-community-practices.md)
 
 - [2026-12-05 P14-M 邻里协作、校园与地方民俗采集](2026-12-05-P14-M-neighborhood-and-school-life.md)
+
+- [2026-12-05 P14-N 婚嫁、入学与家庭社区仪式采集](2026-12-05-P14-N-weddings-and-school-rituals.md)
