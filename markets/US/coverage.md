@@ -17,6 +17,6 @@
 |13|[饮食文化](13-food-culture.md)|4|0|E1-local|
 |14|[心理与情绪](14-psychology-emotions.md)|4|1|E1-local|
 |15|[网络文化](15-internet-culture.md)|4|0|E1-local|
-|16|[日常生活](16-daily-life.md)|4|0|E0-seed|
+|16|[日常生活](16-daily-life.md)|4|1|E1-local|
 
 E1-local仅表示有相关事实、统计摘录或本地调查入口，不等于专题已验收；E0-seed表示候选尚未核实。所有市场需求E0。

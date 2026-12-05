@@ -232,3 +232,25 @@
 |[BR-008](BR/BR-008.md)|Círio de Nazaré / Belém|传统节日|E1|E0（未研究）|
 |[PH-010](PH/PH-010.md)|Ligligan Parul / Giant Lantern Festival|传统节日|E1|E0（未研究）|
 |[SA-006](SA/SA-006.md)|القط العسيري / Al-Qatt Al-Asiri|地方习俗|E1|E0（未研究）|
+
+## P14-L 家庭饮食、民间表达与社区活动采集
+
+|ID|当地名称|领域|事实等级|市场需求|
+|---|---|---|---|---|
+|[US-006](US/US-006.md)|Tool Lending Library|日常生活|E1|E0（未研究）|
+|[CA-009](CA/CA-009.md)|Thanksgiving / Action de grâce|家庭生活|E1|E0（未研究）|
+|[AU-008](AU/AU-008.md)|Damper|饮食文化|E1|E0（未研究）|
+|[ES-007](ES/ES-007.md)|Gegants / cercavila de gegants|娱乐文化|E1|E0（未研究）|
+|[IT-008](IT/IT-008.md)|Gruppi di lettura|朋友社交|E1|E0（未研究）|
+|[NL-009](NL/NL-009.md)|Haring happen / Vlaggetjesdag|饮食文化|E1|E0（未研究）|
+|[JP-012](JP/JP-012.md)|ラジオ体操 / 夏期巡回ラジオ体操・みんなの体操会|体育文化|E1|E0（未研究）|
+|[KR-014](KR/KR-014.md)|김장 / 김장문화|饮食文化|E1|E0（未研究）|
+|[TW-010](TW/TW-010.md)|新丁粄 / 東勢元宵新丁粄節|饮食文化|E1|E0（未研究）|
+|[HK-008](HK/HK-008.md)|樂施毅行者 / Oxfam Trailwalker|体育文化|E1|E0（未研究）|
+|[IN-006](IN/IN-006.md)|Onasadya / ഓണസദ്യ|饮食文化|E1|E0（未研究）|
+|[TH-007](TH/TH-007.md)|หนังตะลุง / บ้านหนังตะลุงสุชาติ|娱乐文化|E1|E0（未研究）|
+|[ID-007](ID/ID-007.md)|Makan bajamba|饮食文化|E1|E0（未研究）|
+|[BR-009](BR/BR-009.md)|Festa junina na escola|校园文化|E1|E0（未研究）|
+|[MX-006](MX/MX-006.md)|Susto / espanto|心理与情绪|E1|E0（未研究）|
+|[PH-011](PH/PH-011.md)|Bibingka / puto bumbong|饮食文化|E1|E0（未研究）|
+|[SA-007](SA/SA-007.md)|القهوة السعودية / إكرام الضيف|日常生活|E1|E0（未研究）|

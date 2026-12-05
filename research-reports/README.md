@@ -43,3 +43,5 @@
 - [2026-12-05 P14-J 地方节庆、体育与饮食象征采集](2026-12-05-P14-J-local-sport-and-festivals.md)
 
 - [2026-12-05 P14-K 地方纪念日、祈愿与节庆活动采集](2026-12-05-P14-K-rituals-and-local-celebrations.md)
+
+- [2026-12-05 P14-L 家庭饮食、民间表达与社区活动采集](2026-12-05-P14-L-households-and-community-practices.md)
