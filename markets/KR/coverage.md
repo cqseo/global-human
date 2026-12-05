@@ -2,9 +2,9 @@
 语言：ko-KR；切片：学生、职场、独居、家庭、兴趣社群。下表16份专题均已建立并写入本地研究种子，未完成全面实证。
 |编号|专题|本地候选|既有行为关联|证据状态|
 |---|---|---:|---:|---|
-|01|[传统节日](01-traditional-festivals.md)|4|0|E0-seed|
+|01|[传统节日](01-traditional-festivals.md)|4|1|E1-local|
 |02|[地方习俗](02-local-customs.md)|4|1|E1-local|
-|03|[宗教文化](03-religious-culture.md)|4|0|E0-seed|
+|03|[宗教文化](03-religious-culture.md)|4|1|E1-local|
 |04|[家庭生活](04-family-life.md)|4|1|E1-local|
 |05|[恋爱婚姻](05-dating-marriage.md)|4|1|E1-local|
 |06|[朋友社交](06-friendship-social.md)|4|1|E1-local|
