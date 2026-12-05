@@ -68,3 +68,6 @@
 
 ## P14-E
 [5条新行为及候选](P14-E-local-behaviors.md) · [CSV](P14-E-local-behaviors.csv)，1观察、3暂缓、1仅文化研究，无新增优先立项候选。
+
+## P14-F 最新复核
+[复核CSV](P14-F-priority-review.csv) · [报告](../research-reports/2026-12-05-P14-F-demand-validation.md)；1优先补证、2观察、1暂缓。历史批次为快照，以最新复核为准。
