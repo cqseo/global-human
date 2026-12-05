@@ -59,3 +59,5 @@
 - [2026-12-05 P14-R 工作、家庭与日常行为的本地调查](2026-12-05-P14-R-daily-life-and-survey-evidence.md)
 
 - [2026-12-05 P14-S 补齐 320 个专题的本地证据入口](2026-12-05-P14-S-local-evidence-coverage-complete.md)
+
+- [2026-12-05 P15-A 姓名与生日象征原文复核](2026-12-05-P15-A-name-birthday-symbols.md)
