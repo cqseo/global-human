@@ -159,3 +159,7 @@
 ## P15-A（2026-12-05）
 
 新增 S686–S691 共 6 条。沿用旧来源编号登记正文复核情况及其局限，见[三地对照](../research-reports/2026-12-05-P15-A-name-birthday-symbols.md)。
+
+## P15-B（2026-12-05）
+
+新增 S692 香港电台现场报道。非遗清单车公诞条目沿用 S513，具体页码见[地方资料](../research-reports/2026-12-05-P15-B-temple-rituals-taiwan-hong-kong.md)。
