@@ -62,3 +62,6 @@
 
 ## P14-C
 [8条新行为及候选](P14-C-local-behaviors.md) · [CSV](P14-C-local-behaviors.csv)，2优先补证、2观察、2暂缓、2仅文化研究。
+
+## P14-D
+[7条新行为及候选](P14-D-local-behaviors.md) · [CSV](P14-D-local-behaviors.csv)，1优先补证、2观察、2暂缓、2仅文化研究。

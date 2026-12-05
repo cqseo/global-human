@@ -33,3 +33,6 @@ behaviors.csv现82条，sources.csv现283条；dimension-coverage.csv现118/320�
 
 ## P14-C（2026-12-05）
 behaviors.csv现90条，sources.csv现319条；dimension-coverage.csv现124/320有初步本地证据入口，196待补。新增候选见../opportunities/P14-C-local-behaviors.csv；原1279种子不变。
+
+## P14-D（2026-12-05）
+behaviors.csv现97条，sources.csv现355条；dimension-coverage.csv现130/320有初步本地证据入口，190待补。新增候选见../opportunities/P14-D-local-behaviors.csv；原1279种子不变。

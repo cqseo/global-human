@@ -27,3 +27,5 @@
 - [2026-12-05 P14-B 象征性文化与自我探索](2026-12-05-P14-B-symbolic-culture.md)
 
 - [2026-12-05 P14-C 梦境、象征物、民间祈愿及身份纪念](2026-12-05-P14-C-dreams-symbols.md)
+
+- [2026-12-05 P14-D 民间禁忌、象征物及文化消费](2026-12-05-P14-D-folklore-symbolic-consumption.md)

@@ -135,3 +135,14 @@
 |[HK-005](HK/HK-005.md)|吉祥車牌|地方习俗|E1|E0|
 |[JP-009](JP/JP-009.md)|誕生色|心理与情绪|E1|E0|
 |[FR-005](FR/FR-005.md)|popularité du prénom|心理与情绪|E1|E0|
+
+## P14-D
+|ID|当地名称|领域|事实等级|需求等级|
+|---|---|---|---|---|
+|[MX-002](MX/MX-002.md)|exvoto / retablo|宗教文化|E1|E0|
+|[ES-004](ES/ES-004.md)|arras de boda|恋爱婚姻|E1|E0|
+|[JP-010](JP/JP-010.md)|厄年 / 数え年|宗教文化|E1|E0|
+|[AU-005](AU/AU-005.md)|Australian birth flowers|消费习惯|E1|E0|
+|[IN-002](IN/IN-002.md)|नामकरण / नक्षत्र|宗教文化|E1|E0|
+|[PH-004](PH/PH-004.md)|sukob / pamahiin|恋爱婚姻|E1|E0|
+|[CA-002](CA/CA-002.md)|danse de l’aîné célibataire|恋爱婚姻|E1|E0|
