@@ -39,3 +39,5 @@
 - [2026-12-05 P14-H 日常社交与娱乐文化资料采集](2026-12-05-P14-H-daily-social-culture.md)
 
 - [2026-12-05 P14-I 家庭饮食与社区互助文化采集](2026-12-05-P14-I-food-community-culture.md)
+
+- [2026-12-05 P14-J 地方节庆、体育与饮食象征采集](2026-12-05-P14-J-local-sport-and-festivals.md)

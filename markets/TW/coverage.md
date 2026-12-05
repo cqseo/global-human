@@ -2,7 +2,7 @@
 语言：zh-Hant-TW；台语等按情境；切片：地方、年龄、社群、语言、家庭和参与程度。下表16份专题均已建立并写入本地研究种子，未完成全面实证。
 |编号|专题|本地候选|既有行为关联|证据状态|
 |---|---|---:|---:|---|
-|01|[传统节日](01-traditional-festivals.md)|4|0|E0-seed|
+|01|[传统节日](01-traditional-festivals.md)|4|1|E1-local|
 |02|[地方习俗](02-local-customs.md)|4|1|E1-local|
 |03|[宗教文化](03-religious-culture.md)|4|1|E1-local|
 |04|[家庭生活](04-family-life.md)|4|1|E1-local|
@@ -13,7 +13,7 @@
 |09|[消费习惯](09-consumer-habits.md)|4|1|E1-local|
 |10|[财务习惯](10-financial-habits.md)|4|1|E1-local|
 |11|[娱乐文化](11-entertainment.md)|4|1|E1-local|
-|12|[体育文化](12-sports-culture.md)|4|0|E0-seed|
+|12|[体育文化](12-sports-culture.md)|4|1|E1-local|
 |13|[饮食文化](13-food-culture.md)|4|0|E0-seed|
 |14|[心理与情绪](14-psychology-emotions.md)|4|0|E0-seed|
 |15|[网络文化](15-internet-culture.md)|4|1|E1-local|
