@@ -30,3 +30,5 @@
 原矩阵外的 30 个发达经济体已逐一登记首条地方文化资料，见[扩围资料表](../research-reports/2026-12-05-P15-C-advanced-economies-cultural-intake.md)。新增市场的 16 维还在采集。
 
 新增市场已按同样的 16 个维度建档。首批补齐 7 个新增市场的 27 个专题证据入口，新增 27 条来源。新增 30 个市场的 16 维矩阵已建档，共 480 格。其中 57 格有来源，423 格待采集。[扩围矩阵](../data/advanced-economy-dimension-coverage.csv)。
+
+2026-12-06 扩围更新。补入 32 个专题的本地文化或统计入口，新增 32 条来源。扩围 30 市场的 480 个专题中，89 个已有资料、391 个待采集。[本批记录](../research-reports/2026-12-06-P15-E-households-schools-and-sports.md)。

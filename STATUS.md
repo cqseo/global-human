@@ -147,3 +147,7 @@
 ## P15-D 扩围市场 16 维采集（2026-12-06）
 
 首批补齐 7 个新增市场的 27 个专题证据入口，新增 27 条来源。新增 30 个市场的 16 维矩阵已建档，共 480 格。其中 57 格有来源，423 格待采集。[资料记录](research-reports/2026-12-06-P15-D-expanded-market-dimension-collection.md) · [扩围矩阵](data/advanced-economy-dimension-coverage.csv)。
+
+## P15-E 家庭、校园与日常参与（2026-12-06）
+
+补入 32 个专题的本地文化或统计入口，新增 32 条来源。扩围 30 市场的 480 个专题中，89 个已有资料、391 个待采集。[本批记录](research-reports/2026-12-06-P15-E-households-schools-and-sports.md)。

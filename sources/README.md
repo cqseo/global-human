@@ -171,3 +171,7 @@
 ## P15-D（2026-12-06）
 
 新增 27 条地方文化和统计来源，见[本批原文索引](../research-reports/2026-12-06-P15-D-expanded-market-dimension-collection.md)。
+
+## P15-E（2026-12-06）
+
+新增 32 条。[原文索引](../research-reports/2026-12-06-P15-E-households-schools-and-sports.md)。
