@@ -34,3 +34,5 @@
 2026-12-06 扩围更新。补入 32 个专题的本地文化或统计入口，新增 32 条来源。扩围 30 市场的 480 个专题中，89 个已有资料、391 个待采集。[本批记录](../research-reports/2026-12-06-P15-E-households-schools-and-sports.md)。
 
 扩围市场 P15-F。覆盖从 89 增至 121/480，补充 32 个专题、新登记 32 条来源，359 个专题待采集。按本地原始统计口径记录，需求分析暂停。[本批记录](../research-reports/2026-12-06-P15-F-family-consumption-and-digital-life.md)。
+
+扩围市场 P15-G。覆盖 16 个欧洲市场，新补 25 个专题、登记 25 条来源。扩围矩阵 146/480 有本地资料入口，334 个待采集。[本批记录](../research-reports/2026-12-06-P15-G-european-household-and-digital-records.md)。
