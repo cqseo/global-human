@@ -175,3 +175,7 @@
 ## P15-E（2026-12-06）
 
 新增 32 条。[原文索引](../research-reports/2026-12-06-P15-E-households-schools-and-sports.md)。
+
+## P15-F（2026-12-06）
+
+新增 32 条，见[本批来源](../research-reports/2026-12-06-P15-F-family-consumption-and-digital-life.md)。

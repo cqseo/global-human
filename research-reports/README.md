@@ -69,3 +69,5 @@
 - [2026-12-06 P15-D 扩围市场 16 维文化资料采集](2026-12-06-P15-D-expanded-market-dimension-collection.md)
 
 - [2026-12-06 P15-E 家庭、校园与日常参与](2026-12-06-P15-E-households-schools-and-sports.md)
+
+- [2026-12-06 P15-F 家庭、消费支付与网络使用](2026-12-06-P15-F-family-consumption-and-digital-life.md)
