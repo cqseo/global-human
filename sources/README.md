@@ -199,3 +199,7 @@
 ## P15-K（2026-12-06）
 
 [本批报告](../research-reports/2026-12-06-P15-K-heritage-community-and-local-surveys.md)登记 39 个来源。
+
+## P15-L（2026-12-06）
+
+[本批报告](../research-reports/2026-12-06-P15-L-expanded-coverage-complete.md)登记 42 个来源。

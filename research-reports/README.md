@@ -80,3 +80,5 @@
 - [2026-12-06 P15-J 婚姻、校园、工作与日常习惯](2026-12-06-P15-J-marriages-schools-work-and-payments.md)，新增 90 格。
 
 - [2026-12-06 P15-K 地方遗产、社群与住户调查](2026-12-06-P15-K-heritage-community-and-local-surveys.md)，扩围覆盖 433/480。
+
+- [2026-12-06 P15-L 扩围文化资料入口完成](2026-12-06-P15-L-expanded-coverage-complete.md)，扩围覆盖 480/480。

@@ -168,3 +168,7 @@
 - [P15-J 婚姻、校园、工作与日常习惯](research-reports/2026-12-06-P15-J-marriages-schools-work-and-payments.md)，扩围覆盖 359/480。
 
 - [P15-K 地方遗产、社群与住户调查](research-reports/2026-12-06-P15-K-heritage-community-and-local-surveys.md)，扩围覆盖 433/480。
+
+- [P15-L 扩围文化资料入口完成](research-reports/2026-12-06-P15-L-expanded-coverage-complete.md)，扩围覆盖 480/480。
+
+扩围 30 个市场、480 个专题的资料入口覆盖已完成（100%）。完整专题实证验收另记。[最终报告](research-reports/2026-12-06-P15-L-expanded-coverage-complete.md)。
