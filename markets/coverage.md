@@ -42,3 +42,5 @@
 2026-12-06 P15-I 更新：按 Eurostat 国家实际行或地图值补入财务满意度、快乐自报、果蔬行为与时间使用满意度共 74 格，扩围覆盖由 195/480 增至 269/480，余 211。新增 S842–S844；资料入口与完整实证验收分开。[批次记录](../research-reports/2026-12-06-P15-I-finance-wellbeing-food-time-use.md)。
 
 2026-12-06 P15-J 扩围更新。补入 90 个资料入口，覆盖由 269/480 增至 359/480，尚有 121 个待采集。新增 15 条公开来源。[逐格记录](../research-reports/2026-12-06-P15-J-marriages-schools-work-and-payments.md)。
+
+2026-12-06 P15-K 扩围更新。补入 74 个资料入口，覆盖由 359/480 增至 433/480，余 47 个。新增 39 条公开来源。 [本批资料](../research-reports/2026-12-06-P15-K-heritage-community-and-local-surveys.md)。

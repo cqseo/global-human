@@ -195,3 +195,7 @@
 ## P15-J（2026-12-06）
 
 [本批报告](../research-reports/2026-12-06-P15-J-marriages-schools-work-and-payments.md)采用新增来源 S845–S859，并复用 S841 的爱沙尼亚朋友见面题项。
+
+## P15-K（2026-12-06）
+
+[本批报告](../research-reports/2026-12-06-P15-K-heritage-community-and-local-surveys.md)登记 39 个来源。

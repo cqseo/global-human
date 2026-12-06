@@ -166,3 +166,5 @@
 - [P15-I 财务满意度、主观感受、饮食与时间使用](research-reports/2026-12-06-P15-I-finance-wellbeing-food-time-use.md)：新增 74 个国家维度资料入口；扩围矩阵 269/480。
 
 - [P15-J 婚姻、校园、工作与日常习惯](research-reports/2026-12-06-P15-J-marriages-schools-work-and-payments.md)，扩围覆盖 359/480。
+
+- [P15-K 地方遗产、社群与住户调查](research-reports/2026-12-06-P15-K-heritage-community-and-local-surveys.md)，扩围覆盖 433/480。
