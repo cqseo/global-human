@@ -143,3 +143,7 @@
 ## P15-C 发达经济体文化资料扩围（2026-12-05）
 
 补入原矩阵之外的 30 个发达经济体各一条可追溯的文化资料。按 IMF 口径，至少有一条资料的发达经济体从 13/43 增至 43/43。新增编号 S693–S722。原 20 市场 × 16 维矩阵及其验收数字沿用原口径，新增市场的 16 维仍待采集。[30 个市场的文化资料](research-reports/2026-12-05-P15-C-advanced-economies-cultural-intake.md)。
+
+## P15-D 扩围市场 16 维采集（2026-12-06）
+
+首批补齐 7 个新增市场的 27 个专题证据入口，新增 27 条来源。新增 30 个市场的 16 维矩阵已建档，共 480 格。其中 57 格有来源，423 格待采集。[资料记录](research-reports/2026-12-06-P15-D-expanded-market-dimension-collection.md) · [扩围矩阵](data/advanced-economy-dimension-coverage.csv)。

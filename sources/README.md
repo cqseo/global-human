@@ -167,3 +167,7 @@
 ## P15-C（2026-12-05）
 
 新增 S693–S722 共 30 条地方文化来源。原始出处和正文状态见[扩围文化资料](../research-reports/2026-12-05-P15-C-advanced-economies-cultural-intake.md)。
+
+## P15-D（2026-12-06）
+
+新增 27 条地方文化和统计来源，见[本批原文索引](../research-reports/2026-12-06-P15-D-expanded-market-dimension-collection.md)。
