@@ -162,3 +162,5 @@
 ## P15-H 娱乐、体育与朋友交往（2026-12-06）
 
 补入 49 个此前空白的专题，扩围覆盖 146→195/480，285 待采集。新增 3 条官方统计来源，各市场只采用本国数据行。[已采集的数据与口径](research-reports/2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)。
+
+- [P15-I 财务满意度、主观感受、饮食与时间使用](research-reports/2026-12-06-P15-I-finance-wellbeing-food-time-use.md)：新增 74 个国家维度资料入口；扩围矩阵 269/480。

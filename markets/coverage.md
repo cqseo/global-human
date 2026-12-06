@@ -38,3 +38,5 @@
 扩围市场 P15-G。覆盖 16 个欧洲市场，新补 25 个专题、登记 25 条来源。扩围矩阵 146/480 有本地资料入口，334 个待采集。[本批记录](../research-reports/2026-12-06-P15-G-european-household-and-digital-records.md)。
 
 扩围市场 P15-H。补入 49 个此前空白的专题，扩围覆盖 146→195/480，285 待采集。新增 3 条官方统计来源，各市场只采用本国数据行。[采集表](../research-reports/2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)。
+
+2026-12-06 P15-I 更新：按 Eurostat 国家实际行或地图值补入财务满意度、快乐自报、果蔬行为与时间使用满意度共 74 格，扩围覆盖由 195/480 增至 269/480，余 211。新增 S842–S844；资料入口与完整实证验收分开。[批次记录](../research-reports/2026-12-06-P15-I-finance-wellbeing-food-time-use.md)。
