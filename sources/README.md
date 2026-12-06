@@ -183,3 +183,7 @@
 ## P15-G（2026-12-06）
 
 新增 25 条，见[本批来源](../research-reports/2026-12-06-P15-G-european-household-and-digital-records.md)。
+
+## P15-H（2026-12-06）
+
+3 条新来源，详见[原始表格与各市场记录](../research-reports/2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)。

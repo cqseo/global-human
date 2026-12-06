@@ -158,3 +158,7 @@
 ## P15-G 欧洲家庭、支出与网络使用（2026-12-06）
 
 覆盖 16 个欧洲市场，新补 25 个专题、登记 25 条来源。扩围矩阵 146/480 有本地资料入口，334 个待采集。[本批资料](research-reports/2026-12-06-P15-G-european-household-and-digital-records.md)。
+
+## P15-H 娱乐、体育与朋友交往（2026-12-06）
+
+补入 49 个此前空白的专题，扩围覆盖 146→195/480，285 待采集。新增 3 条官方统计来源，各市场只采用本国数据行。[已采集的数据与口径](research-reports/2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)。
