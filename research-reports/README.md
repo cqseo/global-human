@@ -76,3 +76,5 @@
 
 - [2026-12-06 P15-H 娱乐、体育与朋友交往](2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)
 - [2026-12-06 P15-I 财务满意度、主观感受、饮食与时间使用](2026-12-06-P15-I-finance-wellbeing-food-time-use.md)：按国家实际行新增 74 格，扩围 269/480。
+
+- [2026-12-06 P15-J 婚姻、校园、工作与日常习惯](2026-12-06-P15-J-marriages-schools-work-and-payments.md)，新增 90 格。

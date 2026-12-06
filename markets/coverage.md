@@ -40,3 +40,5 @@
 扩围市场 P15-H。补入 49 个此前空白的专题，扩围覆盖 146→195/480，285 待采集。新增 3 条官方统计来源，各市场只采用本国数据行。[采集表](../research-reports/2026-12-06-P15-H-cultural-sports-social-survey-evidence.md)。
 
 2026-12-06 P15-I 更新：按 Eurostat 国家实际行或地图值补入财务满意度、快乐自报、果蔬行为与时间使用满意度共 74 格，扩围覆盖由 195/480 增至 269/480，余 211。新增 S842–S844；资料入口与完整实证验收分开。[批次记录](../research-reports/2026-12-06-P15-I-finance-wellbeing-food-time-use.md)。
+
+2026-12-06 P15-J 扩围更新。补入 90 个资料入口，覆盖由 269/480 增至 359/480，尚有 121 个待采集。新增 15 条公开来源。[逐格记录](../research-reports/2026-12-06-P15-J-marriages-schools-work-and-payments.md)。
