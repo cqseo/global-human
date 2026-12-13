@@ -1,4 +1,14 @@
 # 结构化研究数据
+
+## P17-A · 社群、礼俗、兴趣与日常互助（2026-12-13）
+
+本批登记24份行为档案，涉及24个国家，附57份公开资料（S941–S997）。行为总表共250条，来源总表共997条。需求未研究。
+
+- [本批筛选表](P17-A-community-practices.csv)用 behavior_id 关联 [behaviors.csv](behaviors.csv)。source_ids 为逗号分隔的 [sources.csv](sources.csv) 编号，按标准 CSV 解析。
+- theme 表示本批分组，dimension 对应原16个领域之一。role 记录角色。evidence_voice 表示解释的出处。motive_index 供分类检索。limitations 和 follow_up 分别保留证据限制与未解问题。
+- [本批报告](../research-reports/2026-12-13-P17-A-community-practices.md)逐条链接到行为档案。未知项维持未研究，不转写成零值。
+
+## 历史基线
 behaviors.csv：26条档案；sources.csv：54条来源；global-calendar/events.csv：年度事件及周期线索；global-calendar/days-2027.csv：365日日期索引。空值代表未采集，不代表零。行为事实E1；市场需求E0。CSV字段含逗号时按标准CSV解析。
 
 

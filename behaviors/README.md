@@ -1,5 +1,6 @@
 # 行为研究索引
-共74条初步桌面研究档案；均有来源，均未完成市场需求验证。
+截至2026-12-13，行为总表有250条初步档案。[查看本批24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
+
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
 |[US-001](US/US-001.md)|tax filing|工作与收入／财务|E1|E0|
@@ -331,3 +332,33 @@
 |[BR-011](BR/BR-011.md)|Bumba-meu-boi / sotaques|地方习俗|E1|E0（未研究）|
 |[MX-008](MX/MX-008.md)|Tequio|朋友社交|E1|E0（未研究）|
 |[PH-014](PH/PH-014.md)|Kapwa|心理与情绪|E1|E0（未研究）|
+
+
+## P17-A · 社群、礼俗、兴趣与日常互助（2026-12-13）
+
+| ID | 地点 | 场景 | 当地称呼 | 解释来源 |
+| --- | --- | --- | --- | --- |
+| [NZ-001](NZ/NZ-001.md) | 新西兰 | 毛利表演团队如何一起做演出服 | kapa haka · kākahu | 当事人自述 |
+| [PE-001](PE/PE-001.md) | 秘鲁 | 把一年的生活织进腰带 | chumpi · faja calendario · faja matrimonio | 当事人自述 |
+| [GH-001](GH/GH-001.md) | 加纳 | 肯特布的图样为什么有名字 | Kente · Asante · Ewe | 研究者解释 |
+| [VN-001](VN/VN-001.md) | 越南 | 村里练对唱，谁带新手 | dân ca Quan họ · liền anh · liền chị | 当事人自述 |
+| [FI-001](FI/FI-001.md) | 芬兰 | 萨米手工艺在哪里学 | duodji · tyeji · tuejj | 当事人自述 |
+| [MA-001](MA/MA-001.md) | 摩洛哥 | 家庭制油和开斋餐上的杏仁酱 | huile d’argan · Amlou · ftour | 当事人自述 |
+| [SG-001](SG/SG-001.md) | 新加坡 | 大宝森节捧奶罐和抬架的不同角色 | தைப்பூசம் · Paal Kudam · kavadi | 当事人自述 |
+| [MY-001](MY/MY-001.md) | 马来西亚 | 清真寺里谁煮粥、谁分装 | bubur lambuk · solat Asar · gotong-royong | 当事人自述 |
+| [LK-001](LK/LK-001.md) | 斯里兰卡 | 卫塞节免费食物摊由谁组织 | Vesak · dansal · dansala · daana | 当事人自述 |
+| [US-009](US/US-009.md) | 美国 | 逾越节家宴的主持、出席和餐桌提问 | Passover Seder | 机构说明 |
+| [GT-001](GT/GT-001.md) | 危地马拉 | 圣周游行前如何铺地毯 | alfombras de Semana Santa · aserrín · alfombra de verduras | 转述个案 |
+| [RS-001](RS/RS-001.md) | 塞尔维亚 | 家庭主保圣人庆日的宾主分工 | Slava · dolibasa · zdravica | 机构说明 |
+| [JP-016](JP/JP-016.md) | 日本 | 应援时怎么找同好、决定发给谁 | 推し活 · 界隈 · ヲタ友 | 研究者解释 |
+| [ZA-001](ZA/ZA-001.md) | 南非 | 周末五公里为何来、为何再来 | parkrun · PE Hobie Beach · Sardinia Bay | 问卷自报 |
+| [SE-001](SE/SE-001.md) | 瑞典 | 兴趣学习小组里的共同学习与交友 | studiecirkel · cirkelledare · gemenskap | 问卷自报 |
+| [GB-015](GB/GB-015.md) | 英国 | 一家人分处两地怎样一起观鸟 | Big Garden Birdwatch | 当事人自述 |
+| [NL-013](NL/NL-013.md) | 荷兰 | 阳台数鸟，先看见三只再看见五只怎么报 | Nationale Tuinvogeltelling · koolmees | 机构说明 |
+| [CA-012](CA/CA-012.md) | 加拿大 | 冬季在固定地点分两天观鸟 | Project FeederWatch · count days | 当事人自述 |
+| [TR-001](TR/TR-001.md) | 土耳其 | 轮流到家里相聚，主人准备什么 | gün · kabul günü · toplantı | 研究者解释 |
+| [SN-001](SN/SN-001.md) | 塞内加尔 | 街坊路过，坐下喝一轮茶 | attaya · ataya · nana | 报道解释 |
+| [CL-001](CL/CL-001.md) | 智利 | 邻里集体干活，主人怎样答谢 | minga · comida de minga · suplicar | 当事人自述 |
+| [KE-001](KE/KE-001.md) | 肯尼亚 | 互助小组聚会怎样影响日常安排 | chama · chamas · women’s self-help groups | 研究者解释 |
+| [MX-009](MX/MX-009.md) | 墨西哥 | 去舞会，等主持人喊出名字 | baile sonidero · petición de saludos · dedicatorias | 研究者观察 |
+| [CZ-001](CZ/CZ-001.md) | 捷克 | 谁来维护徒步路线上的标记 | značkař · útěchová značka · volavka | 机构说明 |

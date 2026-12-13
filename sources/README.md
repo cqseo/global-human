@@ -203,3 +203,7 @@
 ## P15-L（2026-12-06）
 
 [本批报告](../research-reports/2026-12-06-P15-L-expanded-coverage-complete.md)登记 42 个来源。
+
+## P17-A · 社群、礼俗、兴趣与日常互助（2026-12-13）
+
+[本批报告](../research-reports/2026-12-13-P17-A-community-practices.md)登记 S941–S997。共57个独立网址，包含同一项目的多份文件。[来源表](../data/sources.csv)保留题名、时间、定位与局限，按编号查询。
