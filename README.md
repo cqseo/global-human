@@ -1,6 +1,12 @@
 # Global Human | 全球人性、文化行为与互联网需求研究
 先研究人，再研究行为；先理解需求，再验证市场；最后才决定产品、流量渠道与商业模式。不限节日、SEO、工具站。
 
+## P17-B · 家庭、社团与节庆中的参与分工（2026-12-13）
+
+新增30个国家和地区的30条行为档案，登记60份公开资料（S998–S1057）。行为总表累计280条，覆盖68个市场代码，来源总表累计1057条。原两张矩阵中的50个市场均有至少一条档案。 本批只收集行为资料。
+
+[本批报告与档案目录](research-reports/2026-12-13-P17-B-community-practices.md) · [筛选表](data/P17-B-community-practices.csv) · [来源登记](data/sources.csv)
+
 ## P17-A · 社群、礼俗、兴趣与日常互助（2026-12-13）
 
 [六组对照和档案目录](research-reports/2026-12-13-P17-A-community-practices.md) · [按地区、角色和证据类型筛选](data/P17-A-community-practices.csv) · [来源登记](data/sources.csv)

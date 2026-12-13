@@ -1,5 +1,5 @@
 # 行为研究索引
-截至2026-12-13，行为总表有250条初步档案。[查看本批24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
+截至2026-12-13，行为总表有280条初步档案。[查看 P17-B 的30条和跨地对照](../research-reports/2026-12-13-P17-B-community-practices.md) · [查看 P17-A 的24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
 
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
@@ -362,3 +362,55 @@
 | [KE-001](KE/KE-001.md) | 肯尼亚 | 互助小组聚会怎样影响日常安排 | chama · chamas · women’s self-help groups | 研究者解释 |
 | [MX-009](MX/MX-009.md) | 墨西哥 | 去舞会，等主持人喊出名字 | baile sonidero · petición de saludos · dedicatorias | 研究者观察 |
 | [CZ-001](CZ/CZ-001.md) | 捷克 | 谁来维护徒步路线上的标记 | značkař · útěchová značka · volavka | 机构说明 |
+
+## P17-B · 家庭、社团与节庆中的参与分工
+
+### 社交与互助
+
+| 档案 | 具体场景 | 当地称呼 | 解释来自谁 | 资料 |
+|---|---|---|---|---|
+| [DK-001](DK/DK-001.md) 丹麦 | 长桌晚餐，和陌生人同席 | fællesspisning | 创办人解释 | S998,S999 |
+| [NO-001](NO/NO-001.md) 挪威 | 主场比赛日，谁来守小卖部 | dugnad · kioskvakt | 机构说明 | S1000,S1001 |
+| [IS-001](IS/IS-001.md) 冰岛 | 秋天找羊和分羊是两件事 | leitir · réttir · eftirleit | 当事人自述 | S1002,S1003 |
+| [AT-001](AT/AT-001.md) 奥地利 | 旧物带到修理咖啡馆以后 | Repair Café · Selbsthilfe | 机构说明 | S1004,S1005 |
+| [AR-001](AR/AR-001.md) 阿根廷 | 一起喝马黛茶时谁负责续杯 | ronda de mate · cebador · bombilla | 机构说明 | S1006,S1007 |
+| [SM-001](SM/SM-001.md) 圣马力诺 | 社区圣诞聚会的晚餐与公益场次 | Tombole di Natale · Casole | 主办方说明 | S1008,S1009 |
+| [PR-001](PR/PR-001.md) 波多黎各 | 挨家唱歌，主人变成下一站来客 | parranda · trulla · aguinaldo | 当事人自述 | S1010,S1011 |
+
+### 兴趣与参与
+
+| 档案 | 具体场景 | 当地称呼 | 解释来自谁 | 资料 |
+|---|---|---|---|---|
+| [IE-001](IE/IE-001.md) 爱尔兰 | 把曲子放慢，让新手跟上合奏 | Trad Slow Session | 当事人自述 | S1012,S1013 |
+| [CH-001](CH/CH-001.md) 瑞士 | 两人搭档，谁决定这一局的玩法 | Schieber · Partnerjass · schieben | 当事人自述 | S1014,S1015 |
+| [BE-001](BE/BE-001.md) 比利时 | 赛鸽归巢时，谁来记时 | duivensport · inkorving · constateur | 规则用途 | S1016,S1017 |
+| [HR-001](HR/HR-001.md) 克罗地亚 | 海岸多声合唱怎样走上竞演舞台 | klapsko pjevanje · klapa | 机构说明 | S1018,S1019 |
+| [BG-001](BG/BG-001.md) 保加利亚 | 周日公园舞和节日广场舞 | horo · хоро | 报道解释 | S1020,S1021 |
+| [MO-001](MO/MO-001.md) 中国澳门 | 土生土语话剧怎样让不同语言的观众看懂 | Patuá · língu maquista · 土生土語話劇 | 机构说明 | S1022,S1023 |
+| [BD-001](BD/BD-001.md) 孟加拉国 | 新年游行开始前，美院里谁在做什么 | Pohela Boishakh · Matir sora | 当事人自述 | S1024,S1025 |
+| [NG-001](NG/NG-001.md) 尼日利亚 | 婚宴亲友穿同款布料，有人为什么拒绝 | aso ebi · aṣọ ẹbí | 当事人自述 | S1026,S1027 |
+
+### 信仰与礼俗
+
+| 档案 | 具体场景 | 当地称呼 | 解释来自谁 | 资料 |
+|---|---|---|---|---|
+| [CY-001](CY/CY-001.md) 塞浦路斯 | 复活节奶酪馅饼在哪一天做 | flaouna · flaounes | 当事人自述 | S1044,S1045 |
+| [GR-001](GR/GR-001.md) 希腊 | 两人碰红蛋时用哪一端 | tsougrisma · miti · popo | 规则用途 | S1046,S1047 |
+| [PT-001](PT/PT-001.md) 葡萄牙 | 徒步抵达法蒂玛后由谁接待 | peregrinos a pé · acolhimento | 机构说明 | S1048,S1049 |
+| [LI-001](LI/LI-001.md) 列支敦士登 | 沙恩的节日队伍由谁组织 | Funkensonntag · Funkenzunft · Küachle | 当事人自述 | S1050,S1051 |
+| [IL-001](IL/IL-001.md) 以色列 | 普珥节食物礼包由谁装、谁转送 | Purim · mishloach manot | 当事人自述 | S1052,S1053 |
+| [EG-001](EG/EG-001.md) 埃及 | 斋月前是买灯还是修去年的灯 | fanous · fawanis | 商户转述 | S1054,S1055 |
+| [NP-001](NP/NP-001.md) 尼泊尔 | 节日走唱收到的钱后来去了哪里 | Tihar · Deusi Bhailo · dakshina | 当事人自述 | S1056,S1057 |
+
+### 手艺与传承
+
+| 档案 | 具体场景 | 当地称呼 | 解释来自谁 | 资料 |
+|---|---|---|---|---|
+| [LV-001](LV/LV-001.md) 拉脱维亚 | 连指手套怎样进入婚礼准备 | dūraiņi · mittens | 机构说明 | S1028,S1029 |
+| [LT-001](LT/LT-001.md) 立陶宛 | 节日餐桌上方悬挂的秸秆花园 | šiaudinis sodas · sodų rišimas | 机构说明 | S1030,S1031 |
+| [SI-001](SI/SI-001.md) 斯洛文尼亚 | 养蜂人给蜂箱前板画故事 | panjske končnice | 机构说明 | S1032,S1033 |
+| [SK-001](SK/SK-001.md) 斯洛伐克 | 木屋外墙与绣品上的几何纹饰 | Čičmany · Radena’s house | 机构说明 | S1034,S1035 |
+| [AD-001](AD/AD-001.md) 安道尔 | 初学班和进阶班接力完成一堵墙 | pedra seca · mur de partió | 机构说明 | S1036,S1037 |
+| [LU-001](LU/LU-001.md) 卢森堡 | 复活节后集市的陶鸟哨每年怎么变 | Éimaischen · Péckvillercher | 当事人自述 | S1038,S1039 |
+| [MT-001](MT/MT-001.md) 马耳他 | 家庭圣诞微缩景观怎样交给博物馆 | presepju · Christmas crib | 报道解释 | S1040,S1041 |
+| [EE-001](EE/EE-001.md) 爱沙尼亚 | 一家人怎样为烟熏桑拿留出时间 | suitsusaun · saunapäev | 地方记录 | S1042,S1043 |
