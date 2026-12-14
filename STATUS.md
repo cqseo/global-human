@@ -194,3 +194,9 @@
 
 [本批报告与档案目录](research-reports/2026-12-13-P17-B-community-practices.md) · [筛选表](data/P17-B-community-practices.csv) · [来源登记](data/sources.csv)
 
+## P17-C · 同一地区，不同人群怎样参与（2026-12-14）
+
+本批覆盖18个国家和地区，新增43条档案、68组同一调查内的对照和28份资料，来自12项调查。行为总表累计323条，涉及69个市场代码，来源登记1085条。
+
+[六个问题与对照表](research-reports/2026-12-14-P17-C-within-market.md) · [下载分组数据](data/P17-C-within-market.csv)
+
