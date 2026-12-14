@@ -9,6 +9,13 @@
 |---|---|---|
 | 第一、二批 · 54 个国家和地区 | [下载 Excel 合订版](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-AB-54-markets.xlsx) | 54 个生活场景、117 份资料，可按主题和角色筛选 |
 | 第三批 · 18 个国家和地区 | [下载离线对照页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-C-18-markets.html) | 43 份档案、68 组对照，下载后用浏览器打开 |
+| 第四批 · 17 个国家和地区 | [下载离线筛选页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-D-motives.html) | 32 条动机与障碍记录、14 国上网对照表，下载后用浏览器打开 |
+
+## P17-D · 人们为什么参与、犹豫或退出（2026-12-14）
+
+新增17个国家和地区的32条行为档案、29份资料（S1086–S1114），另整理14国移动上网障碍的56条分组记录。行为总表累计355条，涉及73个市场代码，来源登记1114条。
+
+[本批报告与目录](research-reports/2026-12-14-P17-D-motives.md) · [按动机查看](human-nature/README.md) · [32条记录与访谈问题](data/P17-D-motives.csv) · [14国对照表](data/P17-D-mobile-barriers.csv)
 
 ## P17-C · 同一地区，不同人群怎样参与（2026-12-14）
 
