@@ -1,6 +1,15 @@
 # Global Human | 全球人性、文化行为与互联网需求研究
 先研究人，再研究行为；先理解需求，再验证市场；最后才决定产品、流量渠道与商业模式。不限节日、SEO、工具站。
 
+## 研究资料下载
+
+[全部行为档案](data/behaviors.csv) · [全部资料来源](data/sources.csv) · [按地区浏览](behaviors/README.md)
+
+| 研究范围 | 文件 | 内容 |
+|---|---|---|
+| 第一、二批 · 54 个国家和地区 | [下载 Excel 合订版](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-AB-54-markets.xlsx) | 54 个生活场景、117 份资料，可按主题和角色筛选 |
+| 第三批 · 18 个国家和地区 | [下载离线对照页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-C-18-markets.html) | 43 份档案、68 组对照，下载后用浏览器打开 |
+
 ## P17-C · 同一地区，不同人群怎样参与（2026-12-14）
 
 本批覆盖18个国家和地区，新增43条档案、68组同一调查内的对照和28份资料，来自12项调查。行为总表累计323条，涉及69个市场代码，来源登记1085条。
