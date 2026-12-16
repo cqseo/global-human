@@ -3,9 +3,9 @@
 
 ## 研究资料下载
 
-**[全球人群与信仰 · 下载离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P18-atlas.html)**　[阅读专题研究](research-reports/2026-12-16-P18-people.md) · [各地数据与口径](demographics/README.md)
+**[全球人群与生活 · 下载 15 张表的离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html)**　[阅读专题研究](research-reports/2026-12-16-P19-communities.md) · [各地数据与口径](demographics/README.md)
 
-**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　416 条行为档案 · 77 个地区代码 · 1266 份来源
+**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　536 条行为档案 · 197 个地区代码 · 1,389 份来源
 
 下载后用浏览器打开。输入国家、当地用语或来源编号，按批次和领域筛选，可导出当前结果。切到「资料来源」可反查引用它的行为档案。[使用说明](data/README.md)
 
@@ -17,6 +17,14 @@
 | 第三批 · 18 个国家和地区 | [下载离线对照页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-C-18-markets.html) | 43 份档案、68 组对照，下载后用浏览器打开 |
 | 第四批 · 17 个国家和地区 | [下载离线筛选页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-D-motives.html) | 32 条动机与障碍记录、14 国上网对照表，下载后用浏览器打开 |
 | 第五批 · 18 个国家 | [下载分组数据](data/P17-E-measures.csv) | 24 条档案、87 条分组数据，含统计人群与来源定位 |
+
+## P19 · 地方生活、互助和身份经历（2026-12-16）
+
+[读研究报告与逐国目录](research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](data/P19-scenes.csv) · [141 地互助表](data/P19-giving.csv) · [16 条专题对照](data/P19-context.csv)
+
+全库现有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
+
+图册可选择两个地区比较同题调查，搜索“木薯”查看不同地区的家庭分工，或在“身份与经历”查看宗教变化、肤色、求职和性取向等研究。调查与地方个案分别呈现。
 
 ## P18 · 人群、身份与生活经历（2026-12-16）
 

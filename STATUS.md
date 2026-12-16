@@ -1,5 +1,15 @@
 # 研究进度
 
+## P19 · 地方生活、互助和身份经历（2026-12-16）
+
+[读研究报告与逐国目录](research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](data/P19-scenes.csv) · [141 地互助表](data/P19-giving.csv) · [16 条专题对照](data/P19-context.csv)
+
+全库现有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
+
+图册可选择两个地区比较同题调查，搜索“木薯”查看不同地区的家庭分工，或在“身份与经历”查看宗教变化、肤色、求职和性取向等研究。调查与地方个案分别呈现。
+
+距离 4,000 条行为档案的数量目标还差 3,464 条。本批新增来源 S1267–S1389，没有改动商业筛选和专题验收状态。
+
 ## P18 · 人群、身份与生活经历（2026-12-16）
 
 [研究报告](research-reports/2026-12-16-P18-people.md) · [按国家或地区查表](data/P18-areas.csv) · [专题说明](demographics/README.md) · [下载离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P18-atlas.html)

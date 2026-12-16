@@ -1,4 +1,4 @@
-"""Build the P18 offline atlas from the published CSVs. Python 3.10+."""
+"""Build the P18–P19 offline atlas from the published CSVs. Python 3.10+."""
 import argparse
 import json
 from collections import Counter, defaultdict
@@ -6,13 +6,22 @@ from pathlib import Path
 
 from build_research_index import DATA, indexed, read_csv, require
 
-OUTPUT = DATA / "exports/P18-atlas.html"
+OUTPUT = DATA / "exports/P19-atlas.html"
 TEMPLATE = Path(__file__).with_name("atlas.html")
 # Topic, expected rows for this edition, field labels in source order, reading note.
 TABLES = {
     "areas": ("地区目录", 251,
-              "代码 地区 名称 范围 M49 ISO3 大区 分区 M49名称 Pew覆盖 其他专题 全库档案 本批档案 来源",
+              "代码 地区 名称 范围 M49 ISO3 大区 分区 M49名称 Pew覆盖 其他专题 全库档案 P18档案 来源",
               "248 个联合国统计条目，另列三个资料范围。选中一个地区查看全部相关记录。档案数为零表示本库尚未收录。"),
+    "scenes": ("地方生活", 120,
+               "档案 代码 地区 主题 当地名称 题目 适用范围 资料时间 核对方式 观察 局限 访谈追问 来源 定位 查阅日",
+               "每地选一项记录。只描述来源中的参与者。原文段落与公开索引摘录分别标注，访谈题尚未实地使用。"),
+    "giving": ("互助与捐赠", 141,
+               "代码 地区 原表地名 帮助陌生人 慈善捐款 组织志愿服务 帮助减捐款（百分点） 捐款减志愿（百分点） 来源",
+               "2023 年 Gallup 调查，回顾过去一个月。三题分别作答，可以重叠。差值按原表整数相减，不表示统计显著性。"),
+    "context": ("身份与经历", 16,
+                "代码 地区 主题 问题 时间 统计人群 观察 局限 来源 定位",
+                "不同调查的样本和分母不同。选择跨地区可查非洲邻里态度和欧洲歧视经历。"),
     "lived-experiences": ("生活档案", 37,
                           "档案 代码 地区 主题 领域 当地用语 问题 人群 时间 口径 资料 发现 条件 局限 标签 访谈追问 来源 定位 查阅日",
                           "公开资料中的生活场景。访谈追问由研究者拟定，没有个人访谈，也未验证市场需求。"),
@@ -41,15 +50,26 @@ TABLES = {
 
 
 def build():
-    tables = {key: list(read_csv(f"P18-{key}.csv")) for key in TABLES}
+    tables = {}
+    for key in TABLES:
+        edition = "P19" if key in {"scenes", "giving", "context"} else "P18"
+        tables[key] = list(read_csv(f"{edition}-{key}.csv"))
     areas = {r["area"]: r for r in tables["areas"]}
     sources = indexed("sources.csv", "source_id")
-    counts = Counter(r["market"] for r in read_csv("behaviors.csv"))
+    cards = indexed("behaviors.csv", "behavior_id")
+    counts = Counter(r["market"] for r in cards.values())
     require(counts.keys() <= areas.keys(), "存在未入目录的行为地区")
     members = {k for k, row in areas.items() if row["scope"] == "联合国会员国"}
     m49 = [r["m49"] for r in areas.values() if r["m49"]]
     require(len(areas) == 251 and len(members) == 193 and len(m49) == len(set(m49)) == 248,
             "统计目录或会员国数量异常")
+    require(all(counts[c] for c in members), "会员国仍缺少行为档案")
+    require(len({r["market"] for r in tables["scenes"]}) == 120, "地方档案重复计入同一国家")
+    for record in tables["scenes"]:
+        code, key = record["market"], record["behavior_id"]
+        require(code in members and key in cards and code == cards[key]["market"], f"{key} 地方档案编号错误")
+        require(record["source_ids"] == cards[key]["sources"] and record["verification"] in
+                {"原文段落", "公开索引摘录"}, f"{key} 来源或核对方式错误")
     covered = {r["area"] for r in tables["religion"]}
     require(members - covered == {r["area"] for r in tables["supplement"]}, "补充表与会员国缺口不符")
     require(len(covered) == 201 and covered - {k for k, r in areas.items() if r["m49"]} == {"XK", "TW", "CHI"},
@@ -69,13 +89,13 @@ def build():
         seen = set()
         for row in rows:
             code = row.get("area") or row["market"]
-            require(code in areas or (code == "MULTI" and key == "definitions"), f"{key} 地区未知 {code}")
+            require(code in areas or (code == "MULTI" and key in {"definitions", "context"}), f"{key} 地区未知 {code}")
             if code in areas:
                 name = row.get("area_zh") or row.get("market_zh") or areas[code]["area_zh"]
                 require(name == areas[code]["area_zh"], f"{key} 地区名不符 {code}")
-            pk = {"lived-experiences": "behavior_id", "communities": "local_name",
+            pk = {"scenes": "behavior_id", "lived-experiences": "behavior_id", "communities": "local_name",
                   "china": "name", "nepal-faith": "local_label", "color": "year",
-                  "definitions": "dimension"}.get(key, "area")
+                  "definitions": "dimension", "context": "question"}.get(key, "area")
             ident = (code, row[pk])
             require(ident not in seen, f"{key} 重复项 {ident}")
             seen.add(ident)
@@ -85,6 +105,13 @@ def build():
             for col, val in row.items():
                 if col.endswith("_pct"):
                     require(0 <= float(val) <= 100, f"{key} 百分比越界 {ident}")
+            if key == "giving":
+                bands = {"不到四分之一": range(25), "四分之一至不足一半": range(25, 50),
+                         "一半至不足四分之三": range(50, 75), "至少四分之三": range(75, 101)}
+                h, d, v = (bands[row[k + "_band"]] for k in ("help", "donation", "volunteer"))
+                require(any(x + int(row["help_minus_donation_pp"]) in h and
+                            x - int(row["donation_minus_volunteer_pp"]) in v for x in d),
+                        f"{code} 互助区间与百分点不相容")
             if key == "lived-experiences":
                 profiles[code].append(row["behavior_id"])
             elif key not in ("areas", "religion") and key not in topics[code]:

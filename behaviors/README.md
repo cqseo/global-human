@@ -1,5 +1,5 @@
 # 行为研究索引
-截至2026-12-16，行为总表有416条初步档案。[P18 人群与生活经历](../demographics/README.md) · [下载全库检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html) · [查看 P17-E 的24条数字互助档案](../research-reports/2026-12-16-P17-E-digital-help.md) · [查看 P17-D 的32条动机与障碍记录](../research-reports/2026-12-14-P17-D-motives.md) · [查看 P17-C 的68组对照](../research-reports/2026-12-14-P17-C-within-market.md) · [查看 P17-B 的30条和跨地对照](../research-reports/2026-12-13-P17-B-community-practices.md) · [查看 P17-A 的24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
+截至2026-12-16，行为总表有536条初步档案。[P19 新增120国](../research-reports/2026-12-16-P19-communities.md) · [P18 人群与生活经历](../demographics/README.md) · [下载全库检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html) · [查看 P17-E 的24条数字互助档案](../research-reports/2026-12-16-P17-E-digital-help.md) · [查看 P17-D 的32条动机与障碍记录](../research-reports/2026-12-14-P17-D-motives.md) · [查看 P17-C 的68组对照](../research-reports/2026-12-14-P17-C-within-market.md) · [查看 P17-B 的30条和跨地对照](../research-reports/2026-12-13-P17-B-community-practices.md) · [查看 P17-A 的24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
 
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|
@@ -635,3 +635,128 @@
 | [US-034](../behaviors/US/US-034.md) | 美国 | 朋友圈中哪些人有相似身份 | 社交与归属 | 2025年1月 |
 | [US-035](../behaviors/US/US-035.md) | 美国 | 对更大社群的归属感怎样测量 | 社交与归属 | 2025年1月 |
 | [US-036](../behaviors/US/US-036.md) | 美国 | 居住时看重友好氛围还是专门场所 | 社交与归属 | 2025年1月 |
+
+## P19 · 120 国地方生活档案
+
+| 地区 | 档案 | 当地名称 | 范围 | 核对方式 |
+|---|---|---|---|---|
+| 阿尔及利亚 | [DZ-001](../behaviors/DZ/DZ-001.md) | couscous | 阿尔及利亚等北非四国传承家庭 | 公开索引摘录 |
+| 利比亚 | [LY-001](../behaviors/LY/LY-001.md) | couscous / macaroni | 粮农组织2005年利比亚饮食概况 | 原文段落 |
+| 苏丹 | [SD-001](../behaviors/SD/SD-001.md) | Al-Jertiq | 苏丹北部尼罗河沿岸的努比亚社群 | 公开索引摘录 |
+| 突尼斯 | [TN-001](../behaviors/TN/TN-001.md) | Harissa | 制作辣椒酱的家庭和邻里 | 公开索引摘录 |
+| 布隆迪 | [BI-001](../behaviors/BI/BI-001.md) | royal drum | 参加王鼓舞的鼓手与舞者 | 公开索引摘录 |
+| 科摩罗 | [KM-001](../behaviors/KM/KM-001.md) | ylang-ylang | 世界银行早期农业报告所述的依兰种植户和采花人 | 原文段落 |
+| 吉布提 | [DJ-001](../behaviors/DJ/DJ-001.md) | Xeedho | 婚后第一周赠礼的女方家庭 | 公开索引摘录 |
+| 厄立特里亚 | [ER-001](../behaviors/ER/ER-001.md) | coffee ceremony | 参与待客咖啡仪式的家庭和访客 | 原文段落 |
+| 马达加斯加 | [MG-001](../behaviors/MG/MG-001.md) | Zafimaniry | 东南高地的扎菲马尼里木工社群 | 公开索引摘录 |
+| 马拉维 | [MW-001](../behaviors/MW/MW-001.md) | Nsima | 种植、储存和加工玉米的家庭 | 公开索引摘录 |
+| 毛里求斯 | [MU-001](../behaviors/MU/MU-001.md) | Sega Tipik | 毛里求斯克里奥尔社群中的歌手和舞者 | 公开索引摘录 |
+| 莫桑比克 | [MZ-001](../behaviors/MZ/MZ-001.md) | Chopi Timbila | 绍皮乐队、舞者和学徒 | 公开索引摘录 |
+| 塞舌尔 | [SC-001](../behaviors/SC/SC-001.md) | Moutya | 群舞与击鼓的历史记录 | 公开索引摘录 |
+| 索马里 | [SO-001](../behaviors/SO/SO-001.md) | Somali oral traditions | 居住在索马里及海外的女性口述者 | 公开索引摘录 |
+| 南苏丹 | [SS-001](../behaviors/SS/SS-001.md) | Torit cultural festival | 东赤道州托里特文化节到场社群 | 原文段落 |
+| 坦桑尼亚 | [TZ-001](../behaviors/TZ/TZ-001.md) | Gogo | 多多马戈戈社群的长者、实践者和青年 | 原文段落 |
+| 津巴布韦 | [ZW-001](../behaviors/ZW/ZW-001.md) | Mbira / Sansi | 津巴布韦与马拉维共享的器乐传统 | 公开索引摘录 |
+| 安哥拉 | [AO-001](../behaviors/AO/AO-001.md) | Sona | 安哥拉东部隆达乔奎及邻近社群 | 公开索引摘录 |
+| 喀麦隆 | [CM-001](../behaviors/CM/CM-001.md) | Nguon | 西部巴蒙社群的居民、仪式首领与君主 | 公开索引摘录 |
+| 中非共和国 | [CF-001](../behaviors/CF/CF-001.md) | Aka polyphony | 西南部阿卡社群的歌者 | 公开索引摘录 |
+| 乍得 | [TD-001](../behaviors/TD/TD-001.md) | dihé | 乍得湖地区 Artomossi 村的采集妇女 | 原文段落 |
+| 刚果（布） | [CG-001](../behaviors/CG/CG-001.md) | rumba congolaise | 刚果河两岸城市中的伦巴舞者 | 公开索引摘录 |
+| 刚果（金） | [CD-001](../behaviors/CD/CD-001.md) | Lukasa | 卢巴社群的 mbudye 组织及记忆板使用者 | 原文段落 |
+| 赤道几内亚 | [GQ-001](../behaviors/GQ/GQ-001.md) | Ballet Ceiba | 2012年在联合国教科文组织活动中演出的代表团 | 原文段落 |
+| 加蓬 | [GA-001](../behaviors/GA/GA-001.md) | Mvet Oyeng | 加蓬、喀麦隆和刚果共和国的埃康社群 | 公开索引摘录 |
+| 圣多美和普林西比 | [ST-001](../behaviors/ST/ST-001.md) | Tchiloli | 露天戏剧的演员、乐师和观众 | 公开索引摘录 |
+| 博茨瓦纳 | [BW-001](../behaviors/BW/BW-001.md) | Bakgatla ba Kgafela | 东南部 Kgatleng 地区的女性陶工 | 公开索引摘录 |
+| 斯威士兰 | [SZ-001](../behaviors/SZ/SZ-001.md) | Little Incwala | 卢济济尼集会中的参加者 | 原文段落 |
+| 莱索托 | [LS-001](../behaviors/LS/LS-001.md) | Mokorotlo | 巴索托草帽制作人 | 公开索引摘录 |
+| 纳米比亚 | [NA-001](../behaviors/NA/NA-001.md) | Oshituthi shomagongo | 北部八个阿万博社群的果节参加者 | 公开索引摘录 |
+| 贝宁 | [BJ-001](../behaviors/BJ/BJ-001.md) | Gelede | 贝宁及邻国的约鲁巴纳戈社群 | 公开索引摘录 |
+| 布基纳法索 | [BF-001](../behaviors/BF/BF-001.md) | Tiébélé | 蒂耶贝莱王家庭院的建造者与装饰者 | 原文段落 |
+| 佛得角 | [CV-001](../behaviors/CV/CV-001.md) | Morna | 佛得角的歌者、伴奏者和舞者 | 公开索引摘录 |
+| 科特迪瓦 | [CI-001](../behaviors/CI/CI-001.md) | Attiéké | 潟湖地区的木薯食品制作者 | 公开索引摘录 |
+| 冈比亚 | [GM-001](../behaviors/GM/GM-001.md) | Kankurang | 冈比亚和塞内加尔的曼丁社群 | 公开索引摘录 |
+| 几内亚 | [GN-001](../behaviors/GN/GN-001.md) | Sosso-Bala | 几内亚北部 Nyagassola 村的 Dökala 家族 | 公开索引摘录 |
+| 几内亚比绍 | [GW-001](../behaviors/GW/GW-001.md) | mangrove fisheries | 河口与红树林一带的女性渔业参与者 | 原文段落 |
+| 马里 | [ML-001](../behaviors/ML/ML-001.md) | Sanké mon | 桑镇居民与邻村参加者 | 公开索引摘录 |
+| 毛里塔尼亚 | [MR-001](../behaviors/MR/MR-001.md) | T’heydinn | 传唱摩尔史诗的说唱艺人家庭 | 公开索引摘录 |
+| 尼日尔 | [NE-001](../behaviors/NE/NE-001.md) | Wassar Bianu | 阿加德兹及周边村落的节庆参加者 | 原文段落 |
+| 塞拉利昂 | [SL-001](../behaviors/SL/SL-001.md) | Bo training groups | 参加博城培训的妇女组织 | 原文段落 |
+| 多哥 | [TG-001](../behaviors/TG/TG-001.md) | Takyienta | 多哥东北部古帕马库的巴塔马里巴社群 | 公开索引摘录 |
+| 安提瓜和巴布达 | [AG-001](../behaviors/AG/AG-001.md) | Panorama | 安提瓜2025年钢鼓乐队比赛的参赛者 | 原文段落 |
+| 巴哈马 | [BS-001](../behaviors/BS/BS-001.md) | Junkanoo | 巴哈马节庆队伍及参与制作服饰的家庭 | 公开索引摘录 |
+| 巴巴多斯 | [BB-001](../behaviors/BB/BB-001.md) | Grand Kadooment | 参加 Crop Over 收官巡游的扮装队伍 | 原文段落 |
+| 古巴 | [CU-001](../behaviors/CU/CU-001.md) | rumba cubana | 哈瓦那、马坦萨斯等城市的伦巴参与者 | 公开索引摘录 |
+| 多米尼克 | [DM-001](../behaviors/DM/DM-001.md) | larouman | 多米尼克卡利纳戈社群的手工艺学习材料 | 原文段落 |
+| 多米尼加 | [DO-001](../behaviors/DO/DO-001.md) | pan de yuca / cassava bread | 多米尼加共和国及加勒比邻国的木薯饼制作者 | 公开索引摘录 |
+| 格林纳达 | [GD-001](../behaviors/GD/GD-001.md) | Oil Down | 格林纳达饮食介绍中的一锅炖做法 | 原文段落 |
+| 海地 | [HT-001](../behaviors/HT/HT-001.md) | Soup Joumou | 海地独立日一起用餐的家庭 | 公开索引摘录 |
+| 牙买加 | [JM-001](../behaviors/JM/JM-001.md) | abeng | 牙买加东部 Moore Town 马龙社群 | 公开索引摘录 |
+| 圣基茨和尼维斯 | [KN-001](../behaviors/KN/KN-001.md) | Masquerades | 圣基茨文化遗产部门开办的周末器乐班 | 原文段落 |
+| 圣卢西亚 | [LC-001](../behaviors/LC/LC-001.md) | La Rose / La Marguerite | 两个花节歌唱社团的成员 | 原文段落 |
+| 圣文森特和格林纳丁斯 | [VC-001](../behaviors/VC/VC-001.md) | Nine Mornings | 圣文森特和格林纳丁斯的节前参加者 | 公开索引摘录 |
+| 特立尼达和多巴哥 | [TT-001](../behaviors/TT/TT-001.md) | Pan-Round-De-Neck | 特立尼达和多巴哥早期钢鼓乐队 | 公开索引摘录 |
+| 伯利兹 | [BZ-001](../behaviors/BZ/BZ-001.md) | Garifuna | 伯利兹等中美洲沿岸的加里富纳社群 | 公开索引摘录 |
+| 哥斯达黎加 | [CR-001](../behaviors/CR/CR-001.md) | carreta | 彩绘牛车制作者和使用者 | 公开索引摘录 |
+| 萨尔瓦多 | [SV-001](../behaviors/SV/SV-001.md) | pupusa | 制作传统夹馅饼的萨尔瓦多食肆与家庭 | 原文段落 |
+| 洪都拉斯 | [HN-001](../behaviors/HN/HN-001.md) | tejido Lenca | 联合国开发计划署记录的洪都拉斯一家手工作坊 | 原文段落 |
+| 尼加拉瓜 | [NI-001](../behaviors/NI/NI-001.md) | El Güegüense | 尼加拉瓜民间戏剧的演员与乐师 | 公开索引摘录 |
+| 巴拿马 | [PA-001](../behaviors/PA/PA-001.md) | sombrero pintao | 巴拿马传统帽材加工者与编织者 | 公开索引摘录 |
+| 玻利维亚 | [BO-001](../behaviors/BO/BO-001.md) | Alasita | 拉巴斯参加年度仪式行程的人 | 公开索引摘录 |
+| 哥伦比亚 | [CO-001](../behaviors/CO/CO-001.md) | marimba | 哥伦比亚南太平洋沿岸与厄瓜多尔埃斯梅拉达斯的歌舞社群 | 公开索引摘录 |
+| 厄瓜多尔 | [EC-001](../behaviors/EC/EC-001.md) | sombrero de paja toquilla | 厄瓜多尔沿海原料种植者和编帽家庭 | 公开索引摘录 |
+| 圭亚那 | [GY-001](../behaviors/GY/GY-001.md) | cassava bread | 维多利亚村一家木薯饼作坊 | 原文段落 |
+| 巴拉圭 | [PY-001](../behaviors/PY/PY-001.md) | Tereré | 延续瓜拉尼饮品做法的巴拉圭制作者 | 公开索引摘录 |
+| 苏里南 | [SR-001](../behaviors/SR/SR-001.md) | cassava bread | Donderskamp 原住民村落的一户制饼家庭 | 原文段落 |
+| 乌拉圭 | [UY-001](../behaviors/UY/UY-001.md) | llamadas de candombe | 蒙得维的亚南部三个街区的非洲裔社群 | 公开索引摘录 |
+| 委内瑞拉 | [VE-001](../behaviors/VE/VE-001.md) | San Juan Bautista | 委内瑞拉非洲裔社群的圣若翰庆典参加者 | 公开索引摘录 |
+| 哈萨克斯坦 | [KZ-001](../behaviors/KZ/KZ-001.md) | Dombra Kuy | 冬不拉爱好者与本地资深演奏者 | 公开索引摘录 |
+| 吉尔吉斯斯坦 | [KG-001](../behaviors/KG/KG-001.md) | Ala-kiyiz / Shyrdak | 山区与乡村制作传统毡毯的家庭 | 公开索引摘录 |
+| 塔吉克斯坦 | [TJ-001](../behaviors/TJ/TJ-001.md) | Oshi Palav | 在家或茶馆合做抓饭的参加者 | 公开索引摘录 |
+| 土库曼斯坦 | [TM-001](../behaviors/TM/TM-001.md) | Turkmen carpets | 手织羊毛地毯的工艺社群 | 公开索引摘录 |
+| 乌兹别克斯坦 | [UZ-001](../behaviors/UZ/UZ-001.md) | Askiya | 节庆中参与机智对话的表演者 | 公开索引摘录 |
+| 朝鲜 | [KP-001](../behaviors/KP/KP-001.md) | kimchi-making | 参与冬季泡菜备制的亲属与邻里 | 公开索引摘录 |
+| 蒙古 | [MN-001](../behaviors/MN/MN-001.md) | Airag / Khokhuur | 酿制传统马奶饮品的家庭 | 公开索引摘录 |
+| 文莱 | [BN-001](../behaviors/BN/BN-001.md) | Ambuyat | 水村 Kampong Ayer 一处预约制餐饮体验 | 公开索引摘录 |
+| 老挝 | [LA-001](../behaviors/LA/LA-001.md) | Naga motif | 在木织机上织造那伽纹样的老挝社群 | 公开索引摘录 |
+| 缅甸 | [MM-001](../behaviors/MM/MM-001.md) | Atā Thingyan | 缅甸传统新年活动参加者 | 公开索引摘录 |
+| 东帝汶 | [TL-001](../behaviors/TL/TL-001.md) | Tais | 东帝汶手织布制作者和使用织物的家庭 | 公开索引摘录 |
+| 阿富汗 | [AF-001](../behaviors/AF/AF-001.md) | rubab / rabab | 阿富汗与邻近地区的鲁巴卜琴制作家庭 | 公开索引摘录 |
+| 不丹 | [BT-001](../behaviors/BT/BT-001.md) | Drametse | 不丹东部 Drametse 村的节庆参加者 | 公开索引摘录 |
+| 伊朗 | [IR-001](../behaviors/IR/IR-001.md) | Kamantcheh / Kamancha | 伊朗及阿塞拜疆的弓弦乐器演奏者 | 公开索引摘录 |
+| 马尔代夫 | [MV-001](../behaviors/MV/MV-001.md) | Thulhaadhoo lacquer work | 巴阿环礁木雕与漆艺实操培训班 | 原文段落 |
+| 亚美尼亚 | [AM-001](../behaviors/AM/AM-001.md) | Lavash | 结伴制作传统薄饼的女性 | 公开索引摘录 |
+| 阿塞拜疆 | [AZ-001](../behaviors/AZ/AZ-001.md) | Lahij copper craft | 拉希季的铜器师傅与学徒 | 公开索引摘录 |
+| 巴林 | [BH-001](../behaviors/BH/BH-001.md) | Fjiri | 穆哈拉格岛珍珠潜采传统的歌舞参加者 | 公开索引摘录 |
+| 格鲁吉亚 | [GE-001](../behaviors/GE/GE-001.md) | Qvevri | 种植葡萄的村落家庭 | 公开索引摘录 |
+| 伊拉克 | [IQ-001](../behaviors/IQ/IQ-001.md) | Al-Mudhif | 伊拉克南部湿地社区 | 公开索引摘录 |
+| 约旦 | [JO-001](../behaviors/JO/JO-001.md) | As-Samer | 约旦婚礼中的主家和来宾 | 公开索引摘录 |
+| 科威特 | [KW-001](../behaviors/KW/KW-001.md) | Al Sadu | 科威特及邻国传承织造的贝都因女性 | 公开索引摘录 |
+| 黎巴嫩 | [LB-001](../behaviors/LB/LB-001.md) | Al-Man’ouché | 家庭和专做早餐薄饼的烘焙店 | 公开索引摘录 |
+| 阿曼 | [OM-001](../behaviors/OM/OM-001.md) | Al-Bar’ah | 阿曼南部佐法尔山区的贝都因表演群体 | 原文段落 |
+| 卡塔尔 | [QA-001](../behaviors/QA/QA-001.md) | Majlis | 卡塔尔与海湾邻国的聚会参加者 | 公开索引摘录 |
+| 叙利亚 | [SY-001](../behaviors/SY/SY-001.md) | Aleppo ghar soap | 阿勒颇传统肥皂制作家庭 | 公开索引摘录 |
+| 阿拉伯联合酋长国 | [AE-001](../behaviors/AE/AE-001.md) | Al-Ayyala | 阿联酋及阿曼西北部的歌舞队伍 | 公开索引摘录 |
+| 也门 | [YE-001](../behaviors/YE/YE-001.md) | al-Ghina al-San’ani | 婚礼晚会和午后聚会的听众与歌者 | 公开索引摘录 |
+| 白俄罗斯 | [BY-001](../behaviors/BY/BY-001.md) | Juraŭski Karahod | 白俄罗斯 Pahost 村民 | 公开索引摘录 |
+| 匈牙利 | [HU-001](../behaviors/HU/HU-001.md) | Matyó | Mezőkövesd 一带的天主教马焦社群 | 公开索引摘录 |
+| 波兰 | [PL-001](../behaviors/PL/PL-001.md) | szopka | 克拉科夫圣诞场景制作人 | 公开索引摘录 |
+| 摩尔多瓦 | [MD-001](../behaviors/MD/MD-001.md) | wall carpets | 摩尔多瓦与罗马尼亚的织毯家庭 | 公开索引摘录 |
+| 罗马尼亚 | [RO-001](../behaviors/RO/RO-001.md) | Horezu ceramics | 沃尔恰县北部的制陶家庭 | 公开索引摘录 |
+| 俄罗斯 | [RU-001](../behaviors/RU/RU-001.md) | Semeiskie | 贝加尔湖以东的塞梅斯基社群 | 公开索引摘录 |
+| 乌克兰 | [UA-001](../behaviors/UA/UA-001.md) | borscht | 乌克兰家庭与离开原居地的实践者 | 公开索引摘录 |
+| 阿尔巴尼亚 | [AL-001](../behaviors/AL/AL-001.md) | iso-polyphony | 阿尔巴尼亚南部托斯克与拉布歌者 | 公开索引摘录 |
+| 波斯尼亚和黑塞哥维那 | [BA-001](../behaviors/BA/BA-001.md) | Zmijanje | 兹米亚涅村落的女性刺绣者 | 公开索引摘录 |
+| 黑山 | [ME-001](../behaviors/ME/ME-001.md) | Boka Navy | 科托尔海事社团的庆典参加者 | 公开索引摘录 |
+| 北马其顿 | [MK-001](../behaviors/MK/MK-001.md) | Kopachkata | Pijanec 地区 Dramche 村舞者 | 公开索引摘录 |
+| 摩纳哥 | [MC-001](../behaviors/MC/MC-001.md) | Sainte Dévote | 2019年摩纳哥主保圣人庆典的参加者 | 原文段落 |
+| 斐济 | [FJ-001](../behaviors/FJ/FJ-001.md) | masi | 斐济树皮布制作女性 | 原文段落 |
+| 巴布亚新几内亚 | [PG-001](../behaviors/PG/PG-001.md) | bilum | 巴布亚新几内亚编袋者和家庭使用者 | 原文段落 |
+| 所罗门群岛 | [SB-001](../behaviors/SB/SB-001.md) | shell money | 马莱塔岛 Langalanga 潟湖的贝币制作和交易家庭 | 原文段落 |
+| 瓦努阿图 | [VU-001](../behaviors/VU/VU-001.md) | sand drawings | 瓦努阿图不同岛屿的沙画讲述者 | 公开索引摘录 |
+| 基里巴斯 | [KI-001](../behaviors/KI/KI-001.md) | mwaneaba | 阿拜昂环礁的村级议事参加者 | 原文段落 |
+| 马绍尔群岛 | [MH-001](../behaviors/MH/MH-001.md) | mattang / meddo | 马绍尔群岛的传统航海知识传授者 | 原文段落 |
+| 瑙鲁 | [NR-001](../behaviors/NR/NR-001.md) | Nauruan at home | 瑙鲁2021年普查中5岁及以上人口 | 原文段落 |
+| 帕劳 | [PW-001](../behaviors/PW/PW-001.md) | Bai / Experience Airai | Airai 村面向访客的社区接待项目 | 原文段落 |
+| 萨摩亚 | [WS-001](../behaviors/WS/WS-001.md) | ’Ie Samoa | 萨摩亚精编席制作人 | 公开索引摘录 |
+| 汤加 | [TO-001](../behaviors/TO/TO-001.md) | Lakalaka | 汤加群岛参加重要活动的表演社群 | 公开索引摘录 |
+| 图瓦卢 | [TV-001](../behaviors/TV/TV-001.md) | main cooking fuel | 图瓦卢2022年普查家庭户 | 原文段落 |

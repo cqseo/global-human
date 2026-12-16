@@ -8,7 +8,17 @@
 - 「资料来源」包含 sources.csv 的全部登记。来源地区取自该表，跨国出版物可能标为 MULTI。在行为页筛选地区可查到该地引用的跨国材料。引用数只统计 behaviors.csv 的 sources 字段，未直接关联的来源可能用于专题矩阵等其他研究。
 - CSV 导出包含当前筛选的全部结果。编号、统计人群和原文定位请与批次表合用。更新 CSV 后，在仓库根目录运行 `python3 scripts/build_research_index.py`，使用 `--check` 校验数据和已提交的离线页。仅依赖 Python 3.10+ 标准库。
 
-使用 `python3 scripts/build_atlas.py` 从 P18 表重建图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
+使用 `python3 scripts/build_atlas.py` 从 P18 和 P19 表重建最新图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
+
+## P19 · 地方生活、互助和身份经历（2026-12-16）
+
+[读研究报告与逐国目录](../research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](../data/P19-scenes.csv) · [141 地互助表](../data/P19-giving.csv) · [16 条专题对照](../data/P19-context.csv)
+
+全库现有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
+
+图册可选择两个地区比较同题调查，搜索“木薯”查看不同地区的家庭分工，或在“身份与经历”查看宗教变化、肤色、求职和性取向等研究。调查与地方个案分别呈现。
+
+[字段、分母与地理范围说明](../demographics/README.md)。P18-areas.csv 是沿用的地区索引，all_cards 及 other_tables 随全库更新。P18-atlas.html 保留上轮快照。
 
 ## P18 · 人群、身份与生活经历（2026-12-16）
 

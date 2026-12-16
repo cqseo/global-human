@@ -18,6 +18,7 @@ BATCHES = {
     "P17-D": "P17-D-motives.csv",
     "P17-E": "P17-E-digital-help.csv",
     "P18": "P18-lived-experiences.csv",
+    "P19": "P19-scenes.csv",
 }
 
 
@@ -103,14 +104,17 @@ def build():
                 require(batch == "P17-C" and details[key]["batch"] == batch, f"档案重复 {key}")
                 continue
             name = row.get("country_zh") or row["market_zh"]
-            names[row["market"]] = name.split("（")[0]
+            names[row["market"]] = name if batch == "P19" else name.split("（")[0]
             details[key] = dict(batch=batch, title=row["title_zh"], theme=row["theme"],
                                 question=row.get("follow_up") or row["followup_question"],
                                 locator=row.get("locator") or row.get("source_location", ""),
                                 tags=row.get("analyst_tags") or row.get("motive_index", ""))
             if batch == "P17-E":
                 edition[key] = row
-            if batch in {"P17-E", "P18"}:
+            if batch in {"P17-E", "P18", "P19"}:
+                if batch == "P19":
+                    require(cards[key]["fact"].startswith(row["reported_result"]), f"{key}: 总表事实不符")
+                    details[key]["tags"] = row["verification"]
                 text = (ROOT / "behaviors" / key[:2] / f"{key}.md").read_text(encoding="utf-8")
                 for field in ("reported_result", "interpretation_limit", "followup_question"):
                     require(row[field] in text, f"{key}: 档案与批次表 {field} 不符")
