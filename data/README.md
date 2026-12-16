@@ -1,5 +1,23 @@
 # 结构化研究数据
 
+## [全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
+
+将 HTML 下载到本地，用现代浏览器打开。搜索与导出在本机完成，点击外部原文时才需联网。
+
+- 「行为档案」以 behaviors.csv 的 behavior_id 为单位。可组合搜索，例如“巴西 Gov.br”。点开记录可查样本、解读边界、来源和已有的访谈题。P17-C 多个对照仍只算一条档案。
+- 「资料来源」包含 sources.csv 的全部登记。来源地区取自该表，跨国出版物可能标为 MULTI。在行为页筛选地区可查到该地引用的跨国材料。引用数只统计 behaviors.csv 的 sources 字段，未直接关联的来源可能用于专题矩阵等其他研究。
+- CSV 导出包含当前筛选的全部结果。编号、统计人群和原文定位请与批次表合用。更新 CSV 后，在仓库根目录运行 `python3 scripts/build_research_index.py`，使用 `--check` 校验数据和已提交的离线页。仅依赖 Python 3.10+ 标准库。
+
+## P17-E · 谁在操作，事情办完了吗（2026-12-16）
+
+18 个国家，24 条新档案，17 份资料（S1115–S1131）。从借手机、请人帮忙到换渠道追问结果，分开记录当事人和帮助者的回答。行为总表累计 **379 条**，涉及 **76 个市场代码**，来源登记 **1131 条**。
+
+[研究报告与档案目录](../research-reports/2026-12-16-P17-E-digital-help.md) · [逐条访谈问题](../data/P17-E-digital-help.csv) · [87 条分组数据](../data/P17-E-measures.csv) · [下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
+
+- 档案表沿用 P17-D 列名，source_ids 按英文逗号分隔。analyst_tags 是研究者分类，followup_question 尚未用于实际访谈。
+- 分组表用 behavior_id 连接档案，用 source_id 连接来源。同一题按 base（分母）、measure（指标）及 group（组别或选项）拆行。value 为原单位下的数值，unit 区分百分比与百分点。relation 中「报告值」沿用来源精度，「约」为近似值，「>」为严格下界。保留这两列再作分析。
+- AU-020 是定性材料，无百分比行。其余 23 条档案对应 87 行。S1115 与 S1116、S1118 与 S1119、S1125 与 S1126、S1129 与 S1130 各自出自同一轮调查。
+
 ## P17-D · 人们为什么参与、犹豫或退出（2026-12-14）
 
 新增17个国家和地区的32条行为档案、29份资料（S1086–S1114），另整理14国移动上网障碍的56条分组记录。行为总表累计355条，涉及73个市场代码，来源登记1114条。

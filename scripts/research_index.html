@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>全球行为档案 · Global Human</title>
+<style>
+:root{--ink:#182e2c;--mute:#536a65;--teal:#006a5c;--line:#d9e1da;--tint:#e5f2ec;--paper:#f6f6f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main,header>div{width:min(1160px,92%);margin:auto}
+header{background:#113e39;color:white;overflow:hidden}
+header>div{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:36px 0 40px}
+.eyebrow{font:600 12px/1.4 system-ui;letter-spacing:.18em;color:#9fd2bb}
+h1{font:600 clamp(28px,4vw,41px)/1.2 "Noto Serif CJK SC",serif;letter-spacing:.04em;margin:10px 0}
+h1+div{color:#c7e3d9;font-size:14px}
+.globe{position:absolute;right:1%;width:390px;height:390px;opacity:.18;transform:rotate(-22deg);pointer-events:none}
+#totals{position:relative;display:flex;gap:36px;padding:0 4% 0 0}
+#totals span{display:grid;color:#d5e9dc;font-size:13px}
+#totals b{font:500 36px/1.3 Georgia,serif;color:#ffedbd}
+main{padding:24px 0 40px}
+button,input,select{font:inherit;color:inherit;border-radius:8px;border:1px solid #cad7cf;background:#fff;min-height:42px;padding:7px 13px;min-width:0}
+button,select,summary{cursor:pointer}
+button:hover:not(:disabled),select:hover{border-color:var(--teal);background:var(--tint);color:var(--teal)}
+button:disabled{cursor:default;opacity:.48}
+:focus-visible{outline:3px solid #de8b32;outline-offset:3px}
+nav,.row,.filters,.labels,.actions,.pager{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.row{justify-content:space-between}
+nav{gap:4px}
+nav button{background:none;border:1px solid transparent;font-weight:600}
+nav [aria-pressed=true],.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.filters{margin:16px 0 10px;padding:17px;background:white;border:1px solid var(--line);border-radius:12px;gap:10px}
+.search{display:flex;position:relative;align-items:center;flex:1 1 300px}
+.search svg{position:absolute;left:13px;color:var(--mute)}
+input{width:100%;padding-left:42px}
+select{max-width:190px;flex:1 1 130px}
+#reset{border:0;background:transparent;color:var(--teal)}
+#count{font-weight:600}
+.small,#count,.labels,.pager,footer{font-size:13px}
+.small,.labels,footer{color:var(--mute)}
+#state{padding:4px 2px 14px}
+#results{display:grid;gap:12px}
+article{background:#fff;border-radius:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+summary{padding:18px 58px 18px 22px;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;position:absolute;top:27px;right:26px;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg)}
+article:has(summary:hover){border-color:#80afa2}
+.labels{gap:8px;line-height:1.6}
+.id{color:var(--teal);font:600 13px ui-monospace,monospace}
+.tag{background:var(--tint);color:#105e50;padding:2px 8px;border-radius:5px;font-weight:600}
+.batch{color:#85501d;font-size:12px;background:#fff3dd;padding:2px 7px;border-radius:5px}
+h2{font-size:18px;margin:7px 0 4px;line-height:1.5}
+p{margin:0}
+.preview{color:#374e49;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+details[open] .preview{display:block}
+.body{margin:0 22px;padding:15px 0 20px;border-top:1px solid var(--line)}
+dl{margin:0;display:grid;grid-template-columns:92px 1fr;gap:8px 10px;font-size:14px}
+dt{font-weight:600;color:var(--mute)}
+dd{margin:0}
+a{color:var(--teal);text-underline-offset:3px}
+.question,.empty{background:var(--tint);padding:14px 16px;border-radius:8px;margin-top:14px}
+.refs{padding:0;margin:12px 0 0;list-style:none;font-size:14px}
+li+li{margin-top:9px}
+.related{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.related button{min-height:36px;text-align:left;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:18px 0 8px;font-size:13px}
+td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+th{background:#f1f5f1}
+td:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pager{justify-content:center;padding:22px 0}
+footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
+[hidden]{display:none!important}
+@media(max-width:850px){
+ header>div{align-items:flex-start;flex-direction:column;gap:15px;padding:24px 0}
+ #totals b{font-size:25px}
+ #totals span{display:flex;align-items:center;gap:6px}
+ #totals{gap:18px}
+ .search{flex-basis:100%}select{max-width:none}
+ .globe{right:-150px;top:-66px}
+}
+@media(max-width:600px){
+ body{font-size:14px}main{padding-top:15px}
+ #totals{gap:16px;padding:0}#totals span{display:grid;gap:0;font-size:12px}
+ #totals b{font-size:24px}button,select{padding:7px 10px}
+ .filters{padding:10px;gap:8px;margin-top:10px}
+ select,#reset{flex:1 1 42%;width:45%}
+ input,select{font-size:16px}
+ #state{gap:5px}
+ summary{padding:14px}
+ summary::after{top:19px;right:17px}
+ .labels{padding-right:22px;gap:5px;font-size:12px}
+ h2{font-size:17px}
+ .body{margin:0 14px}dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:7px}
+ #export{font-size:13px}nav button{padding:6px 8px}
+ td,th{padding:6px 4px;font-size:12px}
+ .actions{gap:4px}
+}
+</style>
+</head>
+<body>
+<header><div>
+<svg class="globe" aria-hidden="true" viewBox="-160 -160 320 320" fill="none" stroke="#bfe9c8" stroke-width=".8">
+  <circle r="150"/><ellipse rx="109" ry="150"/><ellipse rx="56" ry="150"/>
+  <path d="M0 -150V150 M-150 0H150 M-138 59H138 M-138 -59H138 M-102 110H102 M-102 -110H102"/>
+  <circle cx="56" cy="0" r="5" fill="#ffe6a1"/><circle cx="-52" cy="-59" r="5" fill="#ffe6a1"/>
+</svg>
+<div><div class="eyebrow">GLOBAL HUMAN</div>
+<h1>全球行为档案</h1>
+<div id="date"></div></div>
+<div id="totals"></div>
+</div></header>
+<main>
+<noscript>请启用浏览器 JavaScript 以在本机检索。</noscript>
+<div class="row">
+<nav aria-label="切换检索范围">
+<button id="cards" aria-pressed="true">行为档案</button>
+<button id="sources" aria-pressed="false">资料来源</button>
+</nav>
+<button id="export" class="primary">导出结果 CSV</button>
+</div>
+<div class="filters" role="search">
+<label class="search">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input type="search" id="query" placeholder="搜地区、主题、机构或编号" aria-label="搜索，多个词以空格分隔">
+</label>
+<select id="market" aria-label="地区"></select>
+<select id="batch" aria-label="批次或引用情况"></select>
+<select id="domain" aria-label="领域"></select>
+<button id="reset">重置筛选</button>
+</div>
+<div id="state" class="row">
+<span id="count" role="status"></span>
+<span id="tip" class="small"></span>
+</div>
+<section id="results" aria-label="检索结果"></section>
+<div class="pager"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+<footer>行为档案是初步研究记录，动机标签供检索。不同题目、年份和样本请分开解读。<br>搜索与导出在本机完成，打开原文需要联网。</footer>
+</main>
+<script id="research" type="application/json">__RESEARCH_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("research").textContent);
+const {names, details, points} = data;
+const sources = new Map(data.sources.map(s => [s.source_id, s]));
+const cards = new Map(data.cards.map(c => [c.behavior_id, c]));
+const citations = new Map(data.sources.map(s => [s.source_id, []]));
+const refs = card => card.sources.split(",");
+for (const card of data.cards) {
+  for (const id of refs(card)) citations.get(id).push(card.behavior_id);
+}
+
+const pageSize = 15;
+let mode = "cards", page = 1, matches = [];
+const isCard = () => mode === "cards";
+const place = code => names[code] || code;
+const title = c => details[c.behavior_id]?.title || c.local_name;
+const batch = c => details[c.behavior_id]?.batch || "其他批次";
+const usage = s => citations.get(s.source_id).length ? "有档案引用" : "无直接档案引用";
+const normalize = str => str.normalize("NFKC").toLowerCase();
+const index = new Map();
+for (const c of data.cards) {
+  const labels = refs(c).map(id => sources.get(id).publisher + " " + sources.get(id).title);
+  const terms = [...Object.values(c), ...Object.values(details[c.behavior_id] || {}), ...labels, place(c.market)];
+  index.set(c, normalize(terms.join(" ")));
+}
+for (const s of data.sources) {
+  index.set(s, normalize([...Object.values(s), place(s.market), ...citations.get(s.source_id)].join(" ")));
+}
+
+function el(tag, value, cls) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (value != null) node.textContent = value;
+  return node;
+}
+function original(s) {
+  const link = el("a", s.source_id + " · " + s.publisher + " · " + s.title + " ↗");
+  link.href = s.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+function options(id, label, values, describe = x => x) {
+  const items = [...new Set(values)].map(v => new Option(describe(v), v));
+  $(id).replaceChildren(new Option(label, ""), ...items);
+}
+function switchMode(next, query = "") {
+  mode = next;
+  const rows = data[mode];
+  for (const key of ["cards", "sources"]) $(key).setAttribute("aria-pressed", String(mode === key));
+  $("query").value = query;
+  const markets = rows.map(r => r.market).sort();
+  options("market", "全部地区", markets, k => k + " · " + place(k));
+  if (isCard()) {
+    options("batch", "全部批次", rows.map(batch).reverse());
+    options("domain", "全部领域", rows.map(r => r.domain).sort((a,b) => a.localeCompare(b, "zh")));
+  } else {
+    options("batch", "全部引用情况", rows.map(usage));
+    $("domain").value = "";
+  }
+  $("domain").hidden = !isCard();
+  $("tip").textContent = isCard()
+    ? "空格组合搜索 · 展开查看原文、研究边界和追问"
+    : "引用仅统计行为总表 · 展开可查看原文并反查档案";
+  filter();
+}
+
+function definition(pairs) {
+  const list = el("dl");
+  for (const [label, value] of pairs) {
+    if (value) list.append(el("dt", label), el("dd", value));
+  }
+  return list;
+}
+function measures(rows) {
+  const table = el("table");
+  const header = table.createTHead().insertRow();
+  for (const label of ["统计人群", "指标", "组别或选项", "结果"]) header.append(el("th", label));
+  const body = table.createTBody();
+  for (const item of rows) {
+    const tr = body.insertRow();
+    const sign = item.relation === "报告值" ? "" : item.relation;
+    for (const value of [item.base, item.measure, item.group, sign + item.value + item.unit]) {
+      tr.append(el("td", value));
+    }
+  }
+  return table;
+}
+function cardBody(c, extra) {
+  const body = el("div", null, "body");
+  body.append(definition([
+    ["当地用语", c.local_name], ["适用人群", c.segment], ["时间口径", c.time_rule],
+    ["背景与限制", c.friction_hypothesis], ["解读边界", c.counterevidence],
+    ["研究分类", extra?.tags], ["原文定位", extra?.locator],
+    ["证据等级", "行为 " + c.fact_level + " · 需求 " + c.demand_level]
+  ]));
+  if (points[c.behavior_id]) body.append(measures(points[c.behavior_id]));
+  if (extra?.question) body.append(el("div", "访谈追问　" + extra.question, "question"));
+  const list = el("ul", null, "refs");
+  for (const id of refs(c)) {
+    const s = sources.get(id);
+    const li = el("li");
+    li.append(original(s), el("p", s.date_scope + " · " + s.limitations, "small"));
+    list.append(li);
+  }
+  body.append(list);
+  return body;
+}
+function sourceBody(s) {
+  const body = el("div", null, "body");
+  body.append(original(s));
+  const ids = citations.get(s.source_id);
+  if (ids.length) {
+    const related = el("div", null, "related");
+    for (const id of ids) {
+      const btn = el("button", id + " · " + title(cards.get(id)));
+      btn.onclick = () => {
+        switchMode("cards", id);
+        const target = $(id);
+        target.open = true;
+        target.querySelector("summary").focus();
+        target.scrollIntoView({block:"start"});
+      };
+      related.append(btn);
+    }
+    body.append(related);
+  } else {
+    body.append(el("p", "行为总表未直接引用这份资料。它仍可能用于专题矩阵或其他研究。", "question"));
+  }
+  return body;
+}
+function result(row) {
+  const card = Boolean(row.behavior_id);
+  const id = row.behavior_id || row.source_id;
+  const extra = details[id];
+  const box = el("article");
+  const entry = el("details");
+  entry.id = id;
+  const head = el("summary");
+  const labels = el("div", null, "labels");
+  labels.append(el("span", id, "id"), el("span", place(row.market), "tag"));
+  if (card) {
+    if (extra) labels.append(el("span", extra.batch, "batch"));
+    labels.append(el("span", row.domain), el("span", refs(row).length + " 份来源"));
+  } else {
+    labels.append(el("span", citations.get(id).length + " 条档案引用"), el("span", row.date_scope));
+  }
+  head.append(labels, el("h2", card ? title(row) : row.publisher + " · " + row.title),
+              el("p", card ? row.fact : row.limitations, "preview"));
+  entry.append(head);
+  entry.addEventListener("toggle", () => {
+    if (entry.open && entry.childElementCount === 1) entry.append(card ? cardBody(row, extra) : sourceBody(row));
+  });
+  box.append(entry);
+  return box;
+}
+function filter() {
+  const tokens = normalize($("query").value).trim().split(/\s+/);
+  const market = $("market").value, group = $("batch").value, domain = $("domain").value;
+  matches = data[mode].filter(r =>
+    (!market || market === r.market) &&
+    (!group || group === (isCard() ? batch(r) : usage(r))) &&
+    (!isCard() || !domain || domain === r.domain) &&
+    tokens.every(t => index.get(r).includes(t))
+  ).reverse();
+  // Exact ID queries come before incidental mentions of the same code in other records.
+  if (tokens.length === 1) {
+    const target = (isCard() ? cards : sources).get(tokens[0].toUpperCase());
+    const at = matches.indexOf(target);
+    if (at > 0) matches.unshift(matches.splice(at, 1)[0]);
+  }
+  page = 1;
+  render();
+}
+function render() {
+  const offset = (page - 1) * pageSize;
+  const pages = Math.max(1, Math.ceil(matches.length / pageSize));
+  $("count").textContent = "找到 " + matches.length + (isCard() ? " 条档案" : " 份来源");
+  $("export").disabled = !matches.length;
+  $("results").replaceChildren(...matches.slice(offset, offset + pageSize).map(result));
+  if (!matches.length) $("results").append(el("p", "没有匹配的结果。试试缩短关键词，或重置筛选。", "empty"));
+  $("page").textContent = page + " / " + pages;
+  $("prev").disabled = page <= 1;
+  $("next").disabled = page >= pages;
+  $("page").parentNode.hidden = pages === 1;
+}
+function quote(value) {
+  let s = String(value ?? "");
+  if (/^\s*[=+@-]/.test(s)) s = "'" + s;
+  return '"' + s.replaceAll('"', '""') + '"';
+}
+function download() {
+  if (!matches.length) return;
+  const rows = matches.map(r => isCard() ?
+    {...r, market_zh:place(r.market), batch:batch(r), title_zh:title(r),
+     followup_question:details[r.behavior_id]?.question, source_location:details[r.behavior_id]?.locator}
+    : {...r, behavior_ids:citations.get(r.source_id).join(",")});
+  const keys = Object.keys(rows[0]);
+  const csv = [keys, ...rows.map(r => keys.map(k => r[k]))].map(line => line.map(quote).join(",")).join("\r\n");
+  const url = URL.createObjectURL(new Blob(["\uFEFF",csv,"\r\n"], {type:"text/csv;charset=utf-8"}));
+  const link = el("a");
+  link.download = "global-human-" + mode + "-" + rows.length + ".csv";
+  link.href = url;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+for (const [num,label] of [[cards.size,"行为档案"], [new Set(data.cards.map(c => c.market)).size,"市场代码"], [sources.size,"资料来源"]]) {
+  const stat = el("span");
+  stat.append(el("b", num), label);
+  $("totals").append(stat);
+}
+const last = [...data.cards,...data.sources].map(r => r.collected_on).sort().pop();
+$("date").textContent = "离线研究库　/　更新于 " + last;
+$("query").oninput = filter;
+for (const key of ["market","batch","domain"]) $(key).onchange = filter;
+for (const key of ["cards","sources"]) $(key).onclick = () => { if (mode !== key) switchMode(key); };
+$("reset").onclick = () => { switchMode(mode); $("query").focus(); };
+$("export").onclick = download;
+for (const [id,step] of [["prev",-1],["next",1]]) {
+  $(id).onclick = () => { page += step; render(); $("state").scrollIntoView(); $("results").querySelector("summary").focus({preventScroll:true}); };
+}
+switchMode("cards");
+</script>
+</body>
+</html>

@@ -3,6 +3,10 @@
 
 ## 研究资料下载
 
+**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　379 条行为档案 · 76 个市场代码 · 1131 份来源
+
+下载后用浏览器打开。输入国家、当地用语或来源编号，按批次和领域筛选，可导出当前结果。切到「资料来源」可反查引用它的行为档案。[使用说明](data/README.md)
+
 [全部行为档案](data/behaviors.csv) · [全部资料来源](data/sources.csv) · [按地区浏览](behaviors/README.md)
 
 | 研究范围 | 文件 | 内容 |
@@ -10,6 +14,13 @@
 | 第一、二批 · 54 个国家和地区 | [下载 Excel 合订版](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-AB-54-markets.xlsx) | 54 个生活场景、117 份资料，可按主题和角色筛选 |
 | 第三批 · 18 个国家和地区 | [下载离线对照页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-C-18-markets.html) | 43 份档案、68 组对照，下载后用浏览器打开 |
 | 第四批 · 17 个国家和地区 | [下载离线筛选页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-D-motives.html) | 32 条动机与障碍记录、14 国上网对照表，下载后用浏览器打开 |
+| 第五批 · 18 个国家 | [下载分组数据](data/P17-E-measures.csv) | 24 条档案、87 条分组数据，含统计人群与来源定位 |
+
+## P17-E · 谁在操作，事情办完了吗（2026-12-16）
+
+18 个国家，24 条新档案，17 份资料（S1115–S1131）。从借手机、请人帮忙到换渠道追问结果，分开记录当事人和帮助者的回答。行为总表累计 **379 条**，涉及 **76 个市场代码**，来源登记 **1131 条**。
+
+[研究报告与档案目录](research-reports/2026-12-16-P17-E-digital-help.md) · [逐条访谈问题](data/P17-E-digital-help.csv) · [87 条分组数据](data/P17-E-measures.csv) · [下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
 
 ## P17-D · 人们为什么参与、犹豫或退出（2026-12-14）
 

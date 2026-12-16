@@ -37,3 +37,19 @@
 |M10|意义与仪式|[中国 · 把日常留给未来的自己](../behaviors/CN/CN-002.md) · [英国 · 保存整套物件还是保留某段回忆](../behaviors/GB/GB-018.md) · [美国 · 可以远程观看时为什么还去现场](../behaviors/US/US-019.md) · [美国 · 在家收看异地宗教活动](../behaviors/US/US-020.md) · [南非 · 家庭传统、信仰与社区回馈](../behaviors/ZA/ZA-002.md)|
 |M11|公平与互惠|[英国 · 周末五公里里，哪些人愿意帮忙](../behaviors/GB/GB-019.md) · [加拿大 · 退休后加入公益组织](../behaviors/CA/CA-013.md) · [南非 · 家庭传统、信仰与社区回馈](../behaviors/ZA/ZA-002.md)|
 |M12|自主与隐私|[中国 · 在不同平台切换个人形象](../behaviors/CN/CN-001.md) · [加拿大 · 不网购的人最在意什么](../behaviors/CA/CA-014.md) · [法国 · 从来没网购过的人怎样看安全问题](../behaviors/FR/FR-013.md) · [美国 · 因为收集个人信息而拒用服务](../behaviors/US/US-024.md) · [巴基斯坦 · 近期未使用者提到的读写障碍](../behaviors/PK/PK-001.md)|
+
+## P17-E · 谁在操作，事情办完了吗
+
+[证据与访谈题](../data/P17-E-digital-help.csv) · [按办理阶段阅读](../research-reports/2026-12-16-P17-E-digital-help.md)
+
+以下是研究者用于检索的分类。替人办事可能是临时分工，也可能是长期安排，先问上一次谁在场、谁决定、谁操作、谁收到结果。
+
+| 主题 | 档案 |
+|---|---|
+| M02 便利与效率 | [PK-002](../behaviors/PK/PK-002.md) · [ET-002](../behaviors/ET/ET-002.md) · [KE-003](../behaviors/KE/KE-003.md) · [GB-021](../behaviors/GB/GB-021.md) · [GB-023](../behaviors/GB/GB-023.md) · [IE-002](../behaviors/IE/IE-002.md) · [DK-002](../behaviors/DK/DK-002.md) · [FR-014](../behaviors/FR/FR-014.md) · [FR-015](../behaviors/FR/FR-015.md) · [CN-004](../behaviors/CN/CN-004.md) · [US-028](../behaviors/US/US-028.md) · [GH-005](../behaviors/GH/GH-005.md) |
+| M03 掌控与确定 | [IN-012](../behaviors/IN/IN-012.md) · [RW-001](../behaviors/RW/RW-001.md) · [KE-003](../behaviors/KE/KE-003.md) · [SE-002](../behaviors/SE/SE-002.md) · [IE-002](../behaviors/IE/IE-002.md) · [FR-015](../behaviors/FR/FR-015.md) · [US-029](../behaviors/US/US-029.md) · [LR-001](../behaviors/LR/LR-001.md) · [ZA-003](../behaviors/ZA/ZA-003.md) · [ZM-001](../behaviors/ZM/ZM-001.md) |
+| M04 归属与连接 | [DK-002](../behaviors/DK/DK-002.md) |
+| M06 亲密与关怀 | [CN-003](../behaviors/CN/CN-003.md) · [AU-020](../behaviors/AU/AU-020.md) · [GB-023](../behaviors/GB/GB-023.md) · [BR-018](../behaviors/BR/BR-018.md) · [US-028](../behaviors/US/US-028.md) · [US-029](../behaviors/US/US-029.md) |
+| M09 成就与成长 | [CN-003](../behaviors/CN/CN-003.md) · [US-027](../behaviors/US/US-027.md) · [SE-002](../behaviors/SE/SE-002.md) · [AU-020](../behaviors/AU/AU-020.md) · [GB-021](../behaviors/GB/GB-021.md) · [GB-022](../behaviors/GB/GB-022.md) |
+| M11 公平与互惠 | [BR-018](../behaviors/BR/BR-018.md) |
+| M12 自主与隐私 | [PK-002](../behaviors/PK/PK-002.md) · [IN-012](../behaviors/IN/IN-012.md) · [ET-002](../behaviors/ET/ET-002.md) · [RW-001](../behaviors/RW/RW-001.md) · [US-027](../behaviors/US/US-027.md) · [GB-022](../behaviors/GB/GB-022.md) · [FR-014](../behaviors/FR/FR-014.md) · [CN-004](../behaviors/CN/CN-004.md) · [LR-001](../behaviors/LR/LR-001.md) · [ZA-003](../behaviors/ZA/ZA-003.md) · [GH-005](../behaviors/GH/GH-005.md) · [ZM-001](../behaviors/ZM/ZM-001.md) |
