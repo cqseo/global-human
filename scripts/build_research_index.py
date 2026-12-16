@@ -22,6 +22,7 @@ BATCHES = {
     "P20": "P20-lives.csv",
     "P21": "P21-lives.csv",
     "P22": "P22-lives.csv",
+    "P23": "P23-lives.csv",
 }
 
 
@@ -107,12 +108,12 @@ def build():
                 require(batch == "P17-C" and details[key]["batch"] == batch, f"档案重复 {key}")
                 continue
             name = row.get("country_zh") or row["market_zh"]
-            names[row["market"]] = name if batch in {"P19", "P20", "P21", "P22"} else name.split("（")[0]
+            names[row["market"]] = name if batch in {"P19", "P20", "P21", "P22", "P23"} else name.split("（")[0]
             details[key] = dict(batch=batch, title=row["title_zh"], theme=row["theme"],
                                 question=row.get("follow_up") or row["followup_question"],
                                 locator=row.get("locator") or row.get("source_location", ""),
                                 tags=row.get("analyst_tags") or row.get("motive_index", ""))
-            if batch in {"P20", "P21", "P22"}:
+            if batch in {"P20", "P21", "P22", "P23"}:
                 require(cards[key]["fact"] == row["reported_result"] + "〔" + row["source_ids"] + "〕"
                         and row["theme"] == cards[key]["domain"], f"{key} {batch} 与总表不符")
                 details[key].update(tags=row["evidence_kind"], indicator=row["indicator"],
@@ -131,7 +132,7 @@ def build():
                     require(sources[ref]["url"] in text, f"{key}: 缺少 {ref} 原文链接")
 
     points = read_measures(edition)
-    for batch in ("P20", "P21", "P22"):
+    for batch in ("P20", "P21", "P22", "P23"):
         for row in read_csv(f"{batch}-groups.csv"):
             key = row["behavior_id"]
             require(details[key]["batch"] == batch and row["base"] == cards[key]["segment"]
@@ -158,7 +159,7 @@ def build():
     template = TEMPLATE.read_text(encoding="utf-8")
     require(template.count("__RESEARCH_DATA__") == 1, "模板必须包含一个数据占位符")
     print(f"{len(cards)} 条档案，{len({r['market'] for r in cards.values()})} 个市场代码，"
-          f"{len(sources)} 份来源，P17-E、P20、P21 和 P22 共 {sum(map(len, points.values()))} 行分组数据")
+          f"{len(sources)} 份来源，P17-E、P20 至 P23 共 {sum(map(len, points.values()))} 行分组数据")
     return template.replace("__RESEARCH_DATA__", payload)
 
 

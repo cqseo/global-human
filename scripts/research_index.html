@@ -164,7 +164,11 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
 <button type="button" id="overview" aria-controls="coverage" aria-expanded="false"></button>
 <div id="coverage" hidden>
 <p class="legend" id="coverageSummary"></p>
-<select id="gapTopic" aria-label="按缺少的主题查看国家"></select>
+<div class="actions">
+<button id="newBatch">查看本次补录</button>
+<button id="cases">仅看单人访谈</button>
+<select id="gapTopic" aria-label="按本次补录主题查看国家"></select>
+</div>
 <p id="gapCount" aria-live="polite"></p>
 <div id="gaps"></div>
 </div>
@@ -219,7 +223,7 @@ for (const card of data.cards) {
 
 const topics = ["婚恋","生育","家庭观念","金钱观","心理需求","社交习惯","禁忌"];
 const seven = "七主题合计";
-const isLife = value => [seven, "P20", "P21", "P22"].includes(value);
+const isLife = value => [seven, "P20", "P21", "P22", "P23"].includes(value);
 const life = data.cards.filter(c => isLife(details[c.behavior_id]?.batch));
 const byTopic = new Map();
 for (const c of life) {
@@ -415,36 +419,41 @@ const covered = new Map(data.members.map(code => [code, new Set()]));
 for (const card of life) {
   if (covered.has(card.market)) covered.get(card.market).add(card.domain);
 }
-const missing = data.members.map(code => ({
-  code, gaps:topics.filter(t => !covered.get(code).has(t))
-})).filter(item => item.gaps.length).sort((a,b) => a.gaps.length - b.gaps.length || a.code.localeCompare(b.code));
 const totalCells = data.members.length * topics.length;
-const emptyCells = missing.reduce((sum, item) => sum + item.gaps.length, 0);
-$("overview").textContent = "会员国七主题覆盖 " + ((totalCells-emptyCells)*100/totalCells).toFixed(1) +
-  "% · 查看缺口";
-$("coverageSummary").textContent = data.members.length + " 个会员国中，" +
-  (data.members.length-missing.length) + " 国七项均有资料，" + missing.length +
-  " 国仍有缺项。含历史和局部样本。下方清单不受关键词和批次筛选影响。";
-options("gapTopic", "全部待补主题", topics, t => t + " · " + missing.filter(r=>r.gaps.includes(t)).length + " 国待补");
+const filled = [...covered.values()].reduce((n, set) => n + set.size, 0);
+const added = life.filter(r => batch(r) === "P23" && covered.has(r.market));
+const additions = new Map();
+for (const r of added) {
+  if (!additions.has(r.market)) additions.set(r.market, []);
+  additions.get(r.market).push(r.domain);
+}
+const cases = added.filter(r => details[r.behavior_id].tags === "单人访谈");
+$("overview").textContent = "会员国七主题 " + filled + " / " + totalCells + " · 查看本次补录";
+$("coverageSummary").textContent = "P23 在 " + additions.size + " 国补录 " + added.length +
+  " 项，其中 " + cases.length + " 项为单人访谈。覆盖包含历史、局部和间接资料。选择国家可查该国各批次的七个主题。";
+$("newBatch").textContent = "本批全部 · " + added.length;
+$("cases").textContent = "单人访谈 · " + cases.length;
+function selectCoverage(code, query = "") {
+  switchMode("cards", query);
+  $("batch").value = code ? seven : "P23";
+  $("market").value = code;
+  listQuestions();
+  refreshPair();
+  filter();
+  $("overview").focus();
+}
+$("newBatch").onclick = () => selectCoverage("");
+$("cases").onclick = () => selectCoverage("", "单人访谈");
+options("gapTopic", "全部补录主题", topics, t => t + " · " + added.filter(r => r.domain === t).length + " 国");
 function showGaps() {
   const topic = $("gapTopic").value;
-  const rows = missing.filter(row => !topic || row.gaps.includes(topic));
-  $("gapCount").textContent = rows.length
-    ? rows.length + " 国待补，共 " + (topic ? rows.length : emptyCells) + " 项。选国家可查看已有资料。"
-    : "全部会员国均有该主题资料。";
-  replaceItems($("gaps"), ...rows.map(({code, gaps}) => {
-    const button = el("button", place(code) + " · " + (topics.length-gaps.length) + "/7");
-    button.append(el("span", "待补 " + gaps.join("、")));
-    button.onclick = () => {
-      switchMode("cards");
-      $("batch").value = seven;
-      $("market").value = code;
-      refreshPair();
-      filter();
-      $("coverage").hidden = true;
-      $("overview").setAttribute("aria-expanded", "false");
-      $("overview").focus();
-    };
+  const rows = [...additions].filter(([,ts]) => !topic || ts.includes(topic));
+  $("gapCount").textContent = rows.length ? "本次补录涉及 " + rows.length + " 国。" :
+    "该主题在上一批已覆盖全部会员国。";
+  replaceItems($("gaps"), ...rows.map(([code, ts]) => {
+    const button = el("button", place(code) + " · " + code);
+    button.append(el("span", "补录 " + ts.join("、")));
+    button.onclick = () => selectCoverage(code);
     return button;
   }));
 }
@@ -522,6 +531,7 @@ function download() {
   const rows = matches.map(r => isCard() ?
     {...r, market_zh:place(r.market), batch:batch(r), title_zh:title(r),
      followup_question:details[r.behavior_id]?.question, source_location:details[r.behavior_id]?.locator,
+     evidence_kind:details[r.behavior_id]?.tags, source_urls:r.sources.split(",").map(k=>sources.get(k).url).join(" "),
      indicator:details[r.behavior_id]?.indicator, measure:details[r.behavior_id]?.metric,
      value_relation:details[r.behavior_id]?.relation === "=" ? "报告值" : details[r.behavior_id]?.relation,
      value:details[r.behavior_id]?.value, unit:details[r.behavior_id]?.unit,

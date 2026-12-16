@@ -2,7 +2,15 @@
 
 从有来源的生活经历、态度调查和人口资料出发，记录人们在具体情境中的选择。行为档案的数量不代表已验证的市场需求。
 
-## P22 · 七主题覆盖与尚待回答的问题（2026-12-16）
+## P23 · 第一阶段完成（2026-12-16）
+
+**[193 国七主题总表](behaviors/P23/coverage.md)** · [验收报告](research-reports/2026-12-16-P23-phase1.md) · [239 项核查表](data/P23-review.csv) · [按国家阅读](behaviors/P23/README.md) · [下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
+
+59 国原有的 239 个空格均已逐项核查。**237 项有数值，2 项仅有单人访谈**。计入这两项，193 国 × 7 主题的 1,351 项均有记录。排除本轮两个个案，1,349 项有记录（99.85%），191 国七项齐全。资料含历史调查、局部样本和间接指标，覆盖率只衡量有无记录。
+
+全库 **11,443 条**，涉及 215 个国家和地区、1,556 个来源网址。离线页点「查看本次补录」可按主题查国家、筛出单人访谈或导出带来源网址的 CSV。
+
+## 历史进度 P22 · 七主题覆盖与尚待回答的问题（2026-12-16）
 
 **[查看 193 国逐项进度](behaviors/P22/coverage.md)** · [研究发现与第一版验收建议](research-reports/2026-12-16-P22-gaps.md) · [新档案](behaviors/P22/README.md) · [逐格查编号](data/P22-member-topics.csv)
 
@@ -10,7 +18,7 @@
 
 这批从 24 国新增 39 条，填补了 30 个组合。全库共 **11,204 条**，涉及 215 个国家和地区，登记 1,448 个来源网址。七主题进度只使用 P20 至 P22 的 10,668 条结构化档案。
 
-**[下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　打开后点「查看缺口」，选择一个主题，再点国家查看已有资料。也可用档案编号、关键词或分组选项搜索，选两个地区对照并导出 CSV。
+**[下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　当前版本点「查看本次补录」可选主题与国家。也可用档案编号、关键词或分组选项搜索，选两个地区对照并导出 CSV。
 
 直接读　[哥斯达黎加的宗教与生育观](behaviors/P22/CR.md) · [欧盟家庭情境](behaviors/P22/MT.md) · [谁决定钱怎么用](behaviors/P22/GM.md) · [社区参与与安全感](behaviors/P22/ST.md) · [老挝的户主族群语言分组](behaviors/P22/LA.md)
 

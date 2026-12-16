@@ -10,7 +10,30 @@
 
 使用 `python3 scripts/build_atlas.py` 从 P18 和 P19 表重建最新图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
 
-## P22 · 七主题覆盖清单（2026-12-16）
+## P23 · 第一阶段验收（2026-12-16）
+
+[研究报告](../research-reports/2026-12-16-P23-phase1.md) · [193 国总表](../behaviors/P23/coverage.md) · [本批目录](../behaviors/P23/README.md)
+
+| 文件 | 内容 |
+|---|---|
+| [P23-review.csv](P23-review.csv) | 上版 239 个空格的逐项核查。evidence_form 区分有数值和单人访谈，evidence_kind 细分证据类型。urls 按来源顺序保存网址。 |
+| [P23-member-topics.csv](P23-member-topics.csv) | 193 国 × 7 个主题。按 market 和 theme 与 P22 同名表核对，behavior_ids 列出档案。 |
+| [P23-lives.csv](P23-lives.csv) | 59 国各补 2 至 5 条。值须配合单位、原题、对象、日期和范围阅读。个案的数值、单位和比较符均留空。 |
+| [P23-groups.csv](P23-groups.csv) | 115 行分组，按 behavior_id 关联，分组可能重叠。 |
+| [P23-coverage.csv](P23-coverage.csv) · [P23-combined.csv](P23-combined.csv) | 分别列出本批及 P20 至 P23 的逐地区统计，all_cards 为全库数。 |
+
+在仓库根目录执行以下命令。去掉 --check 可以重建输出。先维护各批基础表、总表、来源和地区总数，再更新派生表与页面。
+
+```sh
+for name in build_coverage build_lives p20_comparisons p21_comparisons build_research_index build_atlas
+do
+  python3 "scripts/$name.py" --check || exit 1
+done
+```
+
+可选浏览器测试使用 Python Playwright 和 Chromium。安装后运行 `python3 scripts/check_p23_offline.py`，也可以用 CHROMIUM_PATH 指定浏览器。测试在断网模式下检查两个视口的筛选、个案、来源定位和 CSV 导出。
+
+## 历史快照 P22 · 七主题覆盖清单（2026-12-16）
 
 [阅读报告](../research-reports/2026-12-16-P22-gaps.md) · [逐国查缺口](../behaviors/P22/coverage.md) · [本批地区](../behaviors/P22/README.md)
 
@@ -22,7 +45,7 @@
 | [P22-lives.csv](P22-lives.csv) | 24 个会员国的 39 条研究，沿用 P20 字段 |
 | [P22-groups.csv](P22-groups.csv) | 132 行分组，使用 behavior_id、measure 和 group 定位。多个分组可重叠，不得直接相加 |
 
-离线页中点击「查看缺口」可按缺项筛选国家。点国家会清除原来的查询条件，并展示该国历批生活研究。覆盖只反映有无资料，不衡量全部族群的调查深度。资料核查和第一版验收建议见研究报告。
+原版「查看缺口」在当前离线页中已改为「查看本次补录」。点国家会清除原来的查询条件，并展示该国历批生活研究。覆盖只反映有无资料，不衡量全部族群的调查深度。资料核查和第一版验收建议见研究报告。
 
 ## P21 · 价值观调查与地方研究（2026-12-16）
 
@@ -38,7 +61,7 @@
 | [P21-coverage.csv](P21-coverage.csv) | P21 单批每地题量，最后一列 all_cards 为当前全库数量 |
 | [P21-combined.csv](P21-combined.csv) | P20 和 P21 合计主题覆盖。按 scope 选联合国会员国。零表示缺资料，themes 是已有资料的主题数 |
 
-离线检索页的「七主题全部」合并 P20 至 P22，批次下拉仍可单选。地区对照把同一问题放在一起。分组内容可以按文字搜索，导出行为 CSV 时 groups_json 保留分组数组。JSON 内的数字引用由页面自动还原，原始数据以仓库 CSV 为准。
+离线检索页的「七主题合计」合并 P20 至 P23，批次下拉仍可单选。地区对照把同一问题放在一起。分组内容可以按文字搜索，导出行为 CSV 时 groups_json 保留分组数组。JSON 内的数字引用由页面自动还原，原始数据以仓库 CSV 为准。
 
 ### 重建与检查
 

@@ -1,6 +1,14 @@
 # 研究进度
 
-## P22 · 七主题覆盖与尚待回答的问题（2026-12-16）
+## P23 · 第一阶段完成（2026-12-16）
+
+**[193 国七主题总表](behaviors/P23/coverage.md)** · [验收报告](research-reports/2026-12-16-P23-phase1.md) · [239 项核查表](data/P23-review.csv) · [按国家阅读](behaviors/P23/README.md) · [下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
+
+59 国原有的 239 个空格均已逐项核查。**237 项有数值，2 项仅有单人访谈**。计入这两项，193 国 × 7 主题的 1,351 项均有记录。排除本轮两个个案，1,349 项有记录（99.85%），191 国七项齐全。资料含历史调查、局部样本和间接指标，覆盖率只衡量有无记录。
+
+全库 **11,443 条**，涉及 215 个国家和地区、1,556 个来源网址。离线页点「查看本次补录」可按主题查国家、筛出单人访谈或导出带来源网址的 CSV。
+
+## 历史进度 P22 · 七主题覆盖与尚待回答的问题（2026-12-16）
 
 **[查看 193 国逐项进度](behaviors/P22/coverage.md)** · [研究发现与第一版验收建议](research-reports/2026-12-16-P22-gaps.md) · [新档案](behaviors/P22/README.md) · [逐格查编号](data/P22-member-topics.csv)
 

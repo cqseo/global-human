@@ -1,4 +1,4 @@
-"""Check P20 through P22 inputs and rebuild the reading files for each area. Python 3.10+."""
+"""Check P20 through P23 inputs and rebuild the reading files for each area. Python 3.10+."""
 import argparse
 import re
 from collections import Counter, defaultdict
@@ -6,12 +6,12 @@ from collections import Counter, defaultdict
 from build_research_index import ROOT, indexed, read_csv, require
 
 TOPICS = "婚恋 生育 家庭观念 金钱观 心理需求 社交习惯 禁忌".split()
-REPORTS = {"P20": "P20-life", "P21": "P21-values", "P22": "P22-gaps"}
+REPORTS = {"P20": "P20-life", "P21": "P21-values", "P22": "P22-gaps", "P23": "P23-phase1"}
 
 
 def number(row, uid):
     unit = row["unit"]
-    ceiling = {"分": 10, "%": 100, "次": 14, "次/千人": 1000, "岁": 120, "个": 20, "个/女性": 20}
+    ceiling = {"宗": 100000000, "人": 1000000000, "人/户": 100, "分": 10, "%": 100, "次": 14, "次/千人": 1000, "岁": 120, "个": 20, "个/女性": 20}
     require(unit in ceiling and (1 if unit == "分" else 0) <= float(row["value"]) <= ceiling[unit], f"{uid} 数值或单位不符")
 
 
@@ -44,6 +44,9 @@ def read_tables(batch):
             require(row["value_relation"] in {"<", "="}, f"{uid} 限定符缺失")
             if row["value_relation"] == "<":
                 require("不足" + row["value"] in row["reported_result"], f"{uid} 上界标记丢失")
+        elif batch == "P23" and row["evidence_kind"] == "单人访谈":
+            require(not row["unit"] and not row["value_relation"] and row["measure"] == "个案",
+                    f"{uid} 个案不能转成数值")
         else:
             require(not row["unit"] and not row["value_relation"] and row["measure"] == "见分组表",
                     f"{uid} 缺数没有说明")
@@ -62,7 +65,7 @@ def read_tables(batch):
         number(row, uid)
         breakdown[uid].append(row)
     for uid, row in lives.items():
-        require(row["value"] or breakdown[uid], f"{uid} 空分组")
+        require(row["value"] or breakdown[uid] or (batch == "P23" and row["evidence_kind"] == "单人访谈"), f"{uid} 空分组")
         if row["indicator"] in {"connected", "lonely"}:
             require({r["group"] for r in breakdown[uid]} == {"男性", "女性"}, f"{uid} 缺性别分组")
             for v in breakdown[uid]:
@@ -81,13 +84,15 @@ def read_tables(batch):
     return source, coverage, results, breakdown
 
 
-def chapter(name, rows, sources, groups, report):
+def chapter(name, rows, sources, groups, report, batch):
     topics = Counter(r["theme"] for r in rows)
     missing = "、".join(t for t in TOPICS if not topics[t]) or "七个主题均有材料，样本范围见各条"
     out = [f"# {name} · 日常生活研究", f"[地区目录](README.md) · [跨地区研究与方法]({report})",
            f"本批 {len(rows)} 条，覆盖 {len(topics)} 个主题。请先看年份和调查对象，地区代码不等于个人身份。",
            " / ".join(f"[{t} {topics[t]}](#{t})" for t in TOPICS if topics[t])]
-    if len(topics) < len(TOPICS):
+    if batch == "P23":
+        out.append("这里只列原先空缺的主题。[查看全七项及往期档案](coverage.md#七项均有资料的国家)")
+    elif len(topics) < len(TOPICS):
         out.append("本批尚缺" + missing + "。")
     for topic in TOPICS:
         if topic not in topics:
@@ -131,6 +136,9 @@ def build(batch, check):
     if batch == "P21":
         intro.append("[十组问题对照](comparisons.md) · [上一批各地资料](../P20/README.md) · [两批合计](../../data/P21-combined.csv) · "
                      "[调查题号与中位数](../../data/P21-questions.csv)")
+    if batch == "P23":
+        intro.append("[第一阶段总表](coverage.md) · [逐项核查](../../data/P23-review.csv) · "
+                     "[本批原始字段](../../data/P23-lives.csv)")
     if batch == "P22":
         intro.append("[查看 193 国逐项进度与缺口](coverage.md) · [全部档案编号](../../data/P22-member-topics.csv)")
     for region in dict.fromkeys(x["region"] for x in cover.values()):
@@ -139,7 +147,7 @@ def build(batch, check):
             if r["region"] != region or not results[c]:
                 continue
             name = r["market_zh"]
-            save(c + ".md", chapter(name, results[c], source, breakdown, report))
+            save(c + ".md", chapter(name, results[c], source, breakdown, report, batch))
             block.append(f"| [{name}]({c}.md) | {c} | " + " | ".join(r[t] if r[t] != "0" else ""
                          for t in TOPICS) + f" | {r[batch.lower()]} |")
         if block:
