@@ -10,6 +10,33 @@
 
 使用 `python3 scripts/build_atlas.py` 从 P18 和 P19 表重建最新图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
 
+## P21 · 价值观调查与地方研究（2026-12-16）
+
+[研究报告](../research-reports/2026-12-16-P21-values.md) · [地区目录](../behaviors/P21/README.md) · [十组问题对照](../behaviors/P21/comparisons.md)
+
+| 文件 | 用法 |
+|---|---|
+| [P21-lives.csv](P21-lives.csv) | 每行是一个地区的一个调查或统计问题，共 6,983 条。沿用 P20 字段。分表示十级量表，均分的基数见结果文字 |
+| [P21-groups.csv](P21-groups.csv) | 4,348 行分组或多选项。按 behavior_id 关联，需同时保留 measure 和 group |
+| [P21-questions.csv](P21-questions.csv) | 78 个联合调查指标，记录题号、口径、样本覆盖地数与地区中位数。其他来源的 16 种指标直接看逐题表 |
+| [P21-comparisons.csv](P21-comparisons.csv) | 同地同年同调查的 892 行比较。两个编号相同表示同一多选题。a_minus_b 等于左值减右值 |
+| [P21-exclusions.csv](P21-exclusions.csv) | 19 项未采纳的表格提取结果及处理方式，不当作零值 |
+| [P21-coverage.csv](P21-coverage.csv) | P21 单批每地题量，最后一列 all_cards 为当前全库数量 |
+| [P21-combined.csv](P21-combined.csv) | P20 和 P21 合计主题覆盖。按 scope 选联合国会员国。零表示缺资料，themes 是已有资料的主题数 |
+
+离线检索页的「七主题全部」合并 P20 与 P21，批次下拉仍可单选。地区对照把同一问题放在一起。分组内容可以按文字搜索，导出行为 CSV 时 groups_json 保留分组数组。JSON 内的数字引用由页面自动还原，原始数据以仓库 CSV 为准。
+
+### 重建与检查
+
+在仓库根目录使用 Python 3.10 或更高版本。以下命令仅校验，移除 --check 可重建对应的阅读页、比较表和离线页。源数据来自已整理的 CSV，脚本不会下载或重新识别原始报告。
+
+    python3 scripts/build_lives.py --check
+    python3 scripts/p21_comparisons.py --check
+    python3 scripts/build_research_index.py --check
+    python3 scripts/build_atlas.py --check
+
+联合库中同地同题取一份合格样本，优先年份较新者，同年优先 WVS。题中各项比例可受舍入和未回答影响。量表均分与百分比用不同分母。详细方法与排除规则见报告。
+
 ## P20 · 七个生活主题（2026-12-16）
 
 [逐地阅读](../behaviors/P20/README.md) · [研究报告与方法](../research-reports/2026-12-16-P20-life.md) · [问题明细](P20-lives.csv) · [分组数据](P20-groups.csv) · [覆盖情况](P20-coverage.csv)

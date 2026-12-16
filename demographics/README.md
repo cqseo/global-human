@@ -1,5 +1,11 @@
 # 全球人群、信仰与生活经历
 
+## 家庭、信仰与群体内部差异
+
+[调查和普查的比较方法](../research-reports/2026-12-16-P21-values.md) · [同地同轮回答](../behaviors/P21/comparisons.md) · [联合调查题号](../data/P21-questions.csv) · [各地分组](../data/P21-groups.csv)
+
+可从 [帕劳的普查族群分类](../behaviors/P21/PW.md)、[印度的种姓与朋友圈](../behaviors/P21/IN.md)、[美国不同来源群体的婚恋与家庭支持](../behaviors/P21/US.md) 和 [澳大利亚偏远地区的社会支持](../behaviors/P21/AU.md) 开始。调查口径有差异，合并研究请保留样本范围与年份。
+
 ## 七个生活主题
 
 [逐地查阅](../behaviors/P20/README.md) · [跨地报告](../research-reports/2026-12-16-P20-life.md) · [问题索引](../data/P20-lives.csv) · [分组结果](../data/P20-groups.csv)

@@ -1,7 +1,7 @@
 # 行为研究索引
-截至2026-12-16，行为总表有4,182条研究档案。**[P20 新增3,646条，按地区和主题阅读](P20/README.md)** · [P19 新增120国](../research-reports/2026-12-16-P19-communities.md) · [P18 人群与生活经历](../demographics/README.md) · [下载全库检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html) · [查看 P17-E 的24条数字互助档案](../research-reports/2026-12-16-P17-E-digital-help.md) · [查看 P17-D 的32条动机与障碍记录](../research-reports/2026-12-14-P17-D-motives.md) · [查看 P17-C 的68组对照](../research-reports/2026-12-14-P17-C-within-market.md) · [查看 P17-B 的30条和跨地对照](../research-reports/2026-12-13-P17-B-community-practices.md) · [查看 P17-A 的24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
+截至2026-12-16，行为总表有11,165条研究档案。**[P21 新增6,983条，按地区查阅](P21/README.md)** · [十组问题对照](P21/comparisons.md) · **[P20 新增3,646条，按地区和主题阅读](P20/README.md)** · [P19 新增120国](../research-reports/2026-12-16-P19-communities.md) · [P18 人群与生活经历](../demographics/README.md) · [下载全库检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html) · [查看 P17-E 的24条数字互助档案](../research-reports/2026-12-16-P17-E-digital-help.md) · [查看 P17-D 的32条动机与障碍记录](../research-reports/2026-12-14-P17-D-motives.md) · [查看 P17-C 的68组对照](../research-reports/2026-12-14-P17-C-within-market.md) · [查看 P17-B 的30条和跨地对照](../research-reports/2026-12-13-P17-B-community-practices.md) · [查看 P17-A 的24条和跨地对照](../research-reports/2026-12-13-P17-A-community-practices.md)。
 
-本页下方保留历批独立档案索引。P20 按地区合并存放，进入[七主题目录](P20/README.md)，选择地区后可用编号定位。
+本页下方保留历批独立档案索引。P20 与 P21 均按地区合并存放，进入 [P20](P20/README.md) 或 [P21](P21/README.md)，选择地区后可用编号定位。
 
 |ID|当地名称|领域|事实等级|市场需求|
 |---|---|---|---|---|

@@ -175,7 +175,23 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
-const data = JSON.parse($("research").textContent);
+function unpack({names, pool, tables}) {
+  function records(name) {
+    const [keys, rows] = tables[name];
+    return rows.map(row => {
+      const result = {};
+      row.forEach((cell, i) => {
+        if (cell !== null) result[keys[i]] = typeof cell === "number" ? pool[cell] : cell;
+      });
+      return result;
+    });
+  }
+  const points = {}, details = {};
+  for (const {behavior_id, ...item} of records("details")) details[behavior_id] = item;
+  for (const {behavior_id, ...item} of records("points")) (points[behavior_id] || (points[behavior_id] = [])).push(item);
+  return {names, details, points, cards:records("cards"), sources:records("sources")};
+}
+const data = unpack(JSON.parse($("research").textContent));
 const {names, details, points} = data;
 const sources = new Map(data.sources.map(s => [s.source_id, s]));
 const cards = new Map(data.cards.map(c => [c.behavior_id, c]));
@@ -186,11 +202,13 @@ for (const card of data.cards) {
 }
 
 const topics = ["婚恋","生育","家庭观念","金钱观","心理需求","社交习惯","禁忌"];
-const life = data.cards.filter(c => details[c.behavior_id]?.batch === "P20");
+const seven = "七主题合计";
+const isLife = value => [seven, "P20", "P21"].includes(value);
+const life = data.cards.filter(c => isLife(details[c.behavior_id]?.batch));
 const byTopic = new Map();
 for (const c of life) {
   const d = details[c.behavior_id];
-  if (!byTopic.has(d.indicator)) byTopic.set(d.indicator, {domain:c.domain, title:d.title, n:0});
+  if (!byTopic.has(d.indicator)) byTopic.set(d.indicator, {domain:c.domain, title:d.title, batch:d.batch, n:0});
   byTopic.get(d.indicator).n++;
 }
 const buttons = new Map();
@@ -205,7 +223,7 @@ const normalize = str => str.normalize("NFKC").toLowerCase();
 const index = new Map();
 for (const c of data.cards) {
   const labels = refs(c).map(id => sources.get(id).publisher + " " + sources.get(id).title);
-  const terms = [...Object.values(c), ...Object.values(details[c.behavior_id] || {}), ...labels, place(c.market)];
+  const terms = [...Object.values(c), ...Object.values(details[c.behavior_id] || {}), ...(points[c.behavior_id] || []).map(p => p.group + " " + p.measure), ...labels, place(c.market)];
   index.set(c, normalize(terms.join(" ")));
 }
 for (const s of data.sources) {
@@ -241,7 +259,7 @@ function switchMode(next, query = "") {
   const markets = rows.map(r => r.market).sort();
   options("market", "全部地区", markets, k => k + " · " + place(k));
   if (isCard()) {
-    options("batch", "全部批次", rows.map(batch).reverse());
+    options("batch", "全部批次", [seven, ...rows.map(batch).reverse()]);
     options("domain", "全部领域", rows.map(r => r.domain).sort((a,b) => a.localeCompare(b, "zh")));
   } else {
     options("batch", "全部引用情况", rows.map(usage));
@@ -305,17 +323,26 @@ function sourceBody(s) {
   const ids = citations.get(s.source_id);
   if (ids.length) {
     const related = el("div", null, "related");
-    for (const id of ids) {
-      const btn = el("button", id + " · " + title(cards.get(id)));
-      btn.onclick = () => {
-        switchMode("cards", id);
-        const target = $(id);
-        target.open = true;
-        target.querySelector("summary").focus();
-        target.scrollIntoView({block:"start"});
-      };
-      related.append(btn);
-    }
+    let shown = 0;
+    const more = el("button", "继续显示关联档案");
+    const expand = () => {
+      more.remove();
+      for (const id of ids.slice(shown, shown + 40)) {
+        const btn = el("button", id + " · " + title(cards.get(id)));
+        btn.onclick = () => {
+          switchMode("cards", id);
+          const target = $(id);
+          target.open = true;
+          target.querySelector("summary").focus();
+          target.scrollIntoView({block:"start"});
+        };
+        related.append(btn);
+      }
+      shown += 40;
+      if (shown < ids.length) related.append(more);
+    };
+    more.onclick = expand;
+    expand();
     body.append(related);
   } else {
     body.append(el("p", "行为总表未直接引用这份资料。它仍可能用于专题矩阵或其他研究。", "question"));
@@ -350,11 +377,13 @@ function result(row) {
 }
 function listQuestions() {
   const domain = topics.includes($("domain").value) ? $("domain").value : "";
-  const entries = [...byTopic].filter(([,v]) => !domain || domain === v.domain)
+  const range = $("batch").value;
+  const entries = [...byTopic].filter(([,v]) => (!domain || domain === v.domain)
+      && (!isLife(range) || range === seven || range === v.batch))
     .sort((a,b) => b[1].n-a[1].n);
-  options("indicator", "按具体问题查阅 P20 · " + entries.length + " 题", entries.map(v=>v[0]), k => {
+  options("indicator", "按具体问题查阅 · " + entries.length + " 题", entries.map(v=>v[0]), k => {
     const v = byTopic.get(k);
-    return v.domain + " · " + v.title + "（" + v.n + " 地）";
+    return v.batch + " · " + v.domain + " · " + v.title + "（" + v.n + " 地）";
   });
 }
 function refreshPair() {
@@ -364,7 +393,7 @@ function refreshPair() {
   $("second").disabled = !first;
 }
 function lifeNote() {
-  const on = $("batch").value === "P20";
+  const on = isLife($("batch").value);
   for (const [domain, button] of buttons) {
     button.setAttribute("aria-pressed", String(on && $("domain").value === domain));
   }
@@ -387,11 +416,11 @@ function filter() {
   matches = data[mode].filter(r =>
     (!market || market === r.market || (second && second === r.market)) &&
     (!item || details[r.behavior_id]?.indicator === item) &&
-    (!group || group === (isCard() ? batch(r) : usage(r))) &&
+    (!group || (group === seven ? isLife(batch(r)) : group === (isCard() ? batch(r) : usage(r)))) &&
     (!isCard() || !domain || domain === r.domain) &&
     tokens.every(t => index.get(r).includes(t))
   ).reverse();
-  if (isCard() && group === "P20" && second) {
+  if (isCard() && isLife(group) && second) {
     matches.sort((a,b) => details[a.behavior_id].indicator.localeCompare(details[b.behavior_id].indicator)
       || Number(b.market === market) - Number(a.market === market));
   }
@@ -429,7 +458,8 @@ function download() {
      followup_question:details[r.behavior_id]?.question, source_location:details[r.behavior_id]?.locator,
      indicator:details[r.behavior_id]?.indicator, measure:details[r.behavior_id]?.metric,
      value_relation:details[r.behavior_id]?.relation === "=" ? "报告值" : details[r.behavior_id]?.relation,
-     value:details[r.behavior_id]?.value, unit:details[r.behavior_id]?.unit}
+     value:details[r.behavior_id]?.value, unit:details[r.behavior_id]?.unit,
+     groups_json:points[r.behavior_id] ? JSON.stringify(points[r.behavior_id]) : ""}
     : {...r, behavior_ids:citations.get(r.source_id).join(",")});
   const keys = Object.keys(rows[0]);
   const csv = [keys, ...rows.map(r => keys.map(k => r[k]))].map(line => line.map(quote).join(",")).join("\r\n");
@@ -452,11 +482,11 @@ const last = [...data.cards,...data.sources].map(r => r.collected_on).sort().pop
 $("date").textContent = "离线研究库　/　更新于 " + last;
 $("query").oninput = filter;
 for (const domain of ["", ...topics]) {
-  const btn = el("button", domain || "本批全部");
+  const btn = el("button", domain || "七主题全部");
   buttons.set(domain, btn);
   $("themes").append(btn);
   btn.onclick = () => {
-    $("batch").value = "P20";
+    $("batch").value = seven;
     $("domain").value = domain;
     listQuestions();
     filter();
@@ -465,25 +495,25 @@ for (const domain of ["", ...topics]) {
 $("market").onchange = () => { refreshPair(); filter(); };
 $("second").onchange = () => {
   if ($("second").value) {
-    $("batch").value = "P20";
+    if (!isLife($("batch").value)) $("batch").value = seven;
     if ($("domain").value && !topics.includes($("domain").value)) { $("domain").value = ""; listQuestions(); }
   }
   filter();
 };
 $("batch").onchange = () => {
-  if (isCard() && $("batch").value !== "P20") $("second").value = "";
+  if (isCard() && !isLife($("batch").value)) $("second").value = "";
   if (isCard()) { $("domain").value = ""; listQuestions(); }
   filter();
 };
 $("domain").onchange = () => {
-  if (!topics.includes($("domain").value) && $("domain").value && $("batch").value === "P20") {
+  if (!topics.includes($("domain").value) && $("domain").value && isLife($("batch").value)) {
     $("batch").value = ""; $("second").value = "";
   }
   listQuestions(); filter();
 };
 $("indicator").onchange = () => {
   if ($("indicator").value) {
-    $("batch").value = "P20";
+    if (!isLife($("batch").value)) $("batch").value = seven;
     if (!topics.includes($("domain").value)) $("domain").value = "";
   }
   filter();

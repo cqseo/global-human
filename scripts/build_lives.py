@@ -1,4 +1,4 @@
-"""Check P20 inputs and rebuild the reading files for each area. Python 3.10+."""
+"""Check P20 and P21 inputs and rebuild the reading files for each area. Python 3.10+."""
 import argparse
 import re
 from collections import Counter, defaultdict
@@ -6,23 +6,22 @@ from collections import Counter, defaultdict
 from build_research_index import ROOT, indexed, read_csv, require
 
 TOPICS = "婚恋 生育 家庭观念 金钱观 心理需求 社交习惯 禁忌".split()
-OUT = ROOT / "behaviors" / "P20"
-REPORT = "../../research-reports/2026-12-16-P20-life.md"
+REPORTS = {"P20": "P20-life", "P21": "P21-values"}
 
 
 def number(row, uid):
     unit = row["unit"]
-    ceiling = {"%": 100, "次": 14, "次/千人": 1000, "岁": 120, "个": 20, "个/女性": 20}
-    require(unit in ceiling and 0 <= float(row["value"]) <= ceiling[unit], f"{uid} 数值或单位不符")
+    ceiling = {"分": 10, "%": 100, "次": 14, "次/千人": 1000, "岁": 120, "个": 20, "个/女性": 20}
+    require(unit in ceiling and (1 if unit == "分" else 0) <= float(row["value"]) <= ceiling[unit], f"{uid} 数值或单位不符")
 
 
-def read_tables():
+def read_tables(batch):
     source = indexed("sources.csv", "source_id")
     main = indexed("behaviors.csv", "behavior_id")
     areas = indexed("P18-areas.csv", "area")
-    coverage = indexed("P20-coverage.csv", "market")
+    coverage = indexed(f"{batch}-coverage.csv", "market")
     require(coverage.keys() == areas.keys(), "覆盖情况与地区目录不符")
-    lives = indexed("P20-lives.csv", "behavior_id")
+    lives = indexed(f"{batch}-lives.csv", "behavior_id")
     results = defaultdict(list)
     breakdown = defaultdict(list)
     seen = set()
@@ -51,7 +50,7 @@ def read_tables():
         results[code].append(row)
 
     groups = set()
-    for row in read_csv("P20-groups.csv"):
+    for row in read_csv(f"{batch}-groups.csv"):
         uid = row["behavior_id"]
         original = lives[uid]
         key = (uid, row["measure"], row["group"])
@@ -75,17 +74,17 @@ def read_tables():
         require((meta["market_zh"], meta["scope"], meta["region"]) ==
                 (area["area_zh"], area["scope"], area["region"]), f"{code} 地区信息不一致")
         require(all(int(meta[t]) == topics[t] for t in TOPICS) and len(topics) == int(meta["themes"])
-                and len(results[code]) == int(meta["p20"]) and counts[code] == int(meta["all_cards"])
+                and len(results[code]) == int(meta[batch.lower()]) and counts[code] == int(meta["all_cards"])
                 and meta["all_cards"] == area["all_cards"], f"{code} 统计不符")
-        if meta["scope"] == "联合国会员国":
+        if batch == "P20" and meta["scope"] == "联合国会员国":
             require((code, "fertility") in seen, f"{code} 缺生育指标")
     return source, coverage, results, breakdown
 
 
-def chapter(name, rows, sources, groups):
+def chapter(name, rows, sources, groups, report):
     topics = Counter(r["theme"] for r in rows)
     missing = "、".join(t for t in TOPICS if not topics[t]) or "七个主题均有材料，样本范围见各条"
-    out = [f"# {name} · 日常生活研究", f"[地区目录](README.md) · [跨地区研究与方法]({REPORT})",
+    out = [f"# {name} · 日常生活研究", f"[地区目录](README.md) · [跨地区研究与方法]({report})",
            f"本批 {len(rows)} 条，覆盖 {len(topics)} 个主题。请先看年份和调查对象，地区代码不等于个人身份。",
            " / ".join(f"[{t} {topics[t]}](#{t})" for t in TOPICS if topics[t])]
     if len(topics) < len(TOPICS):
@@ -112,30 +111,35 @@ def chapter(name, rows, sources, groups):
     return "\n\n".join(out) + "\n"
 
 
-def build(check):
-    source, cover, results, breakdown = read_tables()
+def build(batch, check):
+    directory = ROOT / "behaviors" / batch
+    report = "../../research-reports/2026-12-16-" + REPORTS[batch] + ".md"
+    source, cover, results, breakdown = read_tables(batch)
 
     def save(filename, text):
-        path = OUT / filename
+        path = directory / filename
         if check:
             require(path.exists() and path.read_text(encoding="utf-8") == text, f"{filename} 需重建")
         else:
-            OUT.mkdir(parents=True, exist_ok=True)
+            directory.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8", newline="\n")
 
     intro = ["# 七个主题 · 按国家和地区阅读",
-             f"[研究发现与方法]({REPORT}) · [覆盖表](../../data/P20-coverage.csv) · "
-             "[全部分组](../../data/P20-groups.csv) · [全库索引](../README.md)",
+             f"[研究发现与方法]({report}) · [覆盖表](../../data/{batch}-coverage.csv) · "
+             f"[全部分组](../../data/{batch}-groups.csv) · [全库索引](../README.md)",
              "每列按研究问题计数。空格表示本批未收录，不代表当地没有这种现象。相同问题的不同回答、历次调查和分组不另计。"]
+    if batch == "P21":
+        intro.append("[十组问题对照](comparisons.md) · [上一批各地资料](../P20/README.md) · [两批合计](../../data/P21-combined.csv) · "
+                     "[调查题号与中位数](../../data/P21-questions.csv)")
     for region in dict.fromkeys(x["region"] for x in cover.values()):
         block = []
         for c, r in cover.items():
             if r["region"] != region or not results[c]:
                 continue
             name = r["market_zh"]
-            save(c + ".md", chapter(name, results[c], source, breakdown))
+            save(c + ".md", chapter(name, results[c], source, breakdown, report))
             block.append(f"| [{name}]({c}.md) | {c} | " + " | ".join(r[t] if r[t] != "0" else ""
-                         for t in TOPICS) + f" | {r['p20']} |")
+                         for t in TOPICS) + f" | {r[batch.lower()]} |")
         if block:
             intro.extend(["## " + (region or "其他范围"), "| 地区 | 代码 | " + " | ".join(TOPICS)
                           + " | 本批 |\n|---|---|" + "---:|" * 8 + "\n" + "\n".join(block)])
@@ -147,4 +151,6 @@ def build(check):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
-    build(parser.parse_args().check)
+    check = parser.parse_args().check
+    for batch in REPORTS:
+        build(batch, check)
