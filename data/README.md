@@ -10,11 +10,38 @@
 
 使用 `python3 scripts/build_atlas.py` 从 P18 和 P19 表重建最新图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
 
+## P20 · 七个生活主题（2026-12-16）
+
+[逐地阅读](../behaviors/P20/README.md) · [研究报告与方法](../research-reports/2026-12-16-P20-life.md) · [问题明细](P20-lives.csv) · [分组数据](P20-groups.csv) · [覆盖情况](P20-coverage.csv)
+
+本批 3,646 条，按地区和研究问题去重，同题多轮调查共用一行。离线检索页可选主题，再选问题、地区和第二个对照地区。对照结果按问题排列，选项数量和分母可能不同。按钮“本批全部”只显示 P20，重置可返回全库。
+
+| 字段 | 读法 |
+|---|---|
+| behavior_id | 全库唯一编号，分组表可多行对应同一档案 |
+| market 与 indicator | P20 内的联合键。地区用于查找，具体抽样范围看 segment |
+| measure、value、unit、value_relation | 一个核对指标，等号为报告值，小于号保留上界。多轮题取末轮。只有分组结果时数值留空 |
+| evidence_kind、date_scope | 自报经历、态度、估计或预测，时间按原始口径记录 |
+| reported_result、interpretation_limit、followup_question | 已有发现、适用范围、尚待访谈的问题 |
+| source_ids、source_location | 对应来源表及原报告表号、章节或关键词 |
+| P20-coverage 中的七个主题 | 本批各主题记录数，零是资料空缺。themes、p20、all_cards 为主题数、本批条数和全库条数 |
+
+本批沿用全库旧字段。local_name 存中文题名，workflow_model 存证据类型，alternatives_to_check 存追问。需要结构化计算请优先使用 P20-lives。导出的比较指标中“报告值”对应原表等号。
+
+在仓库根目录使用 Python 3.10 以上运行。下面三条构建命令去掉 --check 会重建地区阅读页、搜索页和图册。最后一条复算报告中的四组对照。
+
+```sh
+python3 scripts/build_lives.py --check
+python3 scripts/build_research_index.py --check
+python3 scripts/build_atlas.py --check
+python3 scripts/p20_comparisons.py
+```
+
 ## P19 · 地方生活、互助和身份经历（2026-12-16）
 
 [读研究报告与逐国目录](../research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](../data/P19-scenes.csv) · [141 地互助表](../data/P19-giving.csv) · [16 条专题对照](../data/P19-context.csv)
 
-全库现有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
+P19 完成时全库有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
 
 图册可选择两个地区比较同题调查，搜索“木薯”查看不同地区的家庭分工，或在“身份与经历”查看宗教变化、肤色、求职和性取向等研究。调查与地方个案分别呈现。
 

@@ -20,6 +20,16 @@ h1+div{color:#c7e3d9;font-size:14px}
 #totals span{display:grid;color:#d5e9dc;font-size:13px}
 #totals b{font:500 36px/1.3 Georgia,serif;color:#ffedbd}
 main{padding:24px 0 40px}
+#life{margin-top:14px;background:#e3eee7;border-radius:12px;padding:12px 16px}
+#life .actions{gap:7px}
+#life button{font-size:14px;color:var(--teal);min-height:36px;padding:4px 10px}
+#life button[aria-pressed=true]{background:#113e39;color:white}
+#life small{color:#52695f}
+#life select{max-width:100%;width:100%;margin-top:9px;text-overflow:ellipsis}
+#life .pair{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+#scope{padding-top:7px;color:#455d57;font-size:13px}
+@media(max-width:650px){#life .pair{grid-template-columns:100%;gap:0}#life{padding:10px}}
+
 button,input,select{font:inherit;color:inherit;border-radius:8px;border:1px solid #cad7cf;background:#fff;min-height:42px;padding:7px 13px;min-width:0}
 button,select,summary{cursor:pointer}
 button:hover:not(:disabled),select:hover{border-color:var(--teal);background:var(--tint);color:var(--teal)}
@@ -97,6 +107,21 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
  td,th{padding:6px 4px;font-size:12px}
  .actions{gap:4px}
 }
+/* Older engines ignore flex gaps. Keep numbers and badges visually separate. */
+#totals {gap:0}
+#totals span+span{margin-left:clamp(18px,3vw,38px)}
+.labels,#life .actions,.filters{gap:0}
+.labels>*{margin:2px 8px 2px 0}
+#life .actions>*{margin:3px 6px 3px 0}
+.filters>*{margin:4px}
+#life select{max-width:100%}
+@media(max-width:600px){
+ #totals b{font-size:25px}
+ #totals span+span{margin-left:22px}
+ #life button{font-size:13px;padding:3px 9px}
+ .filters>*{margin:3px}
+ #life .actions strong{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -120,6 +145,14 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
 </nav>
 <button id="export" class="primary">导出结果 CSV</button>
 </div>
+<section id="life" aria-label="七个主题">
+<div class="actions" id="themes"><strong>生活研究</strong></div>
+<div class="pair">
+<select id="indicator" aria-label="按生活问题筛选"></select>
+<select id="second" aria-label="增加一个对照地区"></select>
+</div>
+<p id="scope" aria-live="polite"></p>
+</section>
 <div class="filters" role="search">
 <label class="search">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
@@ -152,6 +185,15 @@ for (const card of data.cards) {
   for (const id of refs(card)) citations.get(id).push(card.behavior_id);
 }
 
+const topics = ["婚恋","生育","家庭观念","金钱观","心理需求","社交习惯","禁忌"];
+const life = data.cards.filter(c => details[c.behavior_id]?.batch === "P20");
+const byTopic = new Map();
+for (const c of life) {
+  const d = details[c.behavior_id];
+  if (!byTopic.has(d.indicator)) byTopic.set(d.indicator, {domain:c.domain, title:d.title, n:0});
+  byTopic.get(d.indicator).n++;
+}
+const buttons = new Map();
 const pageSize = 15;
 let mode = "cards", page = 1, matches = [];
 const isCard = () => mode === "cards";
@@ -183,9 +225,13 @@ function original(s) {
   link.rel = "noopener noreferrer";
   return link;
 }
+function replaceItems(node, ...items) {
+  if (node.replaceChildren) node.replaceChildren(...items);
+  else { node.textContent = ""; node.append(...items); }
+}
 function options(id, label, values, describe = x => x) {
   const items = [...new Set(values)].map(v => new Option(describe(v), v));
-  $(id).replaceChildren(new Option(label, ""), ...items);
+  replaceItems($(id), new Option(label, ""), ...items);
 }
 function switchMode(next, query = "") {
   mode = next;
@@ -202,6 +248,10 @@ function switchMode(next, query = "") {
     $("domain").value = "";
   }
   $("domain").hidden = !isCard();
+  $("life").hidden = !isCard();
+  options("second", "对照地区（先选择下方地区）", []);
+  $("second").disabled = true;
+  listQuestions();
   $("tip").textContent = isCard()
     ? "空格组合搜索 · 展开查看原文、研究边界和追问"
     : "引用仅统计行为总表 · 展开可查看原文并反查档案";
@@ -232,8 +282,8 @@ function measures(rows) {
 function cardBody(c, extra) {
   const body = el("div", null, "body");
   body.append(definition([
-    ["当地用语", c.local_name], ["适用人群", c.segment], ["时间口径", c.time_rule],
-    ["背景与限制", c.friction_hypothesis], ["解读边界", c.counterevidence],
+    [extra?.indicator ? "研究问题" : "当地用语", c.local_name], ["适用人群", c.segment], ["时间口径", c.time_rule],
+    ["背景与限制", extra?.indicator ? "" : c.friction_hypothesis], ["解读边界", c.counterevidence],
     ["研究分类", extra?.tags], ["原文定位", extra?.locator],
     ["证据等级", "行为 " + c.fact_level + " · 需求 " + c.demand_level]
   ]));
@@ -284,6 +334,7 @@ function result(row) {
   labels.append(el("span", id, "id"), el("span", place(row.market), "tag"));
   if (card) {
     if (extra) labels.append(el("span", extra.batch, "batch"));
+    if (extra?.indicator) labels.append(el("span", row.time_rule));
     labels.append(el("span", row.domain), el("span", refs(row).length + " 份来源"));
   } else {
     labels.append(el("span", citations.get(id).length + " 条档案引用"), el("span", row.date_scope));
@@ -297,15 +348,54 @@ function result(row) {
   box.append(entry);
   return box;
 }
+function listQuestions() {
+  const domain = topics.includes($("domain").value) ? $("domain").value : "";
+  const entries = [...byTopic].filter(([,v]) => !domain || domain === v.domain)
+    .sort((a,b) => b[1].n-a[1].n);
+  options("indicator", "按具体问题查阅 P20 · " + entries.length + " 题", entries.map(v=>v[0]), k => {
+    const v = byTopic.get(k);
+    return v.domain + " · " + v.title + "（" + v.n + " 地）";
+  });
+}
+function refreshPair() {
+  const first = $("market").value;
+  const values = [...new Set(life.map(c => c.market))].filter(k => k !== first).sort();
+  options("second", first ? "增加对照地区" : "对照地区（先选择下方地区）", first ? values : [], k => k + " · " + place(k));
+  $("second").disabled = !first;
+}
+function lifeNote() {
+  const on = $("batch").value === "P20";
+  for (const [domain, button] of buttons) {
+    button.setAttribute("aria-pressed", String(on && $("domain").value === domain));
+  }
+  const first = $("market").value, second = $("second").value;
+  let text = "选一个主题或问题，再按地区对照。不同年份、口径和分组须分别解读。";
+  if (on && first) {
+    text = [first,second].filter(Boolean).map(k => {
+      const selected = matches.filter(r => r.market === k);
+      return place(k) + " " + (selected.length ? selected.length + " 条" : "当前条件下未收录");
+    }).join("　·　") + "。未收录不代表当地没有这种现象。";
+  } else if (on) {
+    text = "当前覆盖 " + new Set(matches.map(r=>r.market)).size + " 地。年度与分母见各条，不按比例排名。";
+  }
+  $("scope").textContent = text;
+}
 function filter() {
   const tokens = normalize($("query").value).trim().split(/\s+/);
   const market = $("market").value, group = $("batch").value, domain = $("domain").value;
+  const item = $("indicator").value, second = $("second").value;
   matches = data[mode].filter(r =>
-    (!market || market === r.market) &&
+    (!market || market === r.market || (second && second === r.market)) &&
+    (!item || details[r.behavior_id]?.indicator === item) &&
     (!group || group === (isCard() ? batch(r) : usage(r))) &&
     (!isCard() || !domain || domain === r.domain) &&
     tokens.every(t => index.get(r).includes(t))
   ).reverse();
+  if (isCard() && group === "P20" && second) {
+    matches.sort((a,b) => details[a.behavior_id].indicator.localeCompare(details[b.behavior_id].indicator)
+      || Number(b.market === market) - Number(a.market === market));
+  }
+  if (isCard()) lifeNote();
   // Exact ID queries come before incidental mentions of the same code in other records.
   if (tokens.length === 1) {
     const target = (isCard() ? cards : sources).get(tokens[0].toUpperCase());
@@ -320,7 +410,7 @@ function render() {
   const pages = Math.max(1, Math.ceil(matches.length / pageSize));
   $("count").textContent = "找到 " + matches.length + (isCard() ? " 条档案" : " 份来源");
   $("export").disabled = !matches.length;
-  $("results").replaceChildren(...matches.slice(offset, offset + pageSize).map(result));
+  replaceItems($("results"), ...matches.slice(offset, offset + pageSize).map(result));
   if (!matches.length) $("results").append(el("p", "没有匹配的结果。试试缩短关键词，或重置筛选。", "empty"));
   $("page").textContent = page + " / " + pages;
   $("prev").disabled = page <= 1;
@@ -330,13 +420,16 @@ function render() {
 function quote(value) {
   let s = String(value ?? "");
   if (/^\s*[=+@-]/.test(s)) s = "'" + s;
-  return '"' + s.replaceAll('"', '""') + '"';
+  return '"' + s.replace(/"/g, '""') + '"';
 }
 function download() {
   if (!matches.length) return;
   const rows = matches.map(r => isCard() ?
     {...r, market_zh:place(r.market), batch:batch(r), title_zh:title(r),
-     followup_question:details[r.behavior_id]?.question, source_location:details[r.behavior_id]?.locator}
+     followup_question:details[r.behavior_id]?.question, source_location:details[r.behavior_id]?.locator,
+     indicator:details[r.behavior_id]?.indicator, measure:details[r.behavior_id]?.metric,
+     value_relation:details[r.behavior_id]?.relation === "=" ? "报告值" : details[r.behavior_id]?.relation,
+     value:details[r.behavior_id]?.value, unit:details[r.behavior_id]?.unit}
     : {...r, behavior_ids:citations.get(r.source_id).join(",")});
   const keys = Object.keys(rows[0]);
   const csv = [keys, ...rows.map(r => keys.map(k => r[k]))].map(line => line.map(quote).join(",")).join("\r\n");
@@ -358,7 +451,43 @@ for (const [num,label] of [[cards.size,"行为档案"], [new Set(data.cards.map(
 const last = [...data.cards,...data.sources].map(r => r.collected_on).sort().pop();
 $("date").textContent = "离线研究库　/　更新于 " + last;
 $("query").oninput = filter;
-for (const key of ["market","batch","domain"]) $(key).onchange = filter;
+for (const domain of ["", ...topics]) {
+  const btn = el("button", domain || "本批全部");
+  buttons.set(domain, btn);
+  $("themes").append(btn);
+  btn.onclick = () => {
+    $("batch").value = "P20";
+    $("domain").value = domain;
+    listQuestions();
+    filter();
+  };
+}
+$("market").onchange = () => { refreshPair(); filter(); };
+$("second").onchange = () => {
+  if ($("second").value) {
+    $("batch").value = "P20";
+    if ($("domain").value && !topics.includes($("domain").value)) { $("domain").value = ""; listQuestions(); }
+  }
+  filter();
+};
+$("batch").onchange = () => {
+  if (isCard() && $("batch").value !== "P20") $("second").value = "";
+  if (isCard()) { $("domain").value = ""; listQuestions(); }
+  filter();
+};
+$("domain").onchange = () => {
+  if (!topics.includes($("domain").value) && $("domain").value && $("batch").value === "P20") {
+    $("batch").value = ""; $("second").value = "";
+  }
+  listQuestions(); filter();
+};
+$("indicator").onchange = () => {
+  if ($("indicator").value) {
+    $("batch").value = "P20";
+    if (!topics.includes($("domain").value)) $("domain").value = "";
+  }
+  filter();
+};
 for (const key of ["cards","sources"]) $(key).onclick = () => { if (mode !== key) switchMode(key); };
 $("reset").onclick = () => { switchMode(mode); $("query").focus(); };
 $("export").onclick = download;

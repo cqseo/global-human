@@ -637,3 +637,36 @@
 |S1387|MULTI|[欧盟基本权利署 FRA · Being Muslim in the EU · Findings Q&A](https://fra.europa.eu/sites/default/files/fra_uploads/fra-2024-being-muslim-in-the-eu-findings-q-and-a_en.pdf)|2022年调查，2024年发布|着装及就业部分，16至24岁穆斯林女性的求职经历。可能与非洲裔专题样本重叠。|
 |S1388|MULTI|[Pew Research Center · Around the world, many people are leaving their childhood religions](https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religions/)|2024年调查，2025年发布|仅用美国以外成年人数据。童年与当前归属为自报，未追踪中间经历。|
 |S1389|US|[Pew Research Center · More than 9 in 10 LGBTQ adults in the U.S. are out to someone](https://www.pewresearch.org/short-reads/2025/10/08/more-than-9-in-10-lgbtq-adults-in-the-us-are-out-to-someone/)|2025年1月调查，10月发布|Many LGBTQ Americans aren’t out to everyone 图表。与 S1158 同一轮3959人，跨性别组涵盖不同性取向。|
+
+## P20 · 七个生活主题
+
+本批另复用巴西人口普查 S1145。每个来源编号只登记一次，具体问题、分母、时间窗和表内位置见[问题明细](../data/P20-lives.csv)。
+
+| 编号 | 范围 | 出版物 | 时间 | 范围与局限 |
+|---|---|---|---|---|
+|S1390|MULTI|[联合国人口基金 · 2025年世界人口状况报告 · 生育自主、统计附表和调查方法](https://www.unfpa.org/sites/default/files/pub-pdf/swp25-layout-en-v250609-web.pdf)|2025年版，附表各列年份不同|年度估计与分期观测并存。图2另为14地线上试调查，未询问理想子女数为零者。|
+|S1391|MULTI|[Pew Research Center · Religion and Living Arrangements Around the World · 附录B、C](https://www.pewresearch.org/wp-content/uploads/sites/20/2019/12/PF_12.12.19_religious.households.FULL_.pdf)|2019年发布，各地调查年份见档案|分母为个人。宗教归属有插补，未列出的组别不可视为零。|
+|S1392|MULTI|[世界银行 · The Little Data Book on Financial Inclusion 2018 · 经济体分表](https://documents1.worldbank.org/curated/en/717951618818296888/pdf/The-Little-Data-Book-on-Financial-Inclusion-2018.pdf)|Global Findex 2017|15岁以上人群回顾过去一年。各地抽样排除见国别表前说明，切勿当作当前水平。|
+|S1393|MULTI|[Gallup / Meta · The Global State of Social Connections · 问卷与分地附表](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf)|2022年6月至2023年2月|电话或面访。部分样本较小，交往方式含线上。分组差异未做显著性检验。|
+|S1394|MULTI|[World Happiness Report · 2025 Chapter 3 Appendix · Table A2](https://files.worldhappiness.report/WHR25_Ch03_Appendix.pdf)|2022–2023年|过去七天与认识的人吃午餐或晚餐的天数，两列分别取整。|
+|S1395|MULTI|[World Happiness Report · 2025 Chapter 3 · Sharing meals with others](https://www.worldhappiness.report/ed/2025/sharing-meals-with-others-how-sharing-meals-supports-happiness-and-social-connections/)|2022–2023年|核对调查题干与餐次范围。相关不足以说明共餐引起幸福感变化。|
+|S1396|MULTI|[Pew Research Center · International morality · Detailed table](https://www.pewresearch.org/wp-content/uploads/sites/20/2026/03/pr_2026.03.05_international-morality_report.pdf)|2025年访问，2026年发布|道德评价。美国用词另有区别，不能把其他回答全部当作支持。|
+|S1397|MULTI|[Pew Research Center · Morality Interactive Topline Results · Q84a–h](https://www.pewresearch.org/global/wp-content/uploads/sites/2/2014/03/Morality-Topline-FINAL.pdf)|2013年春，印度为2013–2014年冬|包含可接受、不可接受、不属道德议题等不同选项。历史横截面。|
+|S1398|MULTI|[Ipsos · Love Life Satisfaction 2026 · 三项分表与方法](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/ipsos-global-advisor-love-life-satisfaction-survey-2026.pdf)|2025-12-24 至 2026-01-09|各地年龄、抽样不同，有伴侣题只问已婚或有伴侣者。各选项独立取整。|
+|S1399|MULTI|[Pew Research Center · The World’s Muslims · Survey Topline Results](https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2013/04/worlds-muslims-religion-politics-society-topline1.pdf)|2008–2012年分批访问，2013年发布|仅限穆斯林受访者，撒哈拉以南部分调查更早，泰国仅南部五府。|
+|S1400|MULTI|[Pew Research Center · The World’s Muslims · Religion, Politics and Society · Methodology](https://assets.pewresearch.org/wp-content/uploads/sites/11/2013/04/worlds-muslims-religion-politics-society-full-report.pdf)|2013年发布|范围、样本量及受访者性别不均等限制见方法附录。|
+|S1401|MULTI|[Pew Research Center · Worldwide Optimism About Future of Gender Equality · Q61、Q64](https://www.pewresearch.org/global/wp-content/uploads/sites/2/2020/04/PG_2020.04.30_Global-Gender-Equality_FINAL.pdf)|2019年春季调查|婚姻偏好与对一般家庭的印象分开提问，题目沿用男女二分。|
+|S1402|MULTI|[Afrobarometer · AD1045 · Figure 2 · Neighbours](https://www.afrobarometer.org/wp-content/uploads/2025/09/AD1045-In-mostly-Christian-Namibia-same-sex-rights-face-barriers-but-not-necessarily-from-religion-Afrobarometer-14sept25.pdf)|2024–2025年|合并愿意和无所谓。南非摘要和图2口径数字不符，未录该行。|
+|S1403|NP|[尼泊尔卫生与人口部等 · Nepal DHS 2022 · Tables 4.5, 5.11, 6.4, 6.6](https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20DHS%202022%20-%20Report_6nkyw2s.pdf)|2022年|沿用该调查对族群、种姓和宗教的混合分类，不能与国籍或肤色互换。|
+|S1404|CA|[加拿大统计局 · Unpacking Canada’s multigenerational households · Table 2, Chart 6](https://www150.statcan.gc.ca/n1/pub/91f0015m/91f0015m2025003-eng.htm)|2021年普查|私人住户人口，族裔文化来源可多选，原住民认同另列。|
+|S1405|GB|[英国国家统计局 · 2011 Census analysis · Inter-ethnic relationships](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/articles/whatdoesthe2011censustellusaboutinterethnicrelationships/2014-07-03)|2011年普查|英格兰和威尔士，同住伴侣中的个人，含婚姻、民事伴侣和同居。|
+|S1406|MY|[马来西亚统计局 · Vital Statistics Malaysia 2025 · Negeri Sembilan · Live births](https://www.dosm.gov.my/uploads/release-content/file_20260330153148.pdf)|2024年|森美兰州数据。行政分类和年龄结构影响结果。|
+|S1407|US|[Pew Research Center · Race and Social Connections · Close friends](https://www.pewresearch.org/social-trends/2015/06/11/chapter-5-race-and-social-connections-friends-family-and-neighborhoods/)|2015年报告|对朋友圈构成的自报。身份分类依原报告。|
+|S1408|US|[美国 CDC · BRFSS · Loneliness and lack of support · Table 1 and Box](https://www.cdc.gov/mmwr/volumes/73/wr/mm7324a1.htm)|2022年|26州成年人电话调查，按题目定义，单项自报。各组置信区间见原表。|
+|S1409|SN|[塞内加尔 ANSD / ICF · EDS-Continue Sénégal · Tableau 17.5](https://dhsprogram.com/pubs/pdf/FR390/FR390.pdf)|2023年|按母亲特征分组。未满15岁女孩截至受访时的经历由母亲报告。|
+|S1410|IN|[Pew Research Center · Religion in India · Tolerance and Segregation · Marriage](https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2021/06/PF_06.29.21_India.full_.report.pdf)|2021年报告|关于阻止跨宗教或跨种姓婚姻重要性的回答，不衡量实际干预。|
+|S1411|MULTI|[Pew Research Center · Family responsibilities in East Asia · Earnings and care](https://www.pewresearch.org/short-reads/2024/02/20/most-east-asian-adults-say-men-and-women-should-share-financial-and-caregiving-duties/)|2024年发布|态度问题，年龄、性别对照按原文描述。|
+|S1412|MULTI|[联合国统计司 · Statistical Yearbook 68 · Table 3 · Population growth and indicators of fertility and mortality](https://data.un.org/legacy/_Docs/SYB/PDFs/SYB68_246_202511_Population%20Growth%2C%20Fertility%20and%20Mortality%20Indicators.pdf)|2020年和2025年|2025年为中方案预测，补人口基金表未单列的六个会员国。|
+|S1413|CN|[中国老龄协会 · 第五次中国城乡老年人生活状况抽样调查 · 基本数据](https://www.cncaprc.gov.cn/u/cms/www/202602/09174810q0zc.pdf)|2021年8月1日为调查时点|中国大陆60岁及以上公民，多阶段抽样，加权。有效样本127287，子群另计。|
+|S1414|CN|[李晶、李佳、张秋霞 · 中国老年人孤独感报告 · 公开摘要](https://sociology.ssap.com.cn/skwx_shx/LiteratureDetail.aspx?ID=1349944)|2021年调查，2024年出版|公开摘要给出总体比例及城乡方向，未核得量表和各分组数值。|
+|S1415|MX|[墨西哥 INEGI · ENADID 2023 · Presentación de resultados, versión amplia](https://inegi.org.mx/contenidos/programas/enadid/2023/doc/resultados_version_amplia_enadid23.pdf)|2023年调查，2015–2017年与2020–2022年|能否说原住民语言与自我认同分列。三年期年龄别生育率。|

@@ -1,11 +1,20 @@
 # Global Human | 全球人性、文化行为与互联网需求研究
-先研究人，再研究行为；先理解需求，再验证市场；最后才决定产品、流量渠道与商业模式。不限节日、SEO、工具站。
+
+从有来源的生活经历、态度调查和人口资料出发，记录人们在具体情境中的选择。行为档案的数量不代表已验证的市场需求。
+
+## P20 · 婚恋、生育、家庭观念、金钱观、心理需求、社交习惯与禁忌（2026-12-16）
+
+[读研究报告](research-reports/2026-12-16-P20-life.md) · [按地区和主题查阅](behaviors/P20/README.md) · [查覆盖缺口](data/P20-coverage.csv)
+
+本批新增 **3,646 条**，全库共 **4,182 条**，涉及 212 个国家和地区，登记来源 1,415 份。其中既有行为和生活经历，也有调查态度与人口估计。958 行分组未另计。193 个联合国会员国均有生育资料，58 国七个主题都有记录，15 国本批只覆盖一项。
+
+**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　打开 HTML，选主题、具体问题和地区，可再选一地对照。支持按关键词、编号及来源检索，导出当前结果。
+
+直接阅读　[中国](behaviors/P20/CN.md) · [尼泊尔](behaviors/P20/NP.md) · [印度](behaviors/P20/IN.md) · [巴西](behaviors/P20/BR.md) · [肯尼亚](behaviors/P20/KE.md) · [美国](behaviors/P20/US.md) · [逐题数据](data/P20-lives.csv) · [按组核对](data/P20-groups.csv)
 
 ## 研究资料下载
 
 **[全球人群与生活 · 下载 15 张表的离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html)**　[阅读专题研究](research-reports/2026-12-16-P19-communities.md) · [各地数据与口径](demographics/README.md)
-
-**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　536 条行为档案 · 197 个地区代码 · 1,389 份来源
 
 下载后用浏览器打开。输入国家、当地用语或来源编号，按批次和领域筛选，可导出当前结果。切到「资料来源」可反查引用它的行为档案。[使用说明](data/README.md)
 
@@ -22,7 +31,7 @@
 
 [读研究报告与逐国目录](research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](data/P19-scenes.csv) · [141 地互助表](data/P19-giving.csv) · [16 条专题对照](data/P19-context.csv)
 
-全库现有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
+P19 完成时全库有 536 条行为档案和 1,389 份来源。193 个联合国会员国均有记录，156 国仅有一条。新增 120 国各一个生活场景，其中 34 条核到原文段落，86 条据公开索引摘录，逐条标注。沿用行为 E1、需求 E0。
 
 图册可选择两个地区比较同题调查，搜索“木薯”查看不同地区的家庭分工，或在“身份与经历”查看宗教变化、肤色、求职和性取向等研究。调查与地方个案分别呈现。
 

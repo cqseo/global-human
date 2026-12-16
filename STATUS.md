@@ -1,5 +1,15 @@
 # 研究进度
 
+## P20 · 婚恋、生育、家庭观念、金钱观、心理需求、社交习惯与禁忌（2026-12-16）
+
+[读研究报告](research-reports/2026-12-16-P20-life.md) · [按地区和主题查阅](behaviors/P20/README.md) · [查覆盖缺口](data/P20-coverage.csv)
+
+本批新增 **3,646 条**，全库共 **4,182 条**，涉及 212 个国家和地区，登记来源 1,415 份。其中既有行为和生活经历，也有调查态度与人口估计。958 行分组未另计。193 个联合国会员国均有生育资料，58 国七个主题都有记录，15 国本批只覆盖一项。
+
+P20 新增来源 S1390 至 S1415，同时复用 S1145。全库 193 个会员国均至少有两条记录。P20 有 64 个问题代码和 409 条带分组的档案。每条延用 E1 / E0，不推定个人特征或付费需求。
+
+[阅读逐题表](data/P20-lives.csv) · [分组数据](data/P20-groups.csv) · [重建与检查](data/README.md)
+
 ## P19 · 地方生活、互助和身份经历（2026-12-16）
 
 [读研究报告与逐国目录](research-reports/2026-12-16-P19-communities.md) · [下载新版离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [120 条场景](data/P19-scenes.csv) · [141 地互助表](data/P19-giving.csv) · [16 条专题对照](data/P19-context.csv)

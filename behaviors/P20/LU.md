@@ -1,0 +1,159 @@
+# 卢森堡 · 日常生活研究
+
+[地区目录](README.md) · [跨地区研究与方法](../../research-reports/2026-12-16-P20-life.md)
+
+本批 11 条，覆盖 4 个主题。请先看年份和调查对象，地区代码不等于个人身份。
+
+[生育 2](#生育) / [金钱观 2](#金钱观) / [心理需求 2](#心理需求) / [社交习惯 5](#社交习惯)
+
+本批尚缺婚恋、家庭观念、禁忌。
+
+## 生育
+
+### LU-002 · 15至19岁年龄段的出生情况
+
+**2001–2024年间可得值，年份因地而异** · 年龄别出生率 · 15至19岁女性，每千人
+
+这一年龄段每千名女性对应3次活产。
+
+**解读边界**　按活产计次。不能从该率反推怀孕人数、是否结婚、是否自愿或当下水平。
+
+**值得追问**　当地分年统计能否把在校与离校、初次与再次生育分开？
+
+[S1390 · 联合国人口基金](https://www.unfpa.org/sites/default/files/pub-pdf/swp25-layout-en-v250609-web.pdf) · 性别与权利附表 · Adolescent birth rate · Luxembourg
+
+### LU-003 · 按当年生育水平推算的子女数
+
+**2025年估计** · 人口估计 · 按各年龄段生育率合成的假想队列
+
+总和生育率为每名女性1.4个孩子。同表中，0–14岁人口占16%，65岁及以上占16%。
+
+**解读边界**　推算假定各年龄生育率持续不变。年龄结构还受过去出生和迁移影响，不能读成个人想生几个。
+
+**值得追问**　在已育和未育的人中，分别问理想子女数、预计子女数和时间安排，哪些回答不同？
+
+[S1390 · 联合国人口基金](https://www.unfpa.org/sites/default/files/pub-pdf/swp25-layout-en-v250609-web.pdf) · 人口附表 · Total fertility rate / Population composition · Luxembourg
+
+## 金钱观
+
+### LU-004 · 向亲友借钱和使用信贷
+
+**2017年调查** · 自报财务行为 · 15岁及以上受访者，过去一年
+
+8.0%向亲友借过钱，72.2%向金融机构借款或使用过信用卡。亲友项比后一项低64.2个百分点。
+
+**解读边界**　两种渠道可同时使用，信用卡使用未必产生未偿债务。差值无法说明偏好、羞耻或亲疏。
+
+**值得追问**　上次需要临时周转时，金额、还款期限和是否愿意让亲友知情怎样影响选择？
+
+[S1392 · 世界银行](https://documents1.worldbank.org/curated/en/717951618818296888/pdf/The-Little-Data-Book-on-Financial-Inclusion-2018.pdf) · Country data · Luxembourg · Credit · Family or friends / institution or card
+
+### LU-005 · 为老年生活留钱
+
+**2017年调查** · 自报财务行为 · 15岁及以上受访者，过去一年
+
+76.9%报告存过钱，44.4%报告为养老存钱。前者比后者高32.5个百分点。
+
+**解读边界**　同一人可有多个储蓄目的。没有养老储蓄也可能与收入、年龄或保障安排有关。
+
+**值得追问**　存下一笔钱时，怎样在眼前应急、照顾家人和自己养老之间分配？
+
+[S1392 · 世界银行](https://documents1.worldbank.org/curated/en/717951618818296888/pdf/The-Little-Data-Book-on-Financial-Inclusion-2018.pdf) · Country data · Luxembourg · Saving · Saved any money / for old age
+
+## 心理需求
+
+### LU-006 · 和他人有联系的感觉
+
+**2022年6月至2023年2月** · 主观感受 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数
+
+自述与他人很有或较有联结感的占76%。按报告分组，男性78%，女性74%。回答“完全没有”这种感受的占总体6%。
+
+| 分组 | 指标 | 结果 |
+|---|---|---:|
+| 男性 | 与他人很有或较有联结感 | 78% |
+| 女性 | 与他人很有或较有联结感 | 74% |
+
+**解读边界**　总体为合并选项，分组各用自己的分母。不能据此诊断个人、推断因果或断定组间差异显著。
+
+**值得追问**　最近哪次接触让你感觉被理解，哪次只是交换信息？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Full data tables · connected · 总体及性别表 · Luxembourg
+
+### LU-007 · 自己感到孤独的程度
+
+**2022年6月至2023年2月** · 主观感受 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数
+
+自述很孤独或较孤独的占11%。按报告分组，男性9%，女性13%。回答“完全没有”这种感受的占总体60%。
+
+| 分组 | 指标 | 结果 |
+|---|---|---:|
+| 男性 | 很孤独或较孤独 | 9% |
+| 女性 | 很孤独或较孤独 | 13% |
+
+**解读边界**　总体为合并选项，分组各用自己的分母。不能据此诊断个人、推断因果或断定组间差异显著。
+
+**值得追问**　什么时候最希望有人陪伴，什么时候独处反而使你放松？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Full data tables · lonely · 总体及性别表 · Luxembourg
+
+## 社交习惯
+
+### LU-008 · 近处和远方的亲友联系
+
+**2022年6月至2023年2月** · 自报交往频率 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数，回顾七天，含当面或远程
+
+与同住或附近亲友至少每天互动一次的占61%，与远方亲友每天互动的占43%。近处比远方高18个百分点。
+
+**解读边界**　亲人和朋友合并，未区分通话、消息与见面。没有远方亲友者也可能记为从不。
+
+**值得追问**　最近一周，哪些事必须当面谈，哪些事只需要给远方亲友发条消息？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Frequency of social interactions · Friends or family · near / far · Luxembourg
+
+### LU-009 · 午餐和晚餐，哪一顿更常有人作伴
+
+**2022–2023年** · 共餐回忆 · 盖洛普世界民调受访者，回顾七天
+
+与认识的人共进晚餐平均4.4天，午餐平均4.1天。按报告合计，七天中这两顿共餐约8.5次。
+
+**解读边界**　只算午、晚餐，同一天可算两次，分项取整可能与合计略有差异。没有区分亲友和同事。
+
+**值得追问**　上周哪顿饭是大家特意约的，哪顿只是因为刚好在同一地点？
+
+[S1394 · World Happiness Report](https://files.worldhappiness.report/WHR25_Ch03_Appendix.pdf) · [S1395 · World Happiness Report](https://www.worldhappiness.report/ed/2025/sharing-meals-with-others-how-sharing-meals-supports-happiness-and-social-connections/) · Chapter 3 · Table A2 · Luxembourg · All meals / Dinners / Lunches
+
+### LU-010 · 邻里接触与陌生人互动
+
+**2022年6月至2023年2月** · 自报交往频率 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数，回顾七天，含当面或远程
+
+40%每天与邻居或附近居民互动，22%每天与陌生人互动。两项相差18个百分点。
+
+**解读边界**　邻近居住与陌生身份并不互斥。互动可能是短暂招呼，不能直接解释为信任。
+
+**值得追问**　遇见邻居时，什么情境下会停下来聊天，什么情境下只打招呼？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Frequency of social interactions · Neighbors / Strangers · Luxembourg
+
+### LU-011 · 因共同兴趣或信仰而结识的人
+
+**2022年6月至2023年2月** · 自报交往频率 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数，回顾七天，含当面或远程
+
+36%每天与自己参加的兴趣或信仰团体中的人有互动。
+
+**解读边界**　没有这类团体者也可记为从不。比例同时受加入机会和成员互动频率影响，不能直接当成宗教参与率。
+
+**值得追问**　这类联系是活动前后才有，还是平时也会互相求助，通常谁先发起？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Frequency of social interactions · Shared interests or beliefs · Luxembourg
+
+### LU-012 · 工作和学校关系中的日常交往
+
+**2022年6月至2023年2月** · 自报交往频率 · 15岁及以上调查人群，地区总样本1000至1046人，非各题有效人数，回顾七天，含当面或远程
+
+45%报告每天至少一次与工作或学校认识的人互动。
+
+**解读边界**　分母包含未就业、未在学者，周末也在回顾期内。低频可能由日程造成，不能推断社交意愿。
+
+**值得追问**　上周有哪些联系发生在下班或放学以后，哪些是自愿的，哪些是职责所需？
+
+[S1393 · Gallup / Meta](https://www.gallup.com/file/analytics/513347/Gallup-Meta-Global%20State%20of%20Social%20Connections%20Report-2023.pdf) · Frequency of social interactions · Work or school · Luxembourg

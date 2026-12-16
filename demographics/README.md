@@ -1,5 +1,11 @@
 # 全球人群、信仰与生活经历
 
+## 七个生活主题
+
+[逐地查阅](../behaviors/P20/README.md) · [跨地报告](../research-reports/2026-12-16-P20-life.md) · [问题索引](../data/P20-lives.csv) · [分组结果](../data/P20-groups.csv)
+
+家庭同住表按人计，宗教部分沿用原报告的归属估计。个人族裔来源、种姓、语言、肤色或种族自报、性取向与性别认同各按原调查口径。合并时使用档案编号。来自不同调查的边际比例不能相乘得出交叉人群。
+
 [下载离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P19-atlas.html) · [P19 报告和 120 国目录](../research-reports/2026-12-16-P19-communities.md) · [资料来源](../data/sources.csv)
 
 P18 与 P19 于 2026-12-16 整理。[P18 研究报告与 37 条生活档案](../research-reports/2026-12-16-P18-people.md)。可先在图册里选一个地区，例如选择加拿大可同时看到家庭语言、伴侣统计及身份调查。按专题切换时保留检索词。点击记录查看原始链接与统计条件。除点击来源外，浏览与搜索在本地运行。
