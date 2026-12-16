@@ -1,5 +1,9 @@
 # 结构化研究数据
 
+[2026-12-17 P24 · 阶段验收报告](../research-reports/2026-12-17-P24-audit.md) · [4,159 条验收记录](../data/P24-reviewed.csv) · [地区分布](../data/P24-areas.csv)
+
+本轮复核已有档案，未新增档案或来源。可用 behavior_id 回查总表，以 source_ids 关联来源。
+
 ## [全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
 
 将 HTML 下载到本地，用现代浏览器打开。搜索与导出在本机完成，点击外部原文时才需联网。

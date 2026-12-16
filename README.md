@@ -2,6 +2,14 @@
 
 从有来源的生活经历、态度调查和人口资料出发，记录人们在具体情境中的选择。行为档案的数量不代表已验证的市场需求。
 
+## P24 · 4,000 条档案阶段验收完成（2026-12-17）
+
+按既有地区与问题口径，**4,159 条**纳入验收，覆盖 213 个国家和地区，其中包括全部 193 个联合国会员国。数量目标已达到，停止扩量。原库仍为 11,443 条，涉及 215 地、1,556 个登记网址。
+
+纳入清单含 582 条人口指标和 641 条单列的主观感受。档案数不代表独立调查次数或实地观察次数。引用关系已核对，原文抽查范围和未能复查的记录见报告。
+
+[验收报告](research-reports/2026-12-17-P24-audit.md) · [逐条编号](data/P24-reviewed.csv) · [215 地明细](data/P24-areas.csv) · [复算脚本](scripts/audit_p24.cjs)
+
 ## P23 · 第一阶段完成（2026-12-16）
 
 **[193 国七主题总表](behaviors/P23/coverage.md)** · [验收报告](research-reports/2026-12-16-P23-phase1.md) · [239 项核查表](data/P23-review.csv) · [按国家阅读](behaviors/P23/README.md) · [下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)
