@@ -17,6 +17,7 @@ BATCHES = {
     "P17-C": "P17-C-within-market.csv",
     "P17-D": "P17-D-motives.csv",
     "P17-E": "P17-E-digital-help.csv",
+    "P18": "P18-lived-experiences.csv",
 }
 
 
@@ -109,6 +110,7 @@ def build():
                                 tags=row.get("analyst_tags") or row.get("motive_index", ""))
             if batch == "P17-E":
                 edition[key] = row
+            if batch in {"P17-E", "P18"}:
                 text = (ROOT / "behaviors" / key[:2] / f"{key}.md").read_text(encoding="utf-8")
                 for field in ("reported_result", "interpretation_limit", "followup_question"):
                     require(row[field] in text, f"{key}: 档案与批次表 {field} 不符")

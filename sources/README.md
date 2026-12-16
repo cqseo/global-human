@@ -365,3 +365,145 @@
 |S1129|MULTI|[世界银行 · Global Findex Database 2021 · Chapter 3 · Financial Well-Being](https://documents1.worldbank.org/curated/en/099900507072221470/pdf/IDU0b535da43011d30400a0a653047cef362b613.pdf)|Global Findex 2021|图3.3.1后正文按移动货币账户持有者描述求助情况，图中按成年人口绘制的条段不能直接当作持有人中的比例。|
 |S1130|MULTI|[世界银行 · The Importance of Financial Education for the Effective Use of Formal Financial Services · WPS 10345](https://documents1.worldbank.org/curated/en/099346003072335535/pdf/IDU06db1d7f504f4e04bdc086250f256d40d4253.pdf)|Global Findex 2021，2023年论文|图7前两页讨论已持有移动货币账户者的自评。保留原文的约数和下限。与S1129同源。|
 |S1131|KE|[GSMA · The Mobile Gender Gap Report 2024](https://www.gsma.com/r/wp-content/uploads/2024/05/The-Mobile-Gender-Gap-Report-2024.pdf)|2023年消费者调查|图9前的肯尼亚说明。按智能手机持有者统计，是否使用以过去三个月为准，区别于按已上网者统计设备。|
+
+## P18 · 人群、身份与生活经历
+
+2026-12-16 查阅。[口径与专题对照](../demographics/README.md)。国别页和同一调查的章节各有链接，研究数量按独立调查另计。
+
+|ID|地区|机构与资料|时间口径|适用范围与局限|
+|---|---|---|---|---|
+|S1132|GLOBAL|[联合国统计司 · M49 · 国家或地区代码](https://unstats.un.org/unsd/methodology/m49/overview/)|2026-12-16 查阅|中英文地理对照表，包括属地等统计单元。代码用于统计。|
+|S1133|GLOBAL|[Pew Research Center · Global religious change · Appendix B](https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_appendix-b.pdf)|2010、2020 估计，2025 发布|七类宗教归属。按两年公布的舍入值划分占比区间。个别地方单列或合并。|
+|S1134|GLOBAL|[Pew Research Center · Global religious composition · Dataset](https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/)|2010、2020|逾2700项资料。2010或2020年人口至少十万的201个国家或地区。|
+|S1135|MULTI|[Afrobarometer · AD940 · Interethnic trust and coexistence](https://www.afrobarometer.org/wp-content/uploads/2025/01/AD940-PAP23-Africans-struggle-with-interethnic-trust-but-embrace-coexistence-Afrobarometer-27jan25.pdf)|2021–2023|第9轮33国46269次访谈，图1、图10。跨国均值各国等权。态度与实际往来有别。|
+|S1136|MULTI|[Ipsos · LGBT+ Pride Report 2025](https://www.ipsos.com/sites/default/files/ct/news/documents/2025-06/ipsos-pride-report-2025.pdf)|2025-04-25 至 05-09|第48页合并自报指标。26个市场共19028名线上受访者。年龄范围、样本结构见分表。|
+|S1137|MULTI|[欧盟基本权利署 FRA · LGBTIQ at a crossroads · Survey III](https://fra.europa.eu/en/publication/2024/lgbtiq-crossroads-progress-and-challenges)|2023 调查，2024 发布|15岁及以上，自愿参加线上调查。按各题适用样本读取，同一轮调查的国别页不能重复计为独立调查。|
+|S1138|CN|[国家民委 · 中国各民族介绍](https://www.neac.gov.cn/seac/ztzl/zgmzjs/index.shtml)|2026-12-16 查阅|按目录建立索引。民族概况包含多年份资料。|
+|S1139|CN|[国家统计局 · 第七次全国人口普查公报（第二号）](https://www.stats.gov.cn/sj/tjgb/rkpcgb/qgrkpcgb/202302/t20230206_1902002.html)|2020-11-01|31省区市和现役军人口径，汉族1286311334人，少数民族125467390人。单列以便核对。|
+|S1140|NP|[National Statistics Office Nepal · NPHC 2021 · Caste/Ethnicity, Language and Religion](https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf)|2021普查|第二章及附表1尼泊尔全国段。种姓与族群合在一个分类字段。另三项为非具名类别。|
+|S1141|GT|[INE Guatemala · Comunidades lingüísticas Mayas · 1.4](https://www.ine.gob.gt/sistema/uploads/2023/06/07/2023060800759eHmz6DmFKboNQ5Y3OlqNkbi9izmXULaP.pdf)|2018普查|第17页分性别人数相加。社群归属不代表母语或熟练度。|
+|S1142|MULTI|[Telles 等 · Pigmentocracies · Educational inequality in eight Latin American countries](https://static1.squarespace.com/static/5d3230eb29908c00018b7fcf/t/5ee94fc9b19ce8520499b4f7/1592348620213/2015_pigmentocracies__skin_color_census_ethnoracial_categories_and_eduational_inequality_in_eight_latin_american_countries.pdf)|2010调查，2015论文|第4、5、6节。25岁以上含25岁，访员观察的肤色和受教育年数之间的统计关联。|
+|S1143|BR|[IBGE · Censo 2022 · Etnias e línguas indígenas](https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/b585c49fcba7fa962e3d5b3344aa7f78.pdf)|2022普查|家庭用语按2岁及以上原住民统计，含手语，地区子集与全国重叠。|
+|S1144|BR|[IBGE · Censo 2022 · Favelas e comunidades urbanas](https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/2e500e343e167fe11fab25458569750c.pdf)|2022普查|使用全国 Total 列的 cor ou raça 五类。不能转成色阶。|
+|S1145|BR|[IBGE · Censo 2022 · Nupcialidade e família](https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/ceae9194efd93875393399287b9d34f6.pdf)|2022普查样本初步结果|家庭户与处于伴侣关系中的人是两种统计单位。|
+|S1146|CA|[Statistics Canada · Nunavut · Languages at home](https://www150.statcan.gc.ca/n1/pub/89-657-x/89-657-x2024007-eng.htm)|2021普查|注意 Inuktut 总称、特定母语人群、因纽特人与全体居民的区别。|
+|S1147|CA|[Statistics Canada · The Canadian census · Ethnocultural and religious diversity](https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm)|2021普查|文化或族裔来源允许多选，最多保留六项。|
+|S1148|AU|[Australian Bureau of Statistics · NATSISS · Language and culture](https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/4714.0~2014-15~Main%20Features~Language%20and%20culture~3)|2014–2015|表9和表10。历史基线，合并统计 Aboriginal 和 Torres Strait Islander 人群。|
+|S1149|NZ|[Stats NZ · Te reo Māori · Te Kupenga](https://www.stats.govt.nz/assets/Reports/Te-reo-Maori-findings-from-Te-Kupenga-2013/Te-reo-Maori-findings-from-Te-Kupenga-2013-english.pdf)|2013调查|仅作历史比较。区分家庭中至少说一些与主要使用。|
+|S1150|US|[Pew Research Center · Black Americans, family history and knowledge of Black history](https://www.pewresearch.org/race-and-ethnicity/2022/04/14/black-americans-family-history-slavery-and-knowledge-of-black-history/)|2021调查，2022发布|三种了解家史的方法，可同时选择多种。族裔分组沿用报告定义。|
+|S1151|US|[Pew Research Center · National Survey of Latinos · Skin color](https://www.pewresearch.org/hispanic/2021/11/04/for-many-latinos-skin-color-shapes-their-daily-life-and-affects-opportunity-in-america/)|2021年3月|3375名拉美裔成年人，按本人选择的十级色卡分组。不能从群体比例识别个人。|
+|S1152|US|[Pew Research Center · Latinos, race and identity · Report](https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/RE_2021.11.04_Latinos-Race-Identity_FINAL.pdf)|2021年3月|与网页同一调查。过去一年八种遭遇的合并指标。|
+|S1153|MX|[INEGI · ENADIS · Resultados](https://www.inegi.org.mx/contenidos/programas/enadis/2022/doc/enadis2022_resultados.pdf)|2022调查|按自评色卡分组，18岁及以上，读取分组表的总体列。没有把拒绝服务归因于肤色。|
+|S1154|MULTI|[Pew Research Center · Spiritual and religious practices](https://www.pewresearch.org/religion/2025/05/06/spiritual-and-religious-practices/)|2024调查|按宗教或教育分组的自报活动，参照同报告方法页。|
+|S1155|MULTI|[Pew Research Center · Believing in spirits and life after death · Methodology](https://www.pewresearch.org/religion/2025/05/06/believing-in-spirits-and-life-after-death-is-common-around-the-world/)|2024调查|美国以外样本41503名成年人，2024年1至5月。单国和各宗教组人数均更小。|
+|S1156|MULTI|[Pew Research Center · Do nones follow religious practices?](https://www.pewresearch.org/religion/2025/09/04/do-nones-follow-religious-practices/)|2024调查，2025发布|无宗教归属可包括无神论者、不可知论者及没有特定宗教者。|
+|S1157|IN|[Pew Research Center · Religion in India · Diversity and pluralism](https://www.pewresearch.org/religious-landscape-study/2021/06/29/diversity-and-pluralism/)|2019年11月至2020年3月|与S1078配读。按各宗教组内成年人自报节日参与，未测参加环节。|
+|S1158|US|[Pew Research Center · The experiences of LGBTQ Americans today](https://www.pewresearch.org/social-trends/2025/05/29/the-experiences-of-lgbtq-americans-today/)|2025年1月8至19日|3959名LGBTQ成年人，跨性别组包含不同性取向，其他性取向分组不包括跨性别受访者。|
+|S1159|US|[Pew Research Center · Community, friends and LGBTQ spaces](https://www.pewresearch.org/social-trends/2025/05/29/community-friends-and-lgbtq-spaces/)|2025年1月|与总报告同源。朋友构成、居住偏好、社区归属感为不同题。|
+|S1160|GB|[ONS · Sexual orientation · England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/sexuality/bulletins/sexualorientationenglandandwales/census2021)|2021普查|自愿作答，16岁及以上常住人口，保留未回答分母。仅英格兰与威尔士。|
+|S1161|CA|[Statistics Canada · Gender diversity status of couples · Table 2](https://www150.statcan.gc.ca/n1/daily-quotidien/220713/t002b-eng.htm)|2021普查|以伴侣对为单位。两人均为顺性别的同性伴侣与有跨性别或非二元成员的伴侣分列。|
+|S1162|CA|[Statistics Canada · Families, households and marital status · Chart 4](https://www150.statcan.gc.ca/n1/en/daily-quotidien/220713/dq220713b-eng.pdf)|2021普查|图4分别按伴侣组统计有子女的比例。与表2同源。|
+|S1163|CN|[UNESCO 非物质文化遗产 · 侗族大歌](https://ich.unesco.org/en/RL/grand-song-of-the-dong-ethnic-group-00202?RL=00202)|2009列入|据官方条目的检索摘要，未核全文。仅描述记录的传承场景。|
+|S1164|NG|[UNESCO 非物质文化遗产 · Sango festival, Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974)|2023列入|据官方条目的检索摘要，未核全文。限奥约当地仪式。|
+|S1165|FM|[UNESCO 非物质文化遗产 · Carolinian wayfinding and canoe making](https://ich.unesco.org/en/USL/carolinian-wayfinding-and-canoe-making-01735)|2021列入|据官方条目的检索摘要，未核全文。限雅浦外岛相关社区。|
+|S1166|KE|[UNESCO 非物质文化遗产 · Enkipaata, Eunoto and Olng’esherr](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390)|2018列入|据官方条目的检索摘要，未核全文。限肯尼亚马赛社群的三项男性仪式。|
+|S1167|CN|[国家民委 · 汉族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/hz/gk.shtml)|概况页，2026-12-16查阅|公报另列1286311334人，差异待核。地方材料与人口数字可能分属不同年份。|
+|S1168|CN|[国家民委 · 蒙古族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/mgz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1169|CN|[国家民委 · 回族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/huiz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1170|CN|[国家民委 · 藏族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/zz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1171|CN|[国家民委 · 维吾尔族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/wwez/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1172|CN|[国家民委 · 苗族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/mz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1173|CN|[国家民委 · 彝族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/yz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1174|CN|[国家民委 · 壮族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/zhz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1175|CN|[国家民委 · 布依族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/byz/gk.shtml)|概况页，2026-12-16查阅|约数。地方材料与人口数字可能分属不同年份。|
+|S1176|CN|[国家民委 · 朝鲜族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/cxz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1177|CN|[国家民委 · 满族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/manz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1178|CN|[湖南省民族宗教事务委员会 · 侗族 · 民族概况](https://mzw.hunan.gov.cn/mzw/tslm_71320/hnmz/202601/t20260107_33888323.html)|概况页，2026-12-16查阅|采用湖南省民宗委引用的全国数。地方材料与人口数字可能分属不同年份。|
+|S1179|CN|[国家民委 · 瑶族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/yaoz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1180|CN|[国家民委 · 白族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/bz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1181|CN|[国家民委 · 土家族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/tjz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1182|CN|[国家民委 · 哈尼族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/hnz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1183|CN|[国家民委 · 哈萨克族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/hskz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1184|CN|[国家民委 · 傣族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/daiz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1185|CN|[国家民委 · 黎族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/lz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1186|CN|[国家民委 · 傈僳族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/ssz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1187|CN|[国家民委 · 佤族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/wz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1188|CN|[国家民委 · 畲族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/sz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1189|CN|[国家民委 · 高山族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/gsz/gk.shtml)|概况页，2026-12-16查阅|第五次普查与2020年并列，留空待核。地方材料与人口数字可能分属不同年份。|
+|S1190|CN|[国家民委 · 拉祜族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/lhz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1191|CN|[国家民委 · 水族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/shuiz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1192|CN|[国家民委 · 东乡族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/dxz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1193|CN|[国家民委 · 纳西族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/nxz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1194|CN|[国家民委 · 景颇族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/jpz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1195|CN|[国家民委 · 柯尔克孜族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/kekzz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1196|CN|[国家民委 · 土族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/tz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1197|CN|[国家民委 · 达斡尔族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/dwz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1198|CN|[国家民委 · 仫佬族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/mlz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1199|CN|[国家民委 · 羌族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/qz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1200|CN|[国家民委 · 布朗族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/blz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1201|CN|[国家民委 · 撒拉族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/slz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1202|CN|[国家民委 · 毛南族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/mnz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1203|CN|[国家民委 · 仡佬族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/glz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1204|CN|[国家民委 · 锡伯族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/xbz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1205|CN|[国家民委 · 阿昌族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/acz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1206|CN|[国家民委 · 普米族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/pmz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1207|CN|[国家民委 · 塔吉克族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/tjkz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1208|CN|[国家民委 · 怒族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/nz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1209|CN|[国家民委 · 乌孜别克族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/wzbkz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1210|CN|[国家民委 · 俄罗斯族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/elsz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1211|CN|[国家民委 · 鄂温克族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/ewkz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1212|CN|[国家民委 · 德昂族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/daz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1213|CN|[国家民委 · 保安族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/baz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1214|CN|[国家民委 · 裕固族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/ygz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1215|CN|[国家民委 · 京族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/jz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1216|CN|[国家民委 · 塔塔尔族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/ttez/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1217|CN|[国家民委 · 独龙族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/dlz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1218|CN|[国家民委 · 鄂伦春族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/elcz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1219|CN|[国家民委 · 赫哲族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/hzz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1220|CN|[国家民委 · 门巴族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/mbz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1221|CN|[国家民委 · 珞巴族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/lbz/gk.shtml)|概况页，2026-12-16查阅|约数。地方材料与人口数字可能分属不同年份。|
+|S1222|CN|[国家民委 · 基诺族 · 民族概况](https://www.neac.gov.cn/seac/ztzl/jnz/gk.shtml)|概况页，2026-12-16查阅|概况页列值。地方材料与人口数字可能分属不同年份。|
+|S1223|AL|[欧盟基本权利署 FRA · Survey III · Albania · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-albania.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1224|AT|[欧盟基本权利署 FRA · Survey III · Austria · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-austria.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1225|BE|[欧盟基本权利署 FRA · Survey III · Belgium · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-belgium.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1226|BG|[欧盟基本权利署 FRA · Survey III · Bulgaria · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-bulgaria.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1227|HR|[欧盟基本权利署 FRA · Survey III · Croatia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-croatia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1228|CY|[欧盟基本权利署 FRA · Survey III · Cyprus · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-cyprus.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1229|CZ|[欧盟基本权利署 FRA · Survey III · Czechia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-czechia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1230|DK|[欧盟基本权利署 FRA · Survey III · Denmark · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-denmark.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1231|EE|[欧盟基本权利署 FRA · Survey III · Estonia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-estonia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1232|FI|[欧盟基本权利署 FRA · Survey III · Finland · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-finland.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1233|FR|[欧盟基本权利署 FRA · Survey III · France · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-france.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1234|DE|[欧盟基本权利署 FRA · Survey III · Germany · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-germany.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1235|GR|[欧盟基本权利署 FRA · Survey III · Greece · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-greece.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1236|HU|[欧盟基本权利署 FRA · Survey III · Hungary · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-hungary.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1237|IE|[欧盟基本权利署 FRA · Survey III · Ireland · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-ireland.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1238|IT|[欧盟基本权利署 FRA · Survey III · Italy · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-italy.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1239|LV|[欧盟基本权利署 FRA · Survey III · Latvia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-latvia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1240|LT|[欧盟基本权利署 FRA · Survey III · Lithuania · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-lithuania.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1241|LU|[欧盟基本权利署 FRA · Survey III · Luxembourg · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-luxembourg.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1242|MT|[欧盟基本权利署 FRA · Survey III · Malta · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-malta.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1243|NL|[欧盟基本权利署 FRA · Survey III · The Netherlands · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-netherlands.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1244|MK|[欧盟基本权利署 FRA · Survey III · North Macedonia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-north_macedonia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1245|PL|[欧盟基本权利署 FRA · Survey III · Poland · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-poland.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1246|PT|[欧盟基本权利署 FRA · Survey III · Portugal · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-portugal.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1247|RO|[欧盟基本权利署 FRA · Survey III · Romania · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-romania.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1248|RS|[欧盟基本权利署 FRA · Survey III · Serbia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-serbia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1249|SK|[欧盟基本权利署 FRA · Survey III · Slovakia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-slovakia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1250|SI|[欧盟基本权利署 FRA · Survey III · Slovenia · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-slovenia.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1251|ES|[欧盟基本权利署 FRA · Survey III · Spain · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-spain.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1252|SE|[欧盟基本权利署 FRA · Survey III · Sweden · Country sheet](https://fra.europa.eu/sites/default/files/fra_uploads/lgbtiq_survey-2024-country_sheet-sweden.pdf)|2023调查|第1页。常常或始终避免与同性伴侣牵手、较为或非常公开身份。两个问题分母可不同。|
+|S1253|MULTI|[欧盟基本权利署 FRA · Being intersex in the EU](https://fra.europa.eu/en/publication/2025/being-intersex-eu)|2023调查，2025专题|同一调查的A8题。自愿参加的间性人受访者可以同时报告性取向和性别认同。|
+|S1254|GLOBAL|[联合国达格·哈马舍尔德图书馆 · Current UN Member States Resources](https://research.un.org/en/unmembers/currentmembers)|2026-12-16查阅|按会员国目录逐一匹配M49。|
+|S1255|GLOBAL|[联合国 · Non-Member States](https://www.un.org/en/about-us/non-member-states)|2026-12-16查阅|联合国非会员观察员国名单，按公开检索摘要核对。|
+|S1256|AD|[美国国务院 · Andorra · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/andorra/)|2023年报告|美国政府估计。当地官方资料没有在此给出同口径的精确值。 仅核到国别报告的公开检索摘要。|
+|S1257|AG|[美国国务院 · Antigua and Barbuda · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/antigua-and-barbuda/)|2011年普查|国别报告转引。只列部分教派。 仅核到国别报告的公开检索摘要。|
+|S1258|DM|[美国国务院 · Dominica · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/dominica/)|2022年报告|美国政府估计。估计的参考年未单列。 仅核到国别报告的公开检索摘要。|
+|S1259|KN|[美国国务院 · Saint Kitts and Nevis · International Religious Freedom · Religious Demography](https://2017-2021.state.gov/report/custom/2a9526416c/)|2011年普查|国别报告转引。只列部分教派。 仅核到国别报告的公开检索摘要。|
+|S1260|LI|[美国国务院 · Liechtenstein · International Religious Freedom · Religious Demography](https://www.ecoi.net/en/document/2111907.html)|2020年普查|国别报告转引。未回答与无归属分别统计。|
+|S1261|MC|[美国国务院 · Monaco · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/monaco/)|2023年报告|宗教数据档案协会估计。转引估计，不能与较早的教会估计直接计算变化。 仅核到国别报告的公开检索摘要。|
+|S1262|MH|[美国国务院 · Marshall Islands · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/report/custom/84a9244802/)|1999年普查|国别报告转引。早期资料，不能作当代估计。 仅核到国别报告的公开检索摘要。|
+|S1263|NR|[瑙鲁统计部门 · Naoero · Population and Housing Census · Table 25](https://stats.gov.nr/download/49/2021/359/nauru-2021-population-and-housing-census-analytical-report.pdf)|2021年普查|分析报告表25。只列一项教派，未过半。|
+|S1264|PW|[美国国务院 · Palau · International Religious Freedom · Religious Demography](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/palau/)|2020年普查|国别报告转引。统计全体人口，不能仅按本地出生者解释。 仅核到国别报告的公开检索摘要。|
+|S1265|SM|[美国国务院 · San Marino · International Religious Freedom · Religious Demography](https://2009-2017.state.gov/documents/organization/208574.pdf)|2012年报告|当地官员估计。早期概数，缺少普查依据。 仅核到国别报告的公开检索摘要。|
+|S1266|TV|[图瓦卢统计部门 · Tuvalu · Population and Housing Census · Figure 5](https://stats.gov.tv/download/85/population-and-housing-census/1836/tuvalu_2022_census_report)|2022年普查|报告图5。按常住人口，图中比例经过取整。|

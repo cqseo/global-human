@@ -3,7 +3,9 @@
 
 ## 研究资料下载
 
-**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　379 条行为档案 · 76 个市场代码 · 1131 份来源
+**[全球人群与信仰 · 下载离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P18-atlas.html)**　[阅读专题研究](research-reports/2026-12-16-P18-people.md) · [各地数据与口径](demographics/README.md)
+
+**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　416 条行为档案 · 77 个地区代码 · 1266 份来源
 
 下载后用浏览器打开。输入国家、当地用语或来源编号，按批次和领域筛选，可导出当前结果。切到「资料来源」可反查引用它的行为档案。[使用说明](data/README.md)
 
@@ -15,6 +17,14 @@
 | 第三批 · 18 个国家和地区 | [下载离线对照页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-C-18-markets.html) | 43 份档案、68 组对照，下载后用浏览器打开 |
 | 第四批 · 17 个国家和地区 | [下载离线筛选页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P17-D-motives.html) | 32 条动机与障碍记录、14 国上网对照表，下载后用浏览器打开 |
 | 第五批 · 18 个国家 | [下载分组数据](data/P17-E-measures.csv) | 24 条档案、87 条分组数据，含统计人群与来源定位 |
+
+## P18 · 人群、身份与生活经历（2026-12-16）
+
+[研究报告](research-reports/2026-12-16-P18-people.md) · [按国家或地区查表](data/P18-areas.csv) · [专题说明](demographics/README.md) · [下载离线图册](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/P18-atlas.html)
+
+193 个联合国会员国全部列入目录。201 个国家或地区有宗教归属对照，其中包括 182 个会员国。其余 11 个会员国另列不同年份的资料。另整理了中国 56 个民族、尼泊尔 142 个种姓或族群、危地马拉 22 个玛雅语言社群、非洲 33 国的族群认同、欧洲 30 国的同性伴侣经历和 26 个市场的 LGBT+ 自报数据。各表范围有交集，不能相加。
+
+新增 23 地 37 条生活档案和 135 份来源（S1132–S1266）。全库累计 416 条行为档案、77 个地区代码、1266 份资料。地区目录的覆盖面大于行为研究，具体缺口见分表。沿用行为 E1、需求 E0，本批只整理公开汇总资料。
 
 ## P17-E · 谁在操作，事情办完了吗（2026-12-16）
 

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>全球人群与生活图册 · Global Human</title>
+<style>
+:root{--paper:#faf9f4;--ink:#1a3537;--muted:#53676c;--sea:#006659;--line:#d4dfda;--light:#e1f1e8;--rust:#93432a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main,header>div{width:min(1120px,92%);margin:auto}
+header{background:#123b3b;color:#fff}
+header>div{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px 0}
+header small{font:bold 12px/1.5 monospace;color:#aeebce;letter-spacing:.15em}
+h1{font:700 clamp(28px,4vw,44px)/1.35 Georgia,"Songti SC",serif;letter-spacing:.04em;margin:6px 0}
+header p{color:#dcefe7;margin:0}
+svg{width:145px;flex:none}
+.filters{display:grid;grid-template-columns:2fr 1fr auto;gap:10px;align-items:end;margin:24px 0 14px}
+label{display:grid;gap:5px;font-size:14px;color:var(--muted);min-width:0}
+button,input,select{font:inherit;color:var(--ink);border:1px solid #acbfba;padding:8px 13px;border-radius:7px;background:white;min-width:0}
+.filters>*:not(label),input,select{font-size:16px;height:46px;width:100%}
+button,select,summary{cursor:pointer}
+button:hover,summary:hover{background:#edf5ef}
+:focus-visible{outline:3px solid #d08035;outline-offset:2px}
+nav{display:flex;gap:7px;flex-wrap:wrap}
+nav button{font-size:14px;padding:6px 10px}
+button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+button:disabled{opacity:.55;cursor:default}
+#info{border-block:1px solid var(--line);padding:13px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 14px;color:var(--muted);font-size:14px}
+#count{color:var(--ink);white-space:nowrap}
+details{background:white;border:1px solid var(--line);border-radius:9px;margin:10px 0;overflow:hidden}
+summary{display:grid;grid-template-columns:155px 1fr auto;gap:15px;align-items:center;list-style:none;padding:15px 18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--sea);font-size:21px}
+details[open]>summary{background:#edf5ef}
+details[open]>summary::after{content:"−"}
+summary strong{display:block;font-size:17px}
+small{font-size:13px;color:var(--muted)}
+.tag{color:var(--sea);font-weight:600;overflow-wrap:anywhere}
+.tag small{display:block;font-weight:400}
+.body{padding:5px 20px 20px;overflow-wrap:anywhere}
+dl{margin:10px 0 18px;display:grid;grid-template-columns:155px 1fr;gap:9px 15px}
+dt{color:var(--muted)}
+dd{margin:0}
+.note{color:var(--rust);margin:.5em 0;font-size:14px}
+a{color:var(--sea);text-underline-offset:3px}
+.source{border-top:1px solid var(--line);padding-top:8px;margin-top:8px;font-size:14px}
+.source small{display:block}
+footer{display:flex;justify-content:center;align-items:center;gap:16px;padding:18px 0 45px}
+#empty{padding:16px 0}
+@media(max-width:680px){
+header>div{padding:20px 0}header p{font-size:14px}svg{display:none}
+.filters{grid-template-columns:1fr auto}.filters label:first-child{grid-column:1/-1}
+summary{grid-template-columns:1fr auto;gap:6px;padding:12px 14px}.tag{grid-column:1}.tag small{display:inline;margin-left:10px}
+summary span:nth-child(2){grid-row:2;grid-column:1}summary::after{grid-row:1/3;grid-column:2}
+dl{grid-template-columns:1fr;gap:0}dt{font-size:13px;margin-top:6px}
+#info{display:block}#count{display:block;margin-top:5px}nav button{font-size:13px;padding:6px}
+}
+</style>
+</head>
+<body>
+<header><div>
+<section><small>GLOBAL HUMAN　 /　 P18　·　2026.12</small>
+<h1>全球人群与生活图册</h1>
+<p>从 193 个会员国和其他地区出发，查阅族群、信仰、肤色与伴侣生活的公开资料。</p></section>
+<svg aria-hidden="true" viewBox="0 0 160 160" fill="none" stroke="#96d6bd" stroke-width="1.3">
+<g transform="rotate(-23 80 80)"><circle cx="80" cy="80" r="65"/><ellipse cx="80" cy="80" rx="34" ry="65"/>
+<ellipse cx="80" cy="80" rx="65" ry="19"/><path d="M15 80h130M80 15V145M29 40Q80 66 131 40M29 120Q80 94 131 120"/></g>
+<circle cx="50" cy="62" r="5" fill="#ffcc86" stroke="none"/><circle cx="120" cy="95" r="5" fill="#ffcc86" stroke="none"/>
+</svg></div></header>
+<main>
+<div class="filters">
+<label>搜索全部字段<input id="query" type="search" placeholder="试试 侗族、毛利语、印度 排灯节、同性伴侣…" autocomplete="off"></label>
+<label>按地区查看<select id="place"><option value="">所有国家和地区</option></select></label>
+<button id="clear">重置</button>
+</div>
+<nav aria-label="研究专题" id="tabs"></nav>
+<div id="info"><span id="note"></span><strong id="count" role="status"></strong></div>
+<section id="results" aria-label="匹配记录"></section>
+<footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+<noscript>请用启用 JavaScript 的浏览器打开，或查看同目录上级的 P18 数据表。</noscript>
+</main>
+<script type="application/json" id="atlas">__ATLAS__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {tables,sources}=JSON.parse($("atlas").textContent);
+const topics=new Map(tables.map(t=>[t.key,t.title]));
+const names=new Map(tables[0].rows.map(r=>[r[0],r[1]]));
+names.set("MULTI","跨地区");
+const norm=s=>s.normalize("NFKC").toLowerCase();
+const records=[];
+const headlines={
+  areas:r=>[r.area_en,[r.scope,r.subregion||r.region,"全库档案 "+r.all_cards+" 条"].filter(Boolean).join(" · ")],
+  "lived-experiences":r=>[r.title_zh,r.reported_result],
+  religion:r=>["2020 年占比最高 · "+r.top_2020+"（"+r.majority_2020+"）","达到一成的类别 · "+r.ge10_2020],
+  supplement:r=>[r.date_scope+" · "+r.method,r.selected_observation],
+  "nepal-faith":r=>[r.title_zh+" · "+r.local_label,r.scope+" · "+Number(r.population).toLocaleString("zh-CN")+" 人"],
+  china:r=>[r.name,r.local_context+" · "+r.caveat],
+  communities:r=>[r.local_name,r.year+" 年 · "+r.classification+" · "+Number(r.population).toLocaleString("zh-CN")+" 人"],
+  africa:r=>["同等认同国家与族群 "+r.equal_identity_pct+"%","欢迎其他族群做邻居 "+r.welcome_pct+"% · 不介意 "+r.indifferent_pct+"%"],
+  color:r=>[r.year+" · "+r.measure,r.finding],
+  definitions:r=>[r.dimension,r.observation],
+  partners:r=>["经常或始终避免与同性伴侣牵手 "+r.often_always_avoid_hands_pct+"%","较为或非常公开身份 "+r.fairly_very_open_pct+"% · 两题分母可不同"],
+  identity:r=>["LGBT+ 合并自报 "+r.lgbt_plus_net_pct+"%",r.ipsos_area+" · "+r.age+" 岁 · "+r.sampling]
+};
+for(const t of tables){
+  for(const values of t.rows){
+    const r=Object.fromEntries(t.fields.map((key,i)=>[key,values[i]]));
+    const code=r.area||r.market;
+    const label=names.get(code);
+    const header=headlines[t.key](r);
+    const search=norm([label,t.title,...header,...values].join(" "));
+    records.push({t,r,header,code,label,search});
+  }
+}
+records.sort((a,b)=>Number(b.t.key==="lived-experiences")-Number(a.t.key==="lived-experiences"));
+function el(tag,s){
+  const e=document.createElement(tag);
+  if(s!==undefined)e.textContent=s;
+  return e;
+}
+for(const [code,label] of [...names].sort((a,b)=>a[1].localeCompare(b[1],"zh-CN"))){
+  $("place").append(new Option(label+" · "+code,code));
+}
+let topic="",page=1,matches=[];
+const size=12;
+const tabs=new Map();
+for(const [key,title] of [["","全部专题"],...topics]){
+  const button=el("button",title);
+  button.onclick=()=>{topic=key;filter()};
+  $("tabs").append(button);
+  tabs.set(key,button);
+}
+function detail(item){
+  const {t,r,code,label}=item;
+  const body=el("div");
+  body.className="body";
+  const dl=el("dl");
+  for(const [i,k] of t.fields.entries()){
+    if(["source_ids","area","area_zh","market","market_zh"].includes(k)||!r[k])continue;
+    let value=r[k];
+    if(k==="other_tables")value=value.split(",").map(s=>topics.get(s)).join("、");
+    dl.append(el("dt",t.labels[i]),el("dd",value));
+  }
+  const note=el("p",t.note);
+  note.className="note";
+  body.append(note,dl);
+  const focus=el("button","查看"+label+"的相关记录");
+  focus.onclick=()=>{
+    $("place").value=code;
+    $("query").value="";
+    topic="";
+    filter();
+    $("place").focus();
+  };
+  body.append(focus);
+  for(const id of r.source_ids.split(",")){
+    const s=sources[id],p=el("div"),a=el("a",id+" · "+s.publisher+" · "+s.title);
+    p.className="source";
+    a.href=s.url;
+    a.target="_blank";
+    a.rel="noopener noreferrer";
+    p.append(a,el("small",s.date_scope+"　"+s.limitations));
+    body.append(p);
+  }
+  return body;
+}
+function card(item){
+  const node=el("details"),summary=el("summary"),tag=el("span",item.label),title=el("span");
+  tag.className="tag";
+  tag.append(el("small",item.t.title));
+  title.append(el("strong",item.header[0]),el("small",item.header[1]));
+  summary.append(tag,title);
+  node.append(summary);
+  node.addEventListener("toggle",()=>{if(node.open&&node.childElementCount===1)node.append(detail(item))});
+  return node;
+}
+function filter(){
+  const words=norm($("query").value.trim()).split(/\s+/);
+  const code=$("place").value;
+  const subset=records.filter(item=>(!code||item.code===code)&&words.every(w=>item.search.includes(w)));
+  for(const [key,btn] of tabs){
+    const n=key?subset.filter(r=>r.t.key===key).length:subset.length;
+    btn.textContent=(topics.get(key)||"全部专题")+" "+n;
+    btn.setAttribute("aria-pressed",String(key===topic));
+  }
+  matches=subset.filter(r=>!topic||r.t.key===topic);
+  page=1;
+  $("note").textContent=tables.find(t=>t.key===topic)?.note||"点开记录可查看统计人群、局限和原文。各专题范围有重叠，条数不能当成人数。";
+  render();
+}
+function render(){
+  const total=Math.max(1,Math.ceil(matches.length/size));
+  $("results").replaceChildren(...matches.slice((page-1)*size,page*size).map(card));
+  if(!matches.length)$("results").append(el("p","没有匹配项。可切换到全部专题，或重置查询。"));
+  $("count").textContent=matches.length+" 条记录";
+  $("page").textContent=page+" / "+total;
+  $("prev").disabled=page===1;
+  $("next").disabled=page===total;
+}
+$("place").onchange=()=>{topic="";filter()};
+$("query").oninput=filter;
+$("clear").onclick=()=>{$("query").value="";$("place").value="";topic="";filter();$("query").focus()};
+for(const [id,step] of [["prev",-1],["next",1]]){
+  $(id).onclick=()=>{page+=step;render();$("info").scrollIntoView()};
+}
+filter();
+</script>
+</body>
+</html>
