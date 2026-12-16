@@ -1,4 +1,4 @@
-"""Check P20 and P21 inputs and rebuild the reading files for each area. Python 3.10+."""
+"""Check P20 through P22 inputs and rebuild the reading files for each area. Python 3.10+."""
 import argparse
 import re
 from collections import Counter, defaultdict
@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from build_research_index import ROOT, indexed, read_csv, require
 
 TOPICS = "婚恋 生育 家庭观念 金钱观 心理需求 社交习惯 禁忌".split()
-REPORTS = {"P20": "P20-life", "P21": "P21-values"}
+REPORTS = {"P20": "P20-life", "P21": "P21-values", "P22": "P22-gaps"}
 
 
 def number(row, uid):
@@ -131,6 +131,8 @@ def build(batch, check):
     if batch == "P21":
         intro.append("[十组问题对照](comparisons.md) · [上一批各地资料](../P20/README.md) · [两批合计](../../data/P21-combined.csv) · "
                      "[调查题号与中位数](../../data/P21-questions.csv)")
+    if batch == "P22":
+        intro.append("[查看 193 国逐项进度与缺口](coverage.md) · [全部档案编号](../../data/P22-member-topics.csv)")
     for region in dict.fromkeys(x["region"] for x in cover.values()):
         block = []
         for c, r in cover.items():

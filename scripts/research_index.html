@@ -22,6 +22,15 @@ h1+div{color:#c7e3d9;font-size:14px}
 main{padding:24px 0 40px}
 #life{margin-top:14px;background:#e3eee7;border-radius:12px;padding:12px 16px}
 #life .actions{gap:7px}
+#overview{width:100%;text-align:left;line-height:1.55;margin-top:7px}
+#overview::after{content:"　＋"}
+#overview[aria-expanded=true]::after{content:"　−"}
+#coverage{font-size:14px;color:#184637;padding:3px 2px}
+#coverage p{margin:8px 0;line-height:1.6}
+#coverage .legend{font-size:13px;color:#465e51}
+#gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:7px;max-height:300px;overflow:auto}
+#gaps button{text-align:left;white-space:normal;line-height:1.6}
+#gaps span{display:block;color:#52695f;font-size:12px}
 #life button{font-size:14px;color:var(--teal);min-height:36px;padding:4px 10px}
 #life button[aria-pressed=true]{background:#113e39;color:white}
 #life small{color:#52695f}
@@ -152,6 +161,13 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
 <select id="second" aria-label="增加一个对照地区"></select>
 </div>
 <p id="scope" aria-live="polite"></p>
+<button type="button" id="overview" aria-controls="coverage" aria-expanded="false"></button>
+<div id="coverage" hidden>
+<p class="legend" id="coverageSummary"></p>
+<select id="gapTopic" aria-label="按缺少的主题查看国家"></select>
+<p id="gapCount" aria-live="polite"></p>
+<div id="gaps"></div>
+</div>
 </section>
 <div class="filters" role="search">
 <label class="search">
@@ -175,7 +191,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:18px 0}
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
-function unpack({names, pool, tables}) {
+function unpack({names, pool, tables, members}) {
   function records(name) {
     const [keys, rows] = tables[name];
     return rows.map(row => {
@@ -189,7 +205,7 @@ function unpack({names, pool, tables}) {
   const points = {}, details = {};
   for (const {behavior_id, ...item} of records("details")) details[behavior_id] = item;
   for (const {behavior_id, ...item} of records("points")) (points[behavior_id] || (points[behavior_id] = [])).push(item);
-  return {names, details, points, cards:records("cards"), sources:records("sources")};
+  return {names, details, points, members, cards:records("cards"), sources:records("sources")};
 }
 const data = unpack(JSON.parse($("research").textContent));
 const {names, details, points} = data;
@@ -203,7 +219,7 @@ for (const card of data.cards) {
 
 const topics = ["婚恋","生育","家庭观念","金钱观","心理需求","社交习惯","禁忌"];
 const seven = "七主题合计";
-const isLife = value => [seven, "P20", "P21"].includes(value);
+const isLife = value => [seven, "P20", "P21", "P22"].includes(value);
 const life = data.cards.filter(c => isLife(details[c.behavior_id]?.batch));
 const byTopic = new Map();
 for (const c of life) {
@@ -253,6 +269,9 @@ function options(id, label, values, describe = x => x) {
 }
 function switchMode(next, query = "") {
   mode = next;
+  $("coverage").hidden = true;
+  $("overview").setAttribute("aria-expanded", "false");
+  $("gapTopic").value = "";
   const rows = data[mode];
   for (const key of ["cards", "sources"]) $(key).setAttribute("aria-pressed", String(mode === key));
   $("query").value = query;
@@ -392,6 +411,49 @@ function refreshPair() {
   options("second", first ? "增加对照地区" : "对照地区（先选择下方地区）", first ? values : [], k => k + " · " + place(k));
   $("second").disabled = !first;
 }
+const covered = new Map(data.members.map(code => [code, new Set()]));
+for (const card of life) {
+  if (covered.has(card.market)) covered.get(card.market).add(card.domain);
+}
+const missing = data.members.map(code => ({
+  code, gaps:topics.filter(t => !covered.get(code).has(t))
+})).filter(item => item.gaps.length).sort((a,b) => a.gaps.length - b.gaps.length || a.code.localeCompare(b.code));
+const totalCells = data.members.length * topics.length;
+const emptyCells = missing.reduce((sum, item) => sum + item.gaps.length, 0);
+$("overview").textContent = "会员国七主题覆盖 " + ((totalCells-emptyCells)*100/totalCells).toFixed(1) +
+  "% · 查看缺口";
+$("coverageSummary").textContent = data.members.length + " 个会员国中，" +
+  (data.members.length-missing.length) + " 国七项均有资料，" + missing.length +
+  " 国仍有缺项。含历史和局部样本。下方清单不受关键词和批次筛选影响。";
+options("gapTopic", "全部待补主题", topics, t => t + " · " + missing.filter(r=>r.gaps.includes(t)).length + " 国待补");
+function showGaps() {
+  const topic = $("gapTopic").value;
+  const rows = missing.filter(row => !topic || row.gaps.includes(topic));
+  $("gapCount").textContent = rows.length
+    ? rows.length + " 国待补，共 " + (topic ? rows.length : emptyCells) + " 项。选国家可查看已有资料。"
+    : "全部会员国均有该主题资料。";
+  replaceItems($("gaps"), ...rows.map(({code, gaps}) => {
+    const button = el("button", place(code) + " · " + (topics.length-gaps.length) + "/7");
+    button.append(el("span", "待补 " + gaps.join("、")));
+    button.onclick = () => {
+      switchMode("cards");
+      $("batch").value = seven;
+      $("market").value = code;
+      refreshPair();
+      filter();
+      $("coverage").hidden = true;
+      $("overview").setAttribute("aria-expanded", "false");
+      $("overview").focus();
+    };
+    return button;
+  }));
+}
+$("gapTopic").onchange = showGaps;
+$("overview").onclick = () => {
+  $("coverage").hidden = !$("coverage").hidden;
+  $("overview").setAttribute("aria-expanded", String(!$("coverage").hidden));
+  if (!$("coverage").hidden) showGaps();
+};
 function lifeNote() {
   const on = isLife($("batch").value);
   for (const [domain, button] of buttons) {
@@ -406,6 +468,10 @@ function lifeNote() {
     }).join("　·　") + "。未收录不代表当地没有这种现象。";
   } else if (on) {
     text = "当前覆盖 " + new Set(matches.map(r=>r.market)).size + " 地。年度与分母见各条，不按比例排名。";
+  }
+  if (first && covered.has(first) && !second) {
+    const gaps = topics.filter(t => !covered.get(first).has(t));
+    text += " " + place(first) + "历批生活研究" + (gaps.length ? "尚缺" + gaps.join("、") : "已有七项资料") + "。";
   }
   $("scope").textContent = text;
 }

@@ -1,5 +1,11 @@
 # 全球人群、信仰与生活经历
 
+## 哪些国家还有缺项
+
+[会员国七主题进度](../behaviors/P22/coverage.md) · [全部统计地区](../data/P22-combined.csv) · [家庭、宗教和收入决策对照](../research-reports/2026-12-16-P22-gaps.md)
+
+国家资料按主题计数。专题档案保留原来的分组口径。例如，[老挝](../behaviors/P22/LA.md) 按户主的族群语言分类，[尼泊尔](../behaviors/P22/NP.md) 按受访者所属的原表类别。两者不可直接拼成个人族群数据。
+
 ## 家庭、信仰与群体内部差异
 
 [调查和普查的比较方法](../research-reports/2026-12-16-P21-values.md) · [同地同轮回答](../behaviors/P21/comparisons.md) · [联合调查题号](../data/P21-questions.csv) · [各地分组](../data/P21-groups.csv)

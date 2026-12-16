@@ -2,17 +2,27 @@
 
 从有来源的生活经历、态度调查和人口资料出发，记录人们在具体情境中的选择。行为档案的数量不代表已验证的市场需求。
 
+## P22 · 七主题覆盖与尚待回答的问题（2026-12-16）
+
+**[查看 193 国逐项进度](behaviors/P22/coverage.md)** · [研究发现与第一版验收建议](research-reports/2026-12-16-P22-gaps.md) · [新档案](behaviors/P22/README.md) · [逐格查编号](data/P22-member-topics.csv)
+
+193 个联合国会员国 × 7 个生活主题，共 1,351 个组合。**1,112 个有资料（82.3%），239 个待补**。134 国七项均有资料，59 国仍有缺项。历史调查和部分地区样本也会计入，覆盖率只表示可找到资料。
+
+这批从 24 国新增 39 条，填补了 30 个组合。全库共 **11,204 条**，涉及 215 个国家和地区，登记 1,448 个来源网址。七主题进度只使用 P20 至 P22 的 10,668 条结构化档案。
+
+**[下载离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　打开后点「查看缺口」，选择一个主题，再点国家查看已有资料。也可用档案编号、关键词或分组选项搜索，选两个地区对照并导出 CSV。
+
+直接读　[哥斯达黎加的宗教与生育观](behaviors/P22/CR.md) · [欧盟家庭情境](behaviors/P22/MT.md) · [谁决定钱怎么用](behaviors/P22/GM.md) · [社区参与与安全感](behaviors/P22/ST.md) · [老挝的户主族群语言分组](behaviors/P22/LA.md)
+
 ## P21 · 家庭责任、亲密关系与日常信任（2026-12-16）
 
 [读研究报告](research-reports/2026-12-16-P21-values.md) · [逐地查阅](behaviors/P21/README.md) · [十组问题对照](behaviors/P21/comparisons.md) · [两批覆盖表](data/P21-combined.csv)
 
-本批新增 **6,983 条**，全库 **11,165 条**，覆盖 215 个国家和地区，登记来源 1,431 份。七个生活主题在 P20、P21 共 10,629 条。193 个联合国会员国均有至少两个主题的资料，其中 110 国有七项，26 国仅有两项。部分资料限于特定年龄、州或历史年份。
+本批新增 **6,983 条**，当时全库 **11,165 条**，覆盖 215 个国家和地区，登记来源 1,431 份。七个生活主题在 P20、P21 共 10,629 条。193 个联合国会员国均有至少两个主题的资料，其中 110 国有七项，26 国仅有两项。部分资料限于特定年龄、州或历史年份。
 
 从一个问题开始　[照护父母和生育是否都是责任](behaviors/P21/comparisons.md#对照1) · [工作与闲暇](behaviors/P21/comparisons.md#对照7) · [育儿中对节俭与服从的重视程度](behaviors/P21/comparisons.md#对照9)
 
 [中国](behaviors/P21/CN.md) · [日本](behaviors/P21/JP.md) · [印度](behaviors/P21/IN.md) · [尼日利亚](behaviors/P21/NG.md) · [巴西](behaviors/P21/BR.md) · [美国](behaviors/P21/US.md) · [澳大利亚](behaviors/P21/AU.md) · [帕劳](behaviors/P21/PW.md)
-
-**[下载全库离线检索页](https://github.com/cqseo/global-human/raw/refs/heads/main/data/exports/global-human.html)**　选主题和问题，选一个地区，再选第二个地区对照。搜索覆盖分组选项，导出 CSV 保留分组结果。
 
 ## P20 · 婚恋、生育、家庭观念、金钱观、心理需求、社交习惯与禁忌（2026-12-16）
 

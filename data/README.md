@@ -10,6 +10,20 @@
 
 使用 `python3 scripts/build_atlas.py` 从 P18 和 P19 表重建最新图册，追加 `--check` 校验。更新行为总表后也要同步地区档案数。
 
+## P22 · 七主题覆盖清单（2026-12-16）
+
+[阅读报告](../research-reports/2026-12-16-P22-gaps.md) · [逐国查缺口](../behaviors/P22/coverage.md) · [本批地区](../behaviors/P22/README.md)
+
+| 文件 | 统计单位与用途 |
+|---|---|
+| [P22-member-topics.csv](P22-member-topics.csv) | 193 国 × 7 主题，一行一格。筛选 status 为待补可得到 239 项。behavior_ids 用逗号分隔，按编号与总表关联 |
+| [P22-combined.csv](P22-combined.csv) | 全部统计地区。七列为 P20 至 P22 的主题档案数。themes 为非零主题数，missing 为尚无档案的主题，all_cards 为全库数量 |
+| [P22-coverage.csv](P22-coverage.csv) | 只统计 P22 这一批。历史批次统计表保留原批题数，all_cards 随全库更新 |
+| [P22-lives.csv](P22-lives.csv) | 24 个会员国的 39 条研究，沿用 P20 字段 |
+| [P22-groups.csv](P22-groups.csv) | 132 行分组，使用 behavior_id、measure 和 group 定位。多个分组可重叠，不得直接相加 |
+
+离线页中点击「查看缺口」可按缺项筛选国家。点国家会清除原来的查询条件，并展示该国历批生活研究。覆盖只反映有无资料，不衡量全部族群的调查深度。资料核查和第一版验收建议见研究报告。
+
 ## P21 · 价值观调查与地方研究（2026-12-16）
 
 [研究报告](../research-reports/2026-12-16-P21-values.md) · [地区目录](../behaviors/P21/README.md) · [十组问题对照](../behaviors/P21/comparisons.md)
@@ -24,12 +38,13 @@
 | [P21-coverage.csv](P21-coverage.csv) | P21 单批每地题量，最后一列 all_cards 为当前全库数量 |
 | [P21-combined.csv](P21-combined.csv) | P20 和 P21 合计主题覆盖。按 scope 选联合国会员国。零表示缺资料，themes 是已有资料的主题数 |
 
-离线检索页的「七主题全部」合并 P20 与 P21，批次下拉仍可单选。地区对照把同一问题放在一起。分组内容可以按文字搜索，导出行为 CSV 时 groups_json 保留分组数组。JSON 内的数字引用由页面自动还原，原始数据以仓库 CSV 为准。
+离线检索页的「七主题全部」合并 P20 至 P22，批次下拉仍可单选。地区对照把同一问题放在一起。分组内容可以按文字搜索，导出行为 CSV 时 groups_json 保留分组数组。JSON 内的数字引用由页面自动还原，原始数据以仓库 CSV 为准。
 
 ### 重建与检查
 
 在仓库根目录使用 Python 3.10 或更高版本。以下命令仅校验，移除 --check 可重建对应的阅读页、比较表和离线页。源数据来自已整理的 CSV，脚本不会下载或重新识别原始报告。
 
+    python3 scripts/build_coverage.py --check
     python3 scripts/build_lives.py --check
     python3 scripts/p21_comparisons.py --check
     python3 scripts/build_research_index.py --check
