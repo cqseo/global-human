@@ -1,0 +1,33 @@
+id,kind,label,note,url,checked_on
+T001,讨论,CraftFairs 合摊收款,有人建议商品用摊主代号和售价标记，收摊后再分账。,https://www.reddit.com/r/CraftFairs/comments/1jndnyq,2026-12-17
+T001,讨论,CraftFairs 单件手作,卖家逐件制作价签，提到耗时，也重视手工质感。,https://www.reddit.com/r/CraftFairs/comments/1ssx4o2/i_made_some_homemade_pricetags_for_the_felt/,2026-12-17
+T001,流程,Larson’s 寄售协议第 3 页,该店要求标摊主码、货号及零售价，存根另写应收额。其 0.667 倍仅为该店示例。,https://larsonsgardencenter.com/wp-content/uploads/2025/11/HolidayConsignmentAgreementLarsonsGardeCenter2025.pdf#page=3,2026-12-17
+T001,竞品,Open Toolkit,已有表格批量导入和价签 PDF 打印。单纯批量排版的差异小。,https://opentoolkit.com/price-tags,2026-12-17
+T001,竞品,FairPulse,提供多种免费价签排版和 PDF 下载。,https://fairpulse.app/tools/price-tag-maker,2026-12-17
+T001,竞品,ConsignCloud,成熟门店系统覆盖库存、打印和多卖家结算。先排除已配备完整系统的商店。,https://consigncloud.com/store-types/vendor-mall-software,2026-12-17
+T001,标价,Etsy 价格标签模板,搜索页曾列出促销价 2.24 美元的数字价签模板。动态报价，未核实销量。,https://www.etsy.com/market/sales_tags_for_vendor,2026-12-17
+T002,讨论,Lifehacks 家庭技术帮助,有回复描述逐步截屏、圈按钮、合成 PDF 后打印给父母。,https://www.reddit.com/r/lifehacks/comments/kfa57h,2026-12-17
+T002,竞品,Walkthru,已有针对长辈的截图标记和打印指南功能。,https://screenwalkthru.com/answers/iphone-cheat-sheet-for-an-older-parent/,2026-12-17
+T002,竞品,Screenshot Guide 目录介绍,已有本地截图、标注与 PDF 输出，功能取自第三方介绍。,https://launch.ignlab.net/t/screenshot-guide,2026-12-17
+T002,竞品,Walkthru 应用商店,提供录屏转步骤、遮挡和导出，页面列有应用内购买。,https://apps.apple.com/st/app/walkthru-step-by-step-guides/id6790730628?platform=watch,2026-12-17
+T003,讨论,ArtBusiness 画师提问,画师希望客户能看到各自排位或进度，考虑使用表格。,https://www.reddit.com/r/artbusiness/comments/1bull8a,2026-12-17
+T003,讨论,ArtistLounge 接单记录,回复中有人用表格、文件标签或平台队列管理，少量订单未必需要专门软件。,https://www.reddit.com/r/ArtistLounge/comments/1l3b4eh,2026-12-17
+T003,竞品,SievePage,免费方案含公开进度板和候补名单，客户查看无需账号。,https://www.getsieve.page/commission-queue,2026-12-17
+T003,标价,Studio Queues,基础档含队列，画师高阶方案标价 19.99 美元每月，另有交易费用。不是单项通知报价。,https://studioqueues.com/pricing,2026-12-17
+T004,讨论,PoliceUK 联合班表,伴侣双方轮班，想在同一处查看休息日。,https://www.reddit.com/r/policeuk/comments/1l9gzgj,2026-12-17
+T004,讨论,Nursing 照护交接,有家庭通过错班和亲属帮忙覆盖少数重叠日。,https://www.reddit.com/r/nursing/comments/1rgecer/how_do_nurse_couples_make_3x12_schedules_work/,2026-12-17
+T004,竞品,ShiftTogether,iPhone 上已有家庭班表、接送和覆盖缺口提醒。,https://apps.apple.com/us/app/shifttogether/id6827271197,2026-12-17
+T004,竞品,ShiftsAhead,重复班次对齐、共同休息日和日历导出已具备。,https://shiftsahead.com/days-off-together/,2026-12-17
+T005,讨论,PHmigrate 首次寄箱,首次寄件者询问如何填清单，回复提到按品类和数量记录。未直接验证分箱需求。,https://www.reddit.com/r/phmigrate/comments/1hix2q0,2026-12-17
+T005,竞品,Pinoy Box,已有可打印的承运方清单。自用索引须与正式表单区分。,https://pinoybox.net/form,2026-12-17
+T006,讨论,Yahoo! 知恵袋 留言可见性,一位参与者担心同事能看到写给上司的留言，并提到已有隐藏选项。,https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13312497633,2026-12-17
+T006,标价,Yosetti,网页基础版免费，PDF 首张 550 日元，后续每张加 330 日元。,https://www.yosetti.com/guide/price/,2026-12-17
+T007,讨论,LongDistance 纪念日灵感,异地伴侣想回应对方上月的纪念惊喜，在论坛征求创意。,https://www.reddit.com/r/LongDistance/comments/1kjjndz,2026-12-17
+T007,竞品,Monthsary,照片、计月、链接和二维码已可免费创建。次月续写需要单独验证。,https://monthsary.com/pages/monthsary-letter,2026-12-17
+T008,讨论,办公室聚餐配料争议,参与者对标签的动机有分歧。只邀请菜主写已知配料，避免评价个人。,https://www.reddit.com/r/AmItheAsshole/comments/ckcnnc,2026-12-17
+T008,竞品,PartyJoey,已有按行输入、打印一页八张菜名卡的工具。,https://partyjoey.com/en/food-labels,2026-12-17
+T009,讨论,Mumsnet 停课日,家长描述学校停课时日常课前课后照护也暂停，亲属远在外地。,https://www.mumsnet.com/talk/childcare/5508307-inset-days?page=1,2026-12-17
+T009,竞品,When Is Half Term,已能比较两个地方的学期日期与错位天数。,https://whenishalfterm.co.uk/en/compare-term-dates/,2026-12-17
+T009,竞品,Zua,美国已有学校停课与家长班表叠加的免费方案。不能据此推断英国采用率。,https://zua.app/us/school-break-childcare-planner/,2026-12-17
+T010,讨论,BudgetingForBeginners,有人忘记试用期结束，也有人在注册时自行设日历提醒。,https://www.reddit.com/r/budgetingforbeginners/comments/1xwwulq/anyone_else_forget_to_cancel_free_trials/,2026-12-17
+T010,竞品,Subora,已有免注册的本地日历提醒，家庭共同确认仍是假设。,https://subora.co.uk/tools/free-trial-reminder,2026-12-17

@@ -1,0 +1,4 @@
+id,status,primary_action,channel,window,eligible_users,started_users,completed_users,price_click_users,paying_users,currency,gross,refunds,variable_cost,before_minutes,after_minutes,errors_before,errors_after,notes
+T001,计划,生成价签并核对已售存根,,,,,,,,,,,,,,,,
+T002,计划,次日无口头提示复做任务,,,,,,,,,,,,,,,,
+T003,计划,第二轮为多笔订单分别生成消息,,,,,,,,,,,,,,,,
